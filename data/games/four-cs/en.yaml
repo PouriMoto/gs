@@ -1,0 +1,54 @@
+title: 4Cs
+subtitle: Quickly gather structured information on any topic
+answer: 'This game gathers and organizes information using four key concepts: components, characteristics, characters and challenges. Because it deliberately disrupts the usual way of breaking down a topic, it gives fresh perspective. Four teams each collect one "C" from the rest of the room.'
+steps:
+  - icon: grid-2x2
+    t: Draw a two-by-two matrix
+    d: Choose the topic and create four areas.
+  - icon: tag
+    t: Write the four Cs
+    d: Components, characteristics, characters, challenges; draw a small picture for each.
+  - icon: users
+    t: Form four teams
+    d: Each team receives one "C".
+  - icon: messages-square
+    t: Three minutes to plan, five to collect
+    d: Teams talk to others in the room and take notes.
+    tip: You may swap in other team-specific letters.
+  - icon: layout-dashboard
+    t: Analyze for three minutes
+    d: Post data in your area and present.
+faq:
+  - q: How do components differ from characteristics?
+    a: Components are parts of the topic; characteristics are its features.
+  - q: Must it always be Cs?
+    a: No; what matters is that the categories give a meaningful view of the topic.
+gets:
+  - A four-way view of the topic
+  - Information from everyone in the room
+  - A frame for continuing the talk
+when:
+  - You want to unpack a topic quickly
+  - You need a fresh perspective
+  - People hold scattered knowledge
+prep:
+  - A clear topic
+  - Sticky notes and markers
+  - A large matrix on a wall
+mistakes:
+  - t: Not defining the Cs
+    d: Explain each concept with an example beforehand.
+  - t: Collecting only from your own team
+    d: Gather from everyone in the room.
+wrap: Read one key finding from each area and ask which needs more investigation.
+room:
+  inperson: A matrix on the wall, sticky notes and markers; the column sheet.
+  online: A shared board with four areas and separate teams.
+print:
+  title: 4Cs
+  hint: "Topic: ......"
+  z1: Components
+  z2: Characteristics
+  z3: Characters
+  z4: Challenges
+  footer: Collab Games Lab · inspired by gamestorming.com

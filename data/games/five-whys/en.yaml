@@ -1,0 +1,55 @@
+title: The 5 Whys
+subtitle: Get past the surface of a problem to its root
+answer: Problems stay solved when tackled at the root. Here each person asks "why?" five times in a row, writing each answer on a numbered note. The group then compares the columns and picks the five most meaningful whys that lead to the root of the problem.
+steps:
+  - icon: flag
+    t: Write the problem where all can see it
+    d: Keep it short and clear before the session.
+  - icon: list-ordered
+    t: Number notes 1 to 5
+    d: Each person gets five numbered notes.
+  - icon: help-circle
+    t: Ask "why?" five times
+    d: Each answer is the reason for the next note.
+    tip: Each time write the first honest thing that comes to mind.
+  - icon: layout-dashboard
+    t: Post the columns
+    d: Line up the five whys column by column below the problem.
+  - icon: messages-square
+    t: Compare similarities and differences
+    d: Agree on a final five notes as a group.
+faq:
+  - q: What if people are not honest?
+    a: The game yields poor information; the leader must build an open space for the hard question.
+  - q: What after finding the root?
+    a: Discuss what is next and set an action for the root cause.
+gets:
+  - The root of the problem, not its symptoms
+  - A view of differing perspectives
+  - More leverage for a lasting fix
+when:
+  - A problem keeps recurring
+  - You want to separate symptom from cause
+  - Before choosing a solution
+prep:
+  - Write the problem in one sentence
+  - Five sticky notes per person
+  - A wall for the columns
+mistakes:
+  - t: Cautious answers
+    d: Write quickly and honestly; avoiding issues ruins the game.
+  - t: Stopping at the first layer
+    d: Always go to the fifth note.
+wrap: Read the final root aloud and write one action and one owner for it.
+room:
+  inperson: A wall with why-columns and numbered sticky notes.
+  online: A shared board with five rows per person lined up under the problem.
+print:
+  title: The 5 Whys
+  hint: "Problem: ...... ; each column digs deeper than the last."
+  z1: Why? 1
+  z2: Why? 2
+  z3: Why? 3
+  z4: Why? 4
+  z5: Why? 5
+  footer: Collab Games Lab · inspired by gamestorming.com

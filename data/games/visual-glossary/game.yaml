@@ -1,0 +1,32 @@
+order: 99
+stage: understand
+mode: converge
+icon: book-open
+minutes:
+  - 30
+  - 60
+people:
+  - 2
+  - 10
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/visual-glossary/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: list
+  n: 6
+status: ready

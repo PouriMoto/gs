@@ -1,0 +1,40 @@
+title: Draw the Problem
+subtitle: Define a problem clearly and compellingly before solving it
+answer: Before solving a problem, it has to be defined clearly and compellingly enough that people care. In this short exercise each person draws the problem on a card and explains it. Through the drawings, the group builds a shared, engaging definition.
+steps:
+  - icon: help-circle
+    t: Think about the problem
+    d: After introducing the meeting topic.
+  - icon: pencil
+    t: Each person draws the problem
+    d: On a large card; few words.
+  - icon: mic
+    t: Present the drawings
+    d: One minute each.
+  - icon: layout-grid
+    t: Group similar ones
+    d: What repeated?
+  - icon: check-check
+    t: Write the shared definition
+    d: One short sentence.
+faq:
+  - q: Must I draw well?
+    a: No; simple and clear is enough.
+gets:
+  - A clear shared definition of the problem
+  - People engaged with the meeting goal
+when:
+  - At the start of a problem-solving meeting
+  - The problem is vague or unknown
+prep:
+  - A card or large sheet for each person
+  - Markers
+mistakes:
+  - t: Solving before defining
+    d: Clarify the problem first.
+  - t: Shyness about drawing
+    d: Simple lines are fine.
+wrap: Read the shared problem definition aloud once.
+room:
+  inperson: Large cards, markers and a wall.
+  online: Each person draws the problem on the shared board.

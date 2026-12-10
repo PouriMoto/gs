@@ -1,0 +1,47 @@
+title: Customer, Employee, Shareholder
+subtitle: Imagine the future from three different viewpoints
+answer: "The group splits into three roles, customer, employee and shareholder, and each imagines the business five years ahead: what matters, what the experience is like and what happened. The visions are compared and new themes emerge."
+steps:
+  - icon: users
+    t: Split into three roles
+    d: Customer, employee, shareholder.
+  - icon: calendar-clock
+    t: Imagine five years ahead
+    d: What value and experience?
+  - icon: pencil
+    t: Draw the future
+    d: What tangible things changed?
+  - icon: mic
+    t: Present the visions
+    d: Five minutes per role.
+  - icon: layout-grid
+    t: Find the themes
+    d: Shared and different ones.
+faq:
+  - q: Why three roles?
+    a: Tacit knowledge emerges from different viewpoints.
+gets:
+  - The future from several angles
+  - New possibilities
+when:
+  - You are discussing a business vision
+  - You want to pull out tacit knowledge
+prep:
+  - Large sheets and markers
+  - Three clear roles
+mistakes:
+  - t: Speaking outside the role
+    d: Stay in role.
+  - t: A vague vision
+    d: Write tangible things.
+wrap: Pick three shared themes for the next step.
+room:
+  inperson: Large sheets, markers and a wall.
+  online: A shared board with three areas.
+print:
+  hint: "Five years on: ......"
+  z1: Customer
+  z2: Employee
+  z3: Shareholder
+  title: Customer, Employee, Shareholder
+  footer: Collab Games Lab · inspired by gamestorming.com

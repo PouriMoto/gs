@@ -1,0 +1,32 @@
+order: 15
+stage: understand
+mode: neutral
+icon: heart-pulse
+minutes:
+  - 10
+  - 15
+people:
+  - 3
+  - 10
+inputs:
+  - stakeholder
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/pain-gain-map/
+art:
+  - person
+  - question
+  - fill
+  - review
+  - talk
+hero: person
+sheet:
+  tpl: cols
+  n: 2
+status: ready

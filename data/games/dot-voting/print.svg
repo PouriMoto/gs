@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" direction="{{dir}}" viewBox="0 0 1414 1000" font-family="Vazirmatn,Tahoma,sans-serif" text-anchor="middle">
+<rect width="1414" height="1000" fill="#fff"/>
+<rect x="12" y="12" width="1390" height="976" rx="28" fill="none" stroke="#2A1620" stroke-width="4"/>
+<text x="707" y="74" font-size="44" font-weight="700" fill="#2A1620">{{title}}</text>
+<text x="707" y="112" font-size="22" fill="#7A5A67">{{hint}}</text>
+<rect x="40" y="140" width="900" height="780" rx="24" fill="none" stroke="{{c}}" stroke-width="4" stroke-dasharray="14 10"/>
+<text x="490.0" y="180" font-size="26" font-weight="700" fill="{{c}}">{{zone1}}</text>
+<rect x="85" y="210" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="295" y="210" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="505" y="210" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="715" y="210" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="85" y="420" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="295" y="420" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="505" y="420" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="715" y="420" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="85" y="630" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="295" y="630" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="505" y="630" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="715" y="630" width="180" height="180" rx="10" fill="none" stroke="#E3C4CF" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="980" y="140" width="394" height="780" rx="24" fill="none" stroke="{{c}}" stroke-width="4" stroke-dasharray="14 10"/>
+<text x="1177.0" y="180" font-size="26" font-weight="700" fill="{{c}}">{{zone2}}</text>
+<circle cx="1037" cy="232" r="26" fill="{{c}}"/>
+<circle cx="1107" cy="232" r="26" fill="{{c}}"/>
+<circle cx="1177" cy="232" r="26" fill="{{c}}"/>
+<circle cx="1247" cy="232" r="26" fill="{{c}}"/>
+<circle cx="1317" cy="232" r="26" fill="{{c}}"/>
+<text x="1177" y="330" font-size="26" font-weight="700" fill="{{c}}">{{zone3}}</text>
+<circle cx="1030" cy="410" r="22" fill="none" stroke="#2A1620" stroke-width="3"/>
+<text x="1030" y="418" font-size="22" font-weight="700" fill="#2A1620">1</text>
+<line x1="1070" y1="410" x2="1250" y2="410" stroke="#E3C4CF" stroke-width="3"/>
+<rect x="1275" y="386" width="70" height="48" rx="12" fill="none" stroke="{{c}}" stroke-width="3"/>
+<circle cx="1030" cy="510" r="22" fill="none" stroke="#2A1620" stroke-width="3"/>
+<text x="1030" y="518" font-size="22" font-weight="700" fill="#2A1620">2</text>
+<line x1="1070" y1="510" x2="1250" y2="510" stroke="#E3C4CF" stroke-width="3"/>
+<rect x="1275" y="486" width="70" height="48" rx="12" fill="none" stroke="{{c}}" stroke-width="3"/>
+<circle cx="1030" cy="610" r="22" fill="none" stroke="#2A1620" stroke-width="3"/>
+<text x="1030" y="618" font-size="22" font-weight="700" fill="#2A1620">3</text>
+<line x1="1070" y1="610" x2="1250" y2="610" stroke="#E3C4CF" stroke-width="3"/>
+<rect x="1275" y="586" width="70" height="48" rx="12" fill="none" stroke="{{c}}" stroke-width="3"/>
+<circle cx="1030" cy="710" r="22" fill="none" stroke="#2A1620" stroke-width="3"/>
+<text x="1030" y="718" font-size="22" font-weight="700" fill="#2A1620">4</text>
+<line x1="1070" y1="710" x2="1250" y2="710" stroke="#E3C4CF" stroke-width="3"/>
+<rect x="1275" y="686" width="70" height="48" rx="12" fill="none" stroke="{{c}}" stroke-width="3"/>
+<circle cx="1030" cy="810" r="22" fill="none" stroke="#2A1620" stroke-width="3"/>
+<text x="1030" y="818" font-size="22" font-weight="700" fill="#2A1620">5</text>
+<line x1="1070" y1="810" x2="1250" y2="810" stroke="#E3C4CF" stroke-width="3"/>
+<rect x="1275" y="786" width="70" height="48" rx="12" fill="none" stroke="{{c}}" stroke-width="3"/>
+<text x="707" y="962" font-size="16" fill="#7A5A67">{{footer}}</text>
+</svg>

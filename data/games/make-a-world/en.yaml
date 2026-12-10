@@ -1,0 +1,37 @@
+title: Make a World
+subtitle: Build the desired future as a 3D model
+answer: This game engages visual, auditory and kinesthetic learners. The group builds a three-dimensional model of a desired future from simple materials and makes a first version of it real. Every successful venture starts with a vision and a small first effort.
+steps:
+  - icon: target
+    t: Set the meeting topic
+    d: Any topic that gains from vision.
+  - icon: box
+    t: Hand out simple materials
+    d: Paper, tape, clay, scissors.
+  - icon: hammer
+    t: Build the 3D model
+    d: Show the desired future.
+  - icon: mic
+    t: Explain the model
+    d: A few minutes per group.
+  - icon: check-check
+    t: Write the first step
+    d: What do we start now?
+gets:
+  - A tangible model of the vision
+  - Motivation for a first step
+when:
+  - You need a shared vision
+  - You want to engage the group
+prep:
+  - Handmade materials
+  - A big table
+mistakes:
+  - t: An unstable model
+    d: Keep the build simple and stable.
+  - t: Not summarizing
+    d: The model must have meaning.
+wrap: Each group announces one first step.
+room:
+  inperson: Paper, clay, tape, scissors and a big table.
+  online: Only in person suits.

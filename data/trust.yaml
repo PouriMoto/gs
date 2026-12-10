@@ -1,0 +1,4 @@
+# نمادهای اعتماد فوتر. کد HTML نماد را از enamad.ir / logo.samandehi.ir بگیرید و در html بچسبانید، سپس enabled: true.
+enamad:    { enabled: false, fa: نماد اعتماد الکترونیکی, en: Electronic Trust Symbol, html: "" }
+samandehi: { enabled: false, fa: ساماندهی,              en: Samandehi,              html: "" }
+zarinpal:  { enabled: false, fa: پرداخت امن زرین‌پال,    en: Secure payment by ZarinPal, html: "" }

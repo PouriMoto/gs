@@ -1,0 +1,40 @@
+title: Back of the Napkin
+subtitle: Answer a provocative question on a napkin
+answer: Teams of three write or draw an answer to an open, provocative question on the back of a paper napkin. Names go on the other side, and the napkin's small size keeps the answer short and simple. In the end the answers are displayed and voted on.
+steps:
+  - icon: help-circle
+    t: Give a provocative question
+    d: Open and challenging.
+  - icon: users
+    t: Form teams of three
+    d: Each team takes a napkin.
+  - icon: pencil
+    t: Write the answer on the napkin
+    d: Write or draw; name on the back.
+  - icon: layout-grid
+    t: Display the napkins
+    d: Everyone reads them.
+  - icon: vote
+    t: Choose the top answers
+    d: Dot vote or hand vote.
+faq:
+  - q: How many answers per team?
+    a: A team may do several napkins.
+gets:
+  - Short, creative answers
+  - A simple form for hearing ideas
+when:
+  - You have an event or lively session
+  - You want ideas short and visible
+prep:
+  - Paper napkins and markers
+  - Prepared questions
+mistakes:
+  - t: A closed question
+    d: The question should be open.
+  - t: Too much text
+    d: Space is small; write briefly.
+wrap: Vote for the best napkin and rewrite it.
+room:
+  inperson: Paper napkins, markers and a table.
+  online: A photo or small frame on the board.

@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro'; import Icon from '../../components/Icon.astro'; import Scene from '../../components/Scene.astro'; import GameCard from '../../components/GameCard.astro'; import RecipeCard from '../../components/RecipeCard.astro'; import ArticleCard from '../../components/ArticleCard.astro'; import Finder from '../../components/Finder.astro'; import Plans from '../../components/Plans.astro';
+import { LANGS, href, L, ui, ready, recipes, articles, home, SITE_URL } from '../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.map(lang => ({ params: { lang } }));
+const { lang } = Astro.params, u = ui(lang), h = home(), hl = h.hero[lang], lb = h.labels[lang], A = articles().filter(a => a.tx[lang]).slice(0, 3);
+const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: h.faq.map(f => ({ '@type': 'Question', name: f[lang].q, acceptedAnswer: { '@type': 'Answer', text: f[lang].a } })) };
+---
+<Base lang={lang} title={hl.t} desc={hl.s} ld={ld}>
+  <section class="w hero2"><div><h1>{hl.t}</h1><p>{hl.s}</p>
+    <div class="ctas"><a class="btn" href="#finder"><Icon name="search" />{hl.c1}</a><a class="btn o" href="#pricing"><Icon name="tag" />{hl.c2}</a></div></div>
+    <div class="vis"><div class="a"><Scene name="inperson" label={h.formats[lang].inperson} /></div><div class="b"><Scene name="online" label={h.formats[lang].online} /></div></div></section>
+
+  <section class="lp"><div class="w"><Finder lang={lang} mode="go" /></div></section>
+
+  <section class="lp alt"><div class="w"><h2>{h.how[lang].t}</h2><p class="sub">{h.how[lang].s}</p>
+    <ol class="hows">{h.how.steps.map((x, i) => <li><Scene name={x.scene} label={x[lang].t} /><b>{i + 1}. {x[lang].t}</b><p>{x[lang].d}</p></li>)}</ol></div></section>
+
+  <section class="lp"><div class="w"><h2>{h.formats[lang].t}</h2><p class="sub">{h.formats[lang].s}</p>
+    <div class="fm2">{['inperson', 'online'].map(k => <div><Scene name={k} label={h.formats[lang][k]} /><h3 style="margin:0">{h.formats[lang][k]}</h3><ul>{h.formats[k][lang].map(x => <li><Icon name="check" size={18} />{x}</li>)}</ul></div>)}</div></div></section>
+
+  <section class="lp alt"><div class="w"><h2>{lb.games}</h2><div class="track">{ready().map(g => <GameCard g={g} lang={lang} />)}</div>
+    <p><a class="chip" href={href(`${lang}/games/`)}>{lb.all_games} ›</a></p></div></section>
+
+  <section class="lp"><div class="w"><h2>{lb.agendas}</h2><div class="track">{recipes().map(r => <RecipeCard r={r} lang={lang} />)}</div>
+    <p><a class="chip" href={href(`${lang}/recipes/`)}>{lb.all_agendas} ›</a></p></div></section>
+
+  <section class="lp alt" id="pricing"><div class="w"><h2>{lb.pricing}</h2><Plans lang={lang} /></div></section>
+
+  {A.length > 0 && <section class="lp"><div class="w"><h2>{lb.articles}</h2><div class="track">{A.map(a => <ArticleCard a={a} lang={lang} />)}</div>
+    <p><a class="chip" href={href(`${lang}/articles/`)}>{lb.all_articles} ›</a></p></div></section>}
+
+  <section class="lp alt"><div class="w faq2"><h2>{lb.faq}</h2>{h.faq.map(f => <details><summary>{f[lang].q}</summary><p>{f[lang].a}</p></details>)}</div></section>
+  <section class="band"><h2>{lb.cta}</h2><a class="btn" href="#finder"><Icon name="gamepad-2" />{lb.cta_b}</a></section>
+</Base>

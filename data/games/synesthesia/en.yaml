@@ -1,0 +1,37 @@
+title: Synesthesia
+subtitle: Examine a topic through the five senses
+answer: Knowledge work is often heavy and analytical, treating the senses as trivial. In Synesthesia role play, the group looks at a topic through one sense, such as smell, sound or touch, and lets it shape decisions and design.
+steps:
+  - icon: help-circle
+    t: Choose the topic
+    d: Simple like an interface or big like user experience.
+  - icon: dices
+    t: Give each person a sense
+    d: Sight, hearing, smell, taste, touch.
+  - icon: ear
+    t: Describe the topic through that sense
+    d: What sound, smell or texture?
+  - icon: sticky-note
+    t: Write sensory ideas
+    d: For better design.
+  - icon: check-check
+    t: Choose the best ideas
+    d: For action.
+gets:
+  - Sensory design ideas
+  - A fresh view on a topic
+when:
+  - You design an experience or interface
+  - Ideas have turned dry and analytical
+prep:
+  - A specific idea
+  - Sticky notes
+mistakes:
+  - t: Only sight
+    d: Other senses matter too.
+  - t: Description without connection
+    d: Tie it to decisions.
+wrap: Pick two sensory ideas for the next work.
+room:
+  inperson: Sticky notes and markers.
+  online: A shared board with an area per sense.

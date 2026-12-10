@@ -1,0 +1,28 @@
+order: 100
+stage: decide
+mode: converge
+icon: wand-sparkles
+minutes:
+  - 30
+  - 60
+people:
+  - 2
+  - 6
+inputs:
+  - question
+outputs:
+  - feedback
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/wizard-of-oz/
+art:
+  - person
+  - question
+  - talk
+  - fill
+  - review
+hero: person
+status: ready

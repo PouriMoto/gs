@@ -1,0 +1,32 @@
+order: 28
+stage: ideate
+mode: diverge
+icon: coffee
+minutes:
+  - 90
+  - 90
+people:
+  - 24
+  - 30
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/world-cafe/
+art:
+  - question
+  - talk
+  - talk
+  - wall
+  - review
+hero: talk
+sheet:
+  tpl: grid
+  n: 1
+status: ready

@@ -1,0 +1,46 @@
+---
+import Base from '../../../layouts/Base.astro'; import Icon from '../../../components/Icon.astro'; import Finder from '../../../components/Finder.astro'; import GameCard from '../../../components/GameCard.astro';
+import { LANGS, L, ui, stages, games, glossary } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.map(lang => ({ params: { lang } }));
+const { lang } = Astro.params; const u = ui(lang), G = glossary();
+const chip = (k, v, label, c) => ({ k, v, label, c });
+---
+<Base lang={lang} title={u.games} alt="games/" desc={u.hero_s}>
+  <div class="w">
+    <div class="bar"><input id="q" type="search" placeholder={u.search} aria-label={u.search} /><span><b id="count">{games().length}</b> {u.results}</span></div>
+    <Finder lang={lang} />
+    <details class="more"><summary>{u.more_filters} ▾</summary>
+      <div class="bar"><b>{u.mode}</b>
+        {['diverge', 'converge', 'neutral'].map(m => <><button class="chip" data-k="m" data-v={m}>{L(G[m], lang).t}</button></>)}</div></details>
+    <div id="rows" class="rows">
+      {stages().map(s => { const l = games().filter(g => g.stage === s.id); return l.length > 0 && (
+        <section class="row" style={`--c:${s.c}`}>
+          <div class="row-h"><h2 class="h" style="margin:0"><i style={`color:${s.c}`}><Icon name={s.icon} /></i>{L(s, lang)}</h2><small>{L(s.d, lang)}</small>
+            <button class="chip all" data-k="s" data-v={s.id}>{u.all} ›</button></div>
+          <div class="track">{l.map(g => <GameCard g={g} lang={lang} />)}</div></section>); })}
+    </div>
+    <p id="none" hidden>{u.none}</p>
+  </div>
+</Base>
+<script>
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const st = { q: '', s: '', m: '', f: '', p: '' }, p = new URLSearchParams(location.search);
+  st.s = p.get('stage') || ''; st.f = p.get('fmt') || ''; st.p = p.get('p') || '';
+  function apply() {
+    $('#rows').classList.toggle('filtered', !!(st.q || st.s || st.m || st.f || st.p));
+    let n = 0;
+    $$('.card').forEach(c => {
+      const d = c.dataset, ok = (!st.q || d.q.includes(st.q)) && (!st.s || d.s === st.s) && (!st.m || d.m === st.m) && (!st.f || d.f.split(' ').includes(st.f)) && (!st.p || (d.p || '').split(' ').includes(st.p));
+      c.hidden = !ok; if (ok) n++;
+    });
+    $$('.row').forEach(r => r.hidden = !r.querySelector('.card:not([hidden])'));
+    $('#count').textContent = n; $('#none').hidden = n > 0;
+    $$('[data-k]').forEach(b => b.classList.toggle('on', st[b.dataset.k] === b.dataset.v));
+  }
+  $('#q').addEventListener('input', e => { st.q = e.target.value.trim().toLowerCase(); apply(); });
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-k]'); if (!b) return;
+    st[b.dataset.k] = st[b.dataset.k] === b.dataset.v ? '' : b.dataset.v; apply();
+  });
+  apply();
+</script>

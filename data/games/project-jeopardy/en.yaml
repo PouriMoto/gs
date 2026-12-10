@@ -1,0 +1,42 @@
+title: Project Jeopardy
+subtitle: Turn project status reports into a quiz game
+answer: Listening to status reports can be dull. In Project Jeopardy the host gives answers and players guess the matching questions to score points. The report becomes engaging, memorable and lively.
+steps:
+  - icon: file-text
+    t: Prepare answers and questions
+    d: From project information.
+  - icon: grid-3x3
+    t: Build the board
+    d: Categories and points.
+  - icon: users
+    t: Split players into teams
+    d: Each team a name.
+  - icon: mic
+    t: Read an answer
+    d: Teams guess the question.
+  - icon: trophy
+    t: Total the points
+    d: Announce the winner.
+gets:
+  - An engaging, memorable report
+  - Active participation from everyone
+when:
+  - Project status reports are dull
+  - You want project knowledge to stick
+prep:
+  - A game board with categories
+  - Answer and question cards
+mistakes:
+  - t: Unprepared material
+    d: Prepare before the meeting.
+  - t: Too competitive
+    d: The aim is learning.
+wrap: Each person shares one important thing they learned.
+room:
+  inperson: A Jeopardy board, cards and scoring.
+  online: Only in person suits.
+print:
+  hint: "Categories: ......"
+  z1: Board
+  title: Project Jeopardy
+  footer: Collab Games Lab · inspired by gamestorming.com

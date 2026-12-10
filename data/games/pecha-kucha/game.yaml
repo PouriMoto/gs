@@ -1,0 +1,26 @@
+order: 73
+stage: plan
+mode: neutral
+icon: presentation
+minutes:
+  - 60
+  - 240
+people:
+  - 3
+  - 200
+inputs: []
+outputs:
+  - feedback
+formats:
+  - online
+  - inperson
+materials: []
+source: https://gamestorming.com/pecha-kuchaignite/
+art:
+  - question
+  - talk
+  - talk
+  - zones
+  - review
+hero: talk
+status: ready

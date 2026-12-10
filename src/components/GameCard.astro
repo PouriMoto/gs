@@ -1,0 +1,16 @@
+---
+import Icon from './Icon.astro';
+import { href, L, stages, ui } from '../lib/data.mjs';
+const { g, lang } = Astro.props;
+const s = stages().find(x => x.id === g.stage), u = ui(lang), t = g.tx[lang], ok = g.status === 'ready';
+const q = [g.tx.fa.title, g.tx.en.title, g.tx.fa.subtitle, g.tx.en.subtitle].filter(Boolean).join(' ').toLowerCase();
+const [a, b] = g.people, pp = [a <= 5 && 'sm', a <= 12 && b >= 6 && 'md', b >= 13 && 'lg'].filter(Boolean).join(' ');
+const Tag = ok ? 'a' : 'div';
+---
+<Tag class={'card' + (ok ? '' : ' soon')} style={`--c:${s.c}`} href={ok ? href(`${lang}/games/${g.id}/`) : undefined}
+  data-s={g.stage} data-m={g.mode} data-f={g.formats.join(' ')} data-p={pp} data-q={q}>
+  <div class="pic"><Icon name={g.icon} size={44} /></div>
+  <h3>{t.title}</h3>
+  {t.subtitle && <p>{t.subtitle}</p>}
+  {ok ? <small><Icon name="clock" size={14} /> {g.minutes[0]}–{g.minutes[1]} {u.min} · <Icon name="users" size={14} /> {g.people[0]}–{g.people[1]}</small> : <span class="badge">{u.soon}</span>}
+</Tag>

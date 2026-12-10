@@ -1,0 +1,48 @@
+title: 20/20 Vision
+subtitle: Get clear on which projects take priority
+answer: Everyone's attention is split across projects. This game restores focus through forced prioritization based on perceived benefits. Each project and its benefits go on notes, then the group compares two random projects and says which matters more to the vision.
+steps:
+  - icon: shuffle
+    t: Post projects in random order
+    d: One project per note; shuffle before the session.
+  - icon: help-circle
+    t: Write the benefits
+    d: The group names each project's benefits and posts them beside it.
+  - icon: plus
+    t: Add missing projects
+    d: Ask whether anything is missing.
+  - icon: arrow-left-right
+    t: Compare two projects
+    d: Two random notes; which matters more to the vision?
+  - icon: list-ordered
+    t: Reach a priority list
+    d: Keep comparing until the order is clear.
+faq:
+  - q: What if benefits are disputed?
+    a: Write both views; the ranking shows the majority.
+gets:
+  - A clear project priority
+  - Agreement grounded in benefits
+  - A refocused team
+when:
+  - Projects are many and attention is scattered
+  - You want to choose the biggest payoff
+  - To align a group
+prep:
+  - Each project on one note
+  - A board or wall
+  - Markers
+mistakes:
+  - t: Posting projects in neat order
+    d: Random order prevents implicit priority.
+  - t: Long debates about benefits
+    d: If benefits are shared, move straight to comparison.
+wrap: Read out the top three projects and write an owner and a date for each.
+room:
+  inperson: Two wall areas and sticky notes; the list sheet.
+  online: A shared board that shows two random projects at a time for comparison.
+print:
+  title: 20/20 Vision
+  hint: Compare projects and rank them.
+  z1: Projects in priority order
+  footer: Collab Games Lab · inspired by gamestorming.com

@@ -1,0 +1,27 @@
+order: 80
+stage: understand
+mode: diverge
+icon: flame
+minutes:
+  - 30
+  - 90
+people:
+  - 8
+  - 20
+inputs:
+  - stakeholder
+outputs:
+  - insights
+formats:
+  - inperson
+materials:
+  - sticky
+source: https://gamestorming.com/campfire/
+art:
+  - person
+  - talk
+  - talk
+  - zones
+  - review
+hero: talk
+status: ready

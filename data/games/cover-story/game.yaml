@@ -1,0 +1,32 @@
+order: 61
+stage: plan
+mode: diverge
+icon: newspaper
+minutes:
+  - 60
+  - 90
+people:
+  - 4
+  - 24
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/cover-story/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 4
+status: ready

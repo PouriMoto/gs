@@ -1,0 +1,8 @@
+node_modules
+dist
+.astro
+.env
+docs/
+vps/
+data/_raw/
+pb_data

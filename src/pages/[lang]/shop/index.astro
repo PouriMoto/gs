@@ -1,0 +1,18 @@
+---
+import Base from '../../../layouts/Base.astro'; import Icon from '../../../components/Icon.astro'; import ShopTile from '../../../components/ShopTile.astro'; import Filter from '../../../components/Filter.astro';
+import { LANGS, L, ui, shopCats, products, games, productGames } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.map(lang => ({ params: { lang } }));
+const { lang } = Astro.params, u = ui(lang), P = products(), C = shopCats(), used = new Set(P.flatMap(productGames)), G = games().filter(g => used.has(g.id));
+---
+<Base lang={lang} title={u.shop} alt="shop/" crumbs={[[u.shop, `${lang}/shop/`]]}>
+  <div class="w">
+    <div class="bar"><input id="q" type="search" placeholder={u.search_shop} aria-label={u.search_shop} /><span><b id="count">{P.length}</b> {u.results}</span>
+      <button class="chip" data-k="s" data-v="1"><Icon name="package-check" size={16} />{u.only_stock}</button></div>
+    <div class="stagebar"><button class="chip on" data-k="c" data-v="">{u.all_cats}</button>{C.map(c => <button class="chip" data-k="c" data-v={c.id}><Icon name={c.icon} size={16} />{L(c, lang)}</button>)}</div>
+    <details class="more"><summary>{u.cat_game} ▾</summary><div class="stagebar">{G.map(g => <button class="chip" data-k="g" data-v={g.id}><Icon name={g.icon} size={16} />{g.tx[lang].title}</button>)}</div></details>
+    <div id="rows" class="rows">{C.map(c => { const l = P.filter(p => p.cat === c.id); return l.length > 0 && (
+      <section class="row"><div class="row-h"><h2 class="h" style="margin:0"><Icon name={c.icon} />{L(c, lang)}</h2><button class="chip all" data-k="c" data-v={c.id}>{u.all} ›</button></div>
+        <div class="track">{l.map(p => <ShopTile p={p} lang={lang} />)}</div></section>); })}</div>
+    <p id="none" hidden>{u.none}</p>
+  </div>
+</Base><Filter />

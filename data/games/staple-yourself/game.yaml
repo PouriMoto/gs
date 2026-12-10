@@ -1,0 +1,30 @@
+order: 94
+stage: understand
+mode: diverge
+icon: paperclip
+minutes:
+  - 45
+  - 90
+people:
+  - 4
+  - 12
+inputs:
+  - stakeholder
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/staple-yourself-to-something/
+art:
+  - person
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

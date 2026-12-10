@@ -1,0 +1,40 @@
+title: Welcome to My World
+subtitle: Draw your work world so others can see it
+answer: We often assume others see what we see, yet no one shares our internal map. In this game each person draws their view of their role and responsibilities and explains it to others, reducing silos and building a shared reality.
+steps:
+  - icon: file-text
+    t: Hand out paper and markers
+    d: A large sheet for each person.
+  - icon: pencil
+    t: Draw your work world
+    d: Role, connections, obstacles.
+  - icon: mic
+    t: Explain it to the group
+    d: Three to five minutes each.
+  - icon: sticky-note
+    t: Write the new things you learned
+    d: Each listener on notes.
+  - icon: messages-square
+    t: Examine the differences
+    d: What was new?
+faq:
+  - q: How exact must the drawing be?
+    a: Simple and expressive is enough.
+gets:
+  - Understanding others' roles and duties
+  - Fewer walls between units
+when:
+  - Teams or units work apart
+  - You want to build a shared reality
+prep:
+  - Large sheets and markers
+  - Sticky notes
+mistakes:
+  - t: Explaining to no one
+    d: Listeners write notes.
+  - t: Judging
+    d: Just learn.
+wrap: Each person shares one new thing they learned about someone.
+room:
+  inperson: Large sheets, markers and sticky notes.
+  online: A shared board section for each person.

@@ -1,0 +1,48 @@
+title: Object Brainstorm
+subtitle: Build ideas from a real object
+answer: A tangible object externalizes thinking, like sketching or role play, but more immediately. Because objects suggest stories about their use, they are a great starting point for free association. You collect objects that "do things" and the group uses them to generate ideas for a problem.
+steps:
+  - icon: package
+    t: Build the object collection
+    d: Functional, interesting items, perhaps from a second-hand store.
+  - icon: help-circle
+    t: Clarify the problem
+    d: What is the group generating ideas for?
+  - icon: hand
+    t: Each person picks an object
+    d: Think about it and its possible uses.
+  - icon: sticky-note
+    t: Write the ideas
+    d: What does the object suggest for the problem?
+  - icon: layout-dashboard
+    t: Share the ideas
+    d: Post the notes and discuss.
+faq:
+  - q: What objects work well?
+    a: Things that do things; fun or quirky objects can inspire too.
+gets:
+  - Free association from real objects
+  - Unexpected ideas
+  - A more tangible brainstorm
+when:
+  - Ideas have dried up
+  - You want to externalize thinking
+  - A creative group game
+prep:
+  - A collection of objects
+  - Sticky notes and markers
+  - A big table
+mistakes:
+  - t: Boring objects
+    d: Choose objects that tell stories.
+  - t: Not capturing ideas
+    d: Write all associations, even odd ones.
+wrap: Choose three surprising ideas and decide which to pursue.
+room:
+  inperson: A table full of objects and sticky notes; the free-form sheet.
+  online: Each person shows an object from home and ideas go on a shared board.
+print:
+  title: Object Brainstorm
+  hint: "Object: ...... ; write each idea."
+  z1: Our ideas
+  footer: Collab Games Lab · inspired by gamestorming.com

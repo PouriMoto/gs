@@ -1,0 +1,29 @@
+order: 90
+stage: ideate
+mode: diverge
+icon: bot
+minutes:
+  - 60
+  - 60
+people:
+  - 5
+  - 20
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/product-pinocchio/
+art:
+  - question
+  - person
+  - fill
+  - talk
+  - review
+hero: person
+status: ready

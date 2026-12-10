@@ -1,0 +1,53 @@
+title: Pro/Con List
+subtitle: See both sides' reasons together and weigh them
+answer: Benjamin Franklin described this method. You split a sheet into pro and con columns and jot short reasons over several days. Once everything is in one view you weigh the reasons and strike out equal ones on opposite sides to see where the balance lies.
+steps:
+  - icon: columns-2
+    t: Split the sheet into two columns
+    d: Pro
+    Con: over the other.
+  - icon: pencil
+    t: Jot short reasons
+    d: Whenever a reason occurs, write it under its column.
+    tip: Franklin repeated this over several days.
+  - icon: eye
+    t: See everything at once
+    d: Put the reasons from both sides together.
+  - icon: scale
+    t: Weigh them
+    d: How important is each reason?
+  - icon: x
+    t: Strike out equal reasons
+    d: Cancel equal reasons on opposite sides.
+faq:
+  - q: What if several small reasons equal one big one?
+    a: Franklin treated two cons as equal to three pros and struck out all five.
+  - q: Is a few days enough?
+    a: If nothing important appears after a day or two, you can decide.
+gets:
+  - All reasons in one view
+  - Logical weighing
+  - A less rushed decision
+when:
+  - You face a tough decision
+  - Your mind keeps swinging between sides
+  - You want a simple, time-tested method
+prep:
+  - A sheet with a line down the middle
+  - A pen or marker
+  - A few days if possible
+mistakes:
+  - t: Writing only one side
+    d: Both sides' reasons must be on paper.
+  - t: Not weighing
+    d: Counting is not enough; reason weight matters.
+wrap: Write down the outcome and revisit it a day or two later; if nothing new appears, decide.
+room:
+  inperson: A two-column sheet and pen; for groups, a board with sticky notes.
+  online: A shared two-column table with weighting.
+print:
+  title: Pro/Con List
+  hint: "Decision: ...... ; strike out equal reasons."
+  z1: Pro
+  z2: Con
+  footer: Collab Games Lab · inspired by gamestorming.com

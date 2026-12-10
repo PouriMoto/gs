@@ -1,0 +1,28 @@
+order: 95
+stage: ideate
+mode: diverge
+icon: ear
+minutes:
+  - 15
+  - 45
+people:
+  - 2
+  - 5
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+source: https://gamestorming.com/synesthesia/
+art:
+  - question
+  - person
+  - fill
+  - talk
+  - review
+hero: person
+status: ready

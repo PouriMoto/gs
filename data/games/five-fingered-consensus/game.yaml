@@ -1,0 +1,27 @@
+order: 85
+stage: decide
+mode: converge
+icon: hand
+minutes:
+  - 1
+  - 5
+people:
+  - 3
+  - 100
+inputs:
+  - question
+outputs:
+  - feedback
+formats:
+  - online
+  - inperson
+materials: []
+source: https://gamestorming.com/five-fingered-consensus/
+art:
+  - question
+  - vote
+  - talk
+  - talk
+  - review
+hero: vote
+status: ready

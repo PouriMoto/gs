@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import { href, ui } from '../lib/data.mjs';
+---
+<Base lang="fa" title={ui('fa').p404_t} noindex={true}>
+  <div class="w hero"><h1>۴۰۴</h1><p>{ui('fa').p404_t} · {ui('en').p404_t}</p>
+    <a class="btn" href={href('fa/')}>{ui('fa').home}</a><a class="btn o" href={href('en/')}>{ui('en').home}</a></div>
+</Base>

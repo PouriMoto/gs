@@ -1,0 +1,37 @@
+title: RACI Matrix
+subtitle: Define who is responsible, accountable, consulted and informed
+answer: When responsibilities are unclear, a hard problem lands on someone or everyone and morale drops. You build a RACI matrix (responsible, accountable, consulted, informed) from two lists, tasks and people, and then decide each cell.
+steps:
+  - icon: list
+    t: Write the task list
+    d: Detailed and specific.
+  - icon: users
+    t: Write the people list
+    d: The matrix columns.
+  - icon: table
+    t: Draw the matrix
+    d: Tasks in rows, people in columns.
+  - icon: pencil
+    t: Fill each cell with R, A, C, I
+    d: One accountable per task.
+  - icon: check-check
+    t: Resolve disagreements
+    d: Only one A per task.
+gets:
+  - Clear responsibility for each task
+  - Less ambiguity and tension
+when:
+  - Responsibilities are unclear
+  - A problem has been left without an owner
+prep:
+  - A large table
+  - Lists of tasks and people
+mistakes:
+  - t: Several accountable people
+    d: Each task has one A.
+  - t: General tasks
+    d: Write tasks in detail.
+wrap: Send the matrix to everyone and get approval.
+room:
+  inperson: A large table, sticky notes and markers.
+  online: A shared editable table.

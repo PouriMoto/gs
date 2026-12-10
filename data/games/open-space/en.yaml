@@ -1,0 +1,40 @@
+title: Open Space
+subtitle: An event with no preset agenda; participants build it
+answer: Open Space is a method for hosting large events such as retreats and conferences without a prepared agenda. The group gathers around a guiding purpose and writes its own agenda on a board. People vote with their feet and move between parallel sessions.
+steps:
+  - icon: target
+    t: Announce the guiding purpose
+    d: A clear question or invitation.
+  - icon: clipboard-list
+    t: Build the agenda board
+    d: Everyone proposes a topic.
+  - icon: calendar
+    t: Arrange the agenda on the board
+    d: Time and room for each topic.
+  - icon: footprints
+    t: People move between sessions
+    d: Anyone goes where they are useful.
+  - icon: file-text
+    t: Record and review outcomes
+    d: A short report from each session.
+faq:
+  - q: What are the rules?
+    a: Whoever comes is right; whenever it starts is right.
+gets:
+  - An agenda that comes from participants
+  - Richer solutions from the crowd
+when:
+  - You run a large event or gathering
+  - You trust the group to self-organize
+prep:
+  - A large space with parallel rooms
+  - An agenda board and paper
+mistakes:
+  - t: Controlling the group
+    d: The host must let go.
+  - t: Not recording results
+    d: Each session gives a short report.
+wrap: In a closing circle each person states one short commitment.
+room:
+  inperson: A hall, several parallel spaces, an agenda board and paper.
+  online: Only for small sessions; breakout rooms are needed.

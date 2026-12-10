@@ -1,0 +1,44 @@
+title: Here, There, Everywhere
+subtitle: Write how your behavior will change after you return
+answer: After a meeting, course or article that piques our interest, the real value is in action. This game leads participants to reflect on a broader understanding of what they learned and detail how they will change their behavior when back at work.
+steps:
+  - icon: lightbulb
+    t: Write the key lesson
+    d: What did you learn?
+  - icon: map-pin
+    t: Write "Here"
+    d: What can you use right here?
+  - icon: map
+    t: Write "There"
+    d: In other units or projects.
+  - icon: globe
+    t: Write "Everywhere"
+    d: Across your whole work life.
+  - icon: mic
+    t: Some share with the group
+    d: Or keep it to themselves.
+gets:
+  - Turning learning into action
+  - A broader view of what was learned
+when:
+  - The end of a workshop or course
+  - You want learning to reach action
+prep:
+  - Sticky notes or paper
+  - Ten to thirty minutes
+mistakes:
+  - t: A general outcome
+    d: Write a specific behavior.
+  - t: Forgetting
+    d: Take the note with you.
+wrap: Each person announces one specific behavior change.
+room:
+  inperson: Sticky notes, paper and markers.
+  online: Three board areas with a personal note.
+print:
+  hint: "Lesson: ......"
+  z1: Here
+  z2: There
+  z3: Everywhere
+  title: Here, There, Everywhere
+  footer: Collab Games Lab · inspired by gamestorming.com

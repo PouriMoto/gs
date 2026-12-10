@@ -1,0 +1,53 @@
+title: 7Ps Framework
+subtitle: Check a meeting you are designing across seven dimensions
+answer: "This framework lines up seven dimensions so the meeting you design turns out well: purpose, product, people, process, preparation, pitfalls and practical concerns. Each dimension affects the others, so test the plan together with other people."
+steps:
+  - icon: target
+    t: Write the meeting's purpose
+    d: Why are we holding this meeting?
+  - icon: package-check
+    t: Define the expected product
+    d: What must we have in hand at the end?
+  - icon: users
+    t: Decide who takes part
+    d: Who is needed, and for how long?
+  - icon: route
+    t: Design the process
+    d: Write the order of activities and their timing.
+    tip: If someone attends only part of it, adjust the process.
+  - icon: triangle-alert
+    t: Review preparation, pitfalls and practicalities
+    d: What must be ready, and what could go wrong?
+faq:
+  - q: What exactly are the 7Ps?
+    a: Purpose, product, people, process, preparation, pitfalls and practical concerns such as place and time.
+  - q: Does it work for recurring meetings?
+    a: Yes; revisit "why are we holding this meeting?" now and then so it does not drift.
+gets:
+  - A clear plan for the meeting
+  - A view of how the dimensions connect
+  - A shared purpose and product for everyone
+when:
+  - You are designing a meeting or workshop
+  - A recurring meeting has drifted from its purpose
+  - Several people should shape the design
+prep:
+  - A sheet or board with seven headings
+  - Markers and sticky notes
+  - Invite a few participants to help design
+mistakes:
+  - t: Designing alone
+    d: Involving others in the design is the quickest route to effectiveness.
+  - t: Losing sight of the dimensions
+    d: Keep the 7Ps visible during the meeting.
+  - t: Expecting the plan to hold exactly
+    d: Have a plan and expect it to change.
+wrap: Read the seven dimensions from top to bottom and ask which one is still weak; fix that before the meeting.
+room:
+  inperson: A sheet or board with seven headings; the seven-line list sheet.
+  online: A shared seven-section list everyone can edit.
+print:
+  title: 7Ps Framework
+  hint: Write one line per dimension.
+  z1: Purpose · Product · People · Process · Preparation · Pitfalls · Practical concerns
+  footer: Collab Games Lab · inspired by gamestorming.com

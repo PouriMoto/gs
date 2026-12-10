@@ -1,0 +1,40 @@
+title: Button
+subtitle: Pass the speaking turn around with an object
+answer: A group rule says everyone speaks once before anyone speaks twice, but round-robin turns drain energy. In Button, whoever finishes passes the button to someone else; turns become unpredictable and everyone listens.
+steps:
+  - icon: circle-dot
+    t: Choose a button or object
+    d: Any small thing.
+  - icon: help-circle
+    t: State the question
+    d: For the group's discussion.
+  - icon: mic
+    t: The button holder speaks
+    d: Others listen.
+  - icon: hand
+    t: Pass it to someone else
+    d: Someone who has not spoken.
+  - icon: check-check
+    t: After a full round, open up
+    d: Everyone has spoken once.
+faq:
+  - q: What if someone declines?
+    a: They may pass.
+gets:
+  - Everyone gets heard
+  - More attention to what others say
+when:
+  - You hold a group discussion or brainstorm
+  - Round-robin turns have become dull
+prep:
+  - A small object
+  - A clear question
+mistakes:
+  - t: Passing to the neighbor
+    d: Stick to unpredictability.
+  - t: Forgetting quiet people
+    d: Call on the last ones too.
+wrap: Ask everyone what difference the method made.
+room:
+  inperson: A small object and a circle of chairs.
+  online: An indicator showing whose turn it is.

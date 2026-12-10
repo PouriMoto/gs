@@ -1,0 +1,45 @@
+title: Build the Checklist
+subtitle: Build an orderly shared checklist for group work
+answer: In complex work, equally important tasks can overload the mind. Making a checklist forces a talk about the order and importance of tasks. Disagreements surface, and the team builds a shared, clear, usable list.
+steps:
+  - icon: help-circle
+    t: State the checklist's purpose
+    d: What is it for?
+  - icon: sticky-note
+    t: Everyone writes all tasks
+    d: One task per note.
+  - icon: arrow-down-up
+    t: Set order and importance
+    d: With a brief discussion.
+  - icon: trash-2
+    t: Remove the extras
+    d: Only the essentials.
+  - icon: check-check
+    t: Read the final checklist
+    d: One person owns upkeep.
+faq:
+  - q: Where should a checklist be used?
+    a: Where forgetting is dangerous or costly.
+gets:
+  - A shared, dependable list
+  - Hidden team disagreements resolved
+when:
+  - Starting a project or repeated process
+  - You want fewer mistakes
+prep:
+  - Sticky notes and a board
+  - A timer
+mistakes:
+  - t: An endless list
+    d: Keep it short and essential.
+  - t: No owner
+    d: Assign one person.
+wrap: Test the checklist once on a real task.
+room:
+  inperson: Sticky notes, markers and a wall.
+  online: A shared list with prioritizing.
+print:
+  hint: "Task: ......"
+  z1: Tasks
+  title: Build the Checklist
+  footer: Collab Games Lab · inspired by gamestorming.com

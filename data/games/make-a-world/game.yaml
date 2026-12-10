@@ -1,0 +1,28 @@
+order: 89
+stage: plan
+mode: diverge
+icon: box
+minutes:
+  - 45
+  - 90
+people:
+  - 8
+  - 20
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/make-a-world/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

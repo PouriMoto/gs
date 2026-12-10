@@ -1,0 +1,10 @@
+---
+import Icon from './Icon.astro'; import BuyBox from './BuyBox.astro';
+import { href, L, ui, money, productGames } from '../lib/data.mjs';
+const { p, lang } = Astro.props, u = ui(lang), t = L(p, lang), ok = p.stock > 0, to = href(`${lang}/shop/${p.id}/`);
+const q = [p.fa.t, p.en.t, p.fa.d, p.en.d].join(' ').toLowerCase();
+---
+<div class="card prod" data-c={p.cat} data-g={productGames(p).join(' ')} data-s={ok ? '1' : '0'} data-q={q}>
+  <a class="pic" href={to} aria-hidden="true" tabindex="-1"><Icon name={p.icon} size={44} /></a>
+  <h3><a href={to}>{t.t}</a></h3><p>{t.d}</p><b>{money(p.price, lang)}</b><BuyBox p={p} lang={lang} />
+</div>

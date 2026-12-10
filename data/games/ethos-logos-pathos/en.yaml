@@ -1,0 +1,44 @@
+title: Ethos, Logos, Pathos
+subtitle: Judge a message with Aristotle's three elements
+answer: In the fourth century BC Aristotle laid the groundwork for persuasive communication. Playing your audience, you score a message such as a value proposition from one to ten on credibility, logic and emotion to see where persuasion is weak.
+steps:
+  - icon: help-circle
+    t: Choose the message
+    d: Such as a value proposition.
+  - icon: users
+    t: Step into the audience's role
+    d: Read it from their view.
+  - icon: star
+    t: Score ethos
+    d: "Credibility: who are you?"
+  - icon: star
+    t: Score logos and pathos
+    d: Clear logic and lasting emotion?
+  - icon: check-check
+    t: Strengthen the weakest element
+    d: Write one action.
+gets:
+  - A clear view of a message's persuasive strengths and weaknesses
+  - Targeted rewriting
+when:
+  - Before presenting or selling
+  - You want a more persuasive message
+prep:
+  - A ready message
+  - Three columns and scoring
+mistakes:
+  - t: Reading from your own view
+    d: Read as the audience.
+  - t: Unexplained scores
+    d: Write the reason for each score.
+wrap: Rewrite the message strengthening the weakest element.
+room:
+  inperson: Three-column worksheet, sticky notes and markers.
+  online: A three-column table with scores.
+print:
+  hint: "Message: ......"
+  z1: Ethos (credibility)
+  z2: Logos (logic)
+  z3: Pathos (emotion)
+  title: Ethos, Logos, Pathos
+  footer: Collab Games Lab · inspired by gamestorming.com

@@ -1,0 +1,29 @@
+order: 54
+stage: decide
+mode: converge
+icon: map
+minutes:
+  - 15
+  - 120
+people:
+  - 5
+  - 30
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - dots
+source: https://gamestorming.com/value-map/
+art:
+  - zones
+  - fill
+  - dots
+  - rank
+  - review
+hero: rank
+status: ready

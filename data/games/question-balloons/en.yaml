@@ -1,0 +1,37 @@
+title: Question Balloons
+subtitle: Float questions throughout the meeting
+answer: Handling questions is one of the hardest parts of a meeting. In this game each person writes questions on balloons or notes and floats them during the session. The status of questions is visible, helping manage the group's energy.
+steps:
+  - icon: pen-tool
+    t: Give each person a marker and balloon
+    d: One or more questions.
+  - icon: help-circle
+    t: They write the questions
+    d: Whenever they come to mind.
+  - icon: send
+    t: Float the questions
+    d: In a set place.
+  - icon: mic
+    t: Answer at the right moment
+    d: In order or in groups.
+  - icon: check-check
+    t: Review the remaining questions
+    d: At the end.
+gets:
+  - Visible management of questions
+  - Hearing questions without interrupting
+when:
+  - A talk or workshop with many questions
+  - Participants are shy
+prep:
+  - Balloons or paper and markers
+  - A display place
+mistakes:
+  - t: Not answering
+    d: Each question must be seen.
+  - t: Too many questions
+    d: Cluster them.
+wrap: Write unanswered questions with an owner.
+room:
+  inperson: Balloons, markers and tape.
+  online: A floating questions section on the board.

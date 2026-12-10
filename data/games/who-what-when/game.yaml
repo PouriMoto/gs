@@ -1,0 +1,32 @@
+order: 43
+stage: plan
+mode: converge
+icon: calendar-clock
+minutes:
+  - 15
+  - 30
+people:
+  - 1
+  - 10
+inputs:
+  - items
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+  - sticky
+source: https://gamestorming.com/whowhatwhen-matrix/
+art:
+  - question
+  - fill
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 3
+status: ready

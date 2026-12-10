@@ -1,0 +1,44 @@
+title: Heart, Hand, Mind
+subtitle: Judge a topic through three lenses
+answer: "Significant products and activities appeal to the whole person. You examine a topic through three lenses: heart (emotional), hand (tangible and practical) and mind (logical). List the features for each, score them from one to ten and see strengths and weaknesses."
+steps:
+  - icon: help-circle
+    t: Choose the topic
+    d: A product, activity or plan.
+  - icon: columns-3
+    t: Write the three lenses
+    d: Heart, hand, mind.
+  - icon: list
+    t: List each lens's features
+    d: What appeals?
+  - icon: star
+    t: Score each lens from 1 to 10
+    d: See the weak points.
+  - icon: check-check
+    t: Strengthen the weakest lens
+    d: Write one action.
+gets:
+  - A whole picture of an idea's appeal
+  - A clear view of weak points
+when:
+  - You want to evaluate a product
+  - You assess an idea before executing
+prep:
+  - Three columns and scoring
+  - Sticky notes
+mistakes:
+  - t: Only logic
+    d: Emotion and practice matter too.
+  - t: Unexplained scores
+    d: Write the reason for each score.
+wrap: Define one action for the weakest lens.
+room:
+  inperson: Three-column worksheet, sticky notes and markers.
+  online: A three-column table with scores.
+print:
+  hint: "Topic: ......"
+  z1: Heart (feeling)
+  z2: Hand (practice)
+  z3: Mind (logic)
+  title: Heart, Hand, Mind
+  footer: Collab Games Lab · inspired by gamestorming.com

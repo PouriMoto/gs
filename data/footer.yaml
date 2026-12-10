@@ -1,0 +1,4 @@
+# ستون‌های فوتر؛ path نسبت به زبان است (مثلاً games/ → /fa/games/)
+- { id: product, fa: محصول, en: Product, links: [ { path: "games/", fa: بازی‌ها, en: Games }, { path: "recipes/", fa: دستور جلسه, en: Agendas }, { path: "shop/", fa: فروشگاه, en: Shop }, { path: "pricing/", fa: قیمت‌ها, en: Pricing } ] }
+- { id: learn,   fa: یادگیری, en: Learn, links: [ { path: "articles/", fa: مقالات, en: Articles }, { path: "games/", fa: "راهنمای بازی‌ها", en: Game guides } ] }
+- { id: company, fa: درباره, en: Company, links: [ { path: "about/", fa: درباره ما, en: About }, { path: "contact/", fa: تماس, en: Contact }, { path: "terms/", fa: قوانین, en: Terms }, { path: "privacy/", fa: حریم خصوصی, en: Privacy }, { path: "shipping/", fa: "ارسال و بازگشت", en: "Shipping & returns" } ] }

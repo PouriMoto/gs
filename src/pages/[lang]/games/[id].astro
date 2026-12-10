@@ -1,0 +1,57 @@
+---
+import fs from 'node:fs';
+import Base from '../../../layouts/Base.astro'; import Icon from '../../../components/Icon.astro'; import Scene from '../../../components/Scene.astro'; import ShopTile from '../../../components/ShopTile.astro';
+import { LANGS, href, L, ui, money, stages, ready, related, glossary, materials, hasPrint, productsFor, gameImages, SITE_URL } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.flatMap(lang => ready().map(g => ({ params: { lang, id: g.id }, props: { g } })));
+const { lang, id } = Astro.params, { g } = Astro.props; const u = ui(lang), t = g.tx[lang], s = stages().find(x => x.id === g.stage), gl = L(glossary()[g.mode], lang);
+const img = n => { const f = `step${n}.webp`; return fs.existsSync(`public/img/games/${g.id}/${f}`) ? href(`img/games/${g.id}/${f}`) : null; };
+const im = gameImages(id), cap = x => ({ by: x.by, url: x.by_url, via: x.via });
+const rel = related(g), prods = productsFor(g), pr = hasPrint(g), mats = materials().filter(m => g.materials.includes(m.id)), a1 = prods.find(p => p.game === id);
+const url = new URL(href(`${lang}/games/${id}/`), SITE_URL).href, nm = m => L(m, lang);
+const toc = [['glance', u.g_glance], ['format', u.g_format], ['when', u.g_when], ['prep', u.g_prep], ['steps', u.g_steps], ...(im.length > 1 ? [['photos', u.g_photos]] : []), ['mistakes', u.g_mistakes], ['wrap', u.g_wrap], ['faq', u.g_faq], ['reviews', u.g_reviews]];
+const ld = [{ '@context': 'https://schema.org', '@type': 'HowTo', name: t.title, description: t.answer, totalTime: `PT${g.minutes[1]}M`, ...(im.length ? { image: im.map(x => x.src) } : {}), url, inLanguage: lang,
+  supply: mats.map(m => ({ '@type': 'HowToSupply', name: nm(m) })), step: t.steps.map((x, i) => ({ '@type': 'HowToStep', position: i + 1, name: x.t, text: x.d + (x.tip ? ' ' + x.tip : ''), url: `${url}#step-${i + 1}` })) },
+  ...(t.faq ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: t.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [])];
+---
+<Base lang={lang} title={`${t.title} — ${t.subtitle}`} desc={`${t.subtitle}. ${t.answer}`.slice(0, 158)} alt={`games/${id}/`} ld={ld} og="article" img={im[0]?.src} crumbs={[[u.games, `${lang}/games/`], [t.title, `${lang}/games/${id}/`]]}>
+<div class="guide" style={`--c:${s.c}`}><div class="w gl">
+  <nav class="toc" aria-label={u.g_toc}><b>{u.g_toc}</b><ol>{toc.filter(x => x[0] !== 'faq' || t.faq).map(([k, v]) => <li><a href={`#${k}`}>{v}</a></li>)}</ol></nav>
+  <article>
+    <a href={href(`${lang}/games/`)} class="back"><Icon name="arrow-right" size={16} />{u.back}</a>
+    <header class="gh"><span class="eyebrow"><Icon name={s.icon} size={16} />{L(s, lang)} · {gl.t}</span><h1>{t.title}</h1><p class="lead">{t.subtitle}</p>
+      <ul class="facts"><li><Icon name="clock" size={18} />{g.minutes[0]}–{g.minutes[1]} {u.min}</li><li><Icon name="users" size={18} />{g.people[0]}–{g.people[1]} {u.ppl}</li>{pr && <li><Icon name="printer" size={18} />{u.print_free}</li>}</ul></header>
+
+    <section id="glance" class="glance">{im[0] ? (() => { const x = im[0]; return <figure class="photo"><img src={x.src} alt={x.alt || t.title} width={x.w} height={x.h} referrerpolicy="no-referrer" /><figcaption>{u.g_img}: <a href={x.by_url} rel="nofollow noopener" target="_blank">{x.by}</a>{x.via && <> · {u.g_via} {x.via}</>}</figcaption></figure>; })() : <Scene name={g.hero} label={t.title} cls="hero" />}
+      <dl><dt><Icon name="target" size={20} />{u.g_does}</dt><dd>{t.answer}</dd>
+        <dt><Icon name="package-check" size={20} />{u.g_needs}</dt><dd><ul class="chips">{mats.map(m => <li><Icon name={m.icon} size={16} />{nm(m)}</li>)}<li><Icon name="users" size={16} />{g.people[0]}–{g.people[1]} {u.ppl}</li><li><Icon name="clock" size={16} />{g.minutes[0]}–{g.minutes[1]} {u.min}</li></ul></dd>
+        <dt><Icon name="trophy" size={20} />{u.g_gets}</dt><dd><ul class="ticks">{t.gets.map(x => <li><Icon name="check" size={18} />{x}</li>)}</ul></dd></dl></section>
+
+    <section id="format" class="fmt"><h2>{u.g_format}</h2>
+      <input type="radio" name="f" id="f-in" checked /><input type="radio" name="f" id="f-on" />
+      <div class="tabs"><label for="f-in"><Scene name="inperson" label={u.g_inperson} /><b>{u.g_inperson}</b><small>{u.g_inperson_s}</small></label>
+        <label for="f-on"><Scene name="online" label={u.g_online} /><b>{u.g_online}</b><small>{u.g_online_s}</small></label></div>
+      <div class="panel p-in"><p>{t.room.inperson}</p><ul class="chips">{mats.map(m => <li><Icon name={m.icon} size={16} />{nm(m)}</li>)}</ul>
+        {pr && <p class="cta"><a class="btn" href={href(`${lang}/print/${id}/`)}><Icon name="printer" />{u.g_ws}</a><small>{u.g_ws_s}</small></p>}
+      </div>
+      <div class="panel p-on"><p>{t.room.online}</p><p class="note">{u.g_online_soon}</p>
+        {g.links?.map(k => <a class="lnk" href={k.url} rel="nofollow noopener" target="_blank"><Icon name="external-link" size={16} />{L(k.label, lang) || u.play_ext}</a>)}</div></section>
+
+    <section id="when"><h2>{u.g_when}</h2><ul class="ticks">{t.when.map(x => <li><Icon name="check" size={18} />{x}</li>)}</ul></section>
+    <section id="prep"><h2>{u.g_prep}</h2><ol class="prep">{t.prep.map(x => <li>{x}</li>)}</ol></section>
+
+    <section id="steps"><h2>{u.g_steps}</h2><ol class="gsteps">{t.steps.map((x, i) => <li id={`step-${i + 1}`}>
+      <div class="tx"><span class="n">{i + 1}</span><h3>{x.t}</h3><p>{x.d}</p>{x.tip && <p class="tip"><Icon name="lightbulb" size={20} /><span><b>{u.g_tip}:</b> {x.tip}</span></p>}</div>
+      <figure>{img(i + 1) ? <img src={img(i + 1)} alt={x.t} loading="lazy" width="640" height="400" /> : <Scene name={g.art?.[i] || 'wall'} label={x.t} />}</figure></li>)}</ol></section>
+
+    {im.length > 1 && <section id="photos"><h2>{u.g_photos}</h2><div class="gal">{im.slice(1).map(x => <figure class="photo"><img src={x.src} alt={x.alt || t.title} width={x.w} height={x.h} loading="lazy" referrerpolicy="no-referrer" /><figcaption>{u.g_img}: <a href={x.by_url} rel="nofollow noopener" target="_blank">{x.by}</a>{x.via && <> · {u.g_via} {x.via}</>}</figcaption></figure>)}</div></section>}
+
+    <section id="mistakes"><h2>{u.g_mistakes}</h2><ul class="mist">{t.mistakes.map(x => <li><Icon name="triangle-alert" size={20} /><span><b>{x.t}</b> {x.d}</span></li>)}</ul></section>
+    <section id="wrap"><h2>{u.g_wrap}</h2><p class="tip"><Icon name="sparkles" size={20} /><span>{t.wrap}</span></p></section>
+
+    {(rel.prev.length > 0 || rel.next.length > 0) && <section id="next"><h2>{u.before} · {u.after}</h2><ul class="nx">{[...rel.prev, ...rel.next].map(x => <li><Icon name={x.icon} size={18} />{x.status === 'ready' ? <a href={href(`${lang}/games/${x.id}/`)}>{x.tx[lang].title}</a> : <span>{x.tx[lang].title} <small>({u.g_soon})</small></span>}<small>{x.tx[lang].subtitle}</small></li>)}</ul></section>}
+    {prods.length > 0 && <section id="shop"><h2>{u.g_shop}</h2><div class="track">{[...prods].sort((x, y) => (y.game === id) - (x.game === id)).map(p => <ShopTile p={p} lang={lang} />)}</div></section>}
+    {t.faq && <section id="faq"><h2>{u.g_faq}</h2>{t.faq.map(f => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>}
+    <section id="reviews"><h2>{u.g_reviews}</h2><p class="empty"><Icon name="message-circle" size={22} />{u.g_reviews_soon}</p></section>
+    {g.source && <p class="src"><Icon name="link" size={14} /> {u.source}: <a href={g.source} rel="noopener" target="_blank">{new URL(g.source).hostname}</a></p>}
+  </article></div></div>
+</Base>

@@ -1,0 +1,24 @@
+---
+import Base from '../../../layouts/Base.astro'; import Icon from '../../../components/Icon.astro';
+import { LANGS, href, ui, ready, hasPrint, printSvg, products, stages } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.flatMap(lang => ready().filter(hasPrint).map(g => ({ params: { lang, id: g.id }, props: { g } })));
+const { lang, id } = Astro.params, { g } = Astro.props, u = ui(lang), t = g.tx[lang], a1 = products().find(p => p.game === id && p.cat === 'print');
+const c = stages().find(x => x.id === g.stage).c;
+---
+<Base lang={lang} title={`${u.print_t}: ${t.title}`} desc={t.answer.slice(0, 155)} alt={`print/${id}/`} crumbs={[[u.games, `${lang}/games/`], [t.title, `${lang}/games/${id}/`], [u.print_t, `${lang}/print/${id}/`]]}>
+  <div class="w noprint" style={`--c:${c}`}>
+    <a href={href(`${lang}/games/${id}/`)} class="chip"><Icon name="arrow-right" size={16} />{t.title}</a>
+    <h1 style="margin:12px 0 4px">{u.print_t}: {t.title}</h1><p style="margin:0;color:var(--mu)">{u.print_free}</p>
+    <div class="meta"><b>{u.print_size}</b><button class="chip on" data-size="A4">A4</button><button class="chip" data-size="A3">A3</button>
+      <button class="btn" id="pr"><Icon name="printer" />{u.print_btn}</button>
+      <a class="btn o" href={href(`${lang}/print/${id}.svg`)} download={`${id}-${lang}.svg`}><Icon name="download" />{u.print_dl}</a>
+      {a1 && <a class="btn o" href={href(`${lang}/shop/${a1.id}/`)}><Icon name="shopping-cart" />{u.print_a1}</a>}</div>
+  </div>
+  <div class="w"><div class="sheet" set:html={printSvg(g, lang, true)} /></div>
+</Base>
+<script>
+  const st = document.createElement('style'); document.head.append(st);
+  const set = s => { st.textContent = `@page{size:${s} landscape;margin:8mm}`; document.querySelectorAll('[data-size]').forEach(b => b.classList.toggle('on', b.dataset.size === s)); };
+  document.querySelectorAll('[data-size]').forEach(b => b.addEventListener('click', () => set(b.dataset.size)));
+  document.getElementById('pr')?.addEventListener('click', () => window.print()); set('A4');
+</script>

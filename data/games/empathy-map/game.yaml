@@ -1,0 +1,14 @@
+status: ready          # ready | draft
+order: 1
+stage: understand      # id از stages.yaml
+mode: diverge          # diverge | converge | neutral
+icon: smile            # نام آیکن Lucide
+minutes: [20, 30]
+people: [1, 8]
+inputs: [stakeholder, question]
+outputs: [insights]
+formats: [online, inperson]
+materials: [poster, sticky, marker]
+source: https://gamestorming.com/empathy-map/
+art: [person, question, zones, fill, review]   # صحنه هر گام (src/lib/scenes.mjs)؛ با تصویر واقعی قابل‌تعویض
+hero: zones

@@ -1,0 +1,33 @@
+status: ready
+order: 3
+stage: open
+mode: diverge
+icon: handshake
+minutes:
+  - 15
+  - 30
+people:
+  - 3
+  - 12
+inputs:
+  - stakeholder
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/fof/
+art:
+  - person
+  - wall
+  - zones
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: hub
+  n: 3

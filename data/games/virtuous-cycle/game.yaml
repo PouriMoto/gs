@@ -1,0 +1,30 @@
+order: 98
+stage: plan
+mode: diverge
+icon: refresh-ccw
+minutes:
+  - 45
+  - 90
+people:
+  - 4
+  - 12
+inputs:
+  - stakeholder
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/virtuous-cycle/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

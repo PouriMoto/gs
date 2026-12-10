@@ -1,0 +1,29 @@
+order: 103
+stage: plan
+mode: diverge
+icon: trees
+minutes:
+  - 30
+  - 30
+people:
+  - 5
+  - 15
+inputs:
+  - concept
+outputs:
+  - clusters
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/prune-the-future/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+status: ready

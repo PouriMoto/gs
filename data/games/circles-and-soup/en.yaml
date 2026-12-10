@@ -1,0 +1,45 @@
+title: Circles and Soup
+subtitle: Know what is in your control and what is not
+answer: 'In retrospectives, "someone should" and "if only you could" kill practical ideas. This game from Diana Larsen splits factors into three: controllable, influenceable and unchangeable. Knowing these limits lets you build effective plans.'
+steps:
+  - icon: circle
+    t: Draw the three circles
+    d: Control, influence, soup.
+  - icon: sticky-note
+    t: Write the factors
+    d: One factor per note.
+  - icon: hand
+    t: Place each in the right circle
+    d: The group decides together.
+  - icon: lightbulb
+    t: Write actions for the first two circles
+    d: Control and influence.
+  - icon: check-check
+    t: Adapt to the soup
+    d: What do we accept?
+gets:
+  - Focus on controllable factors
+  - Less blame in retrospectives
+when:
+  - A retrospective has slid into blame
+  - You want to build a practical plan
+prep:
+  - Three circles on a board
+  - Sticky notes
+mistakes:
+  - t: Trying to control the soup
+    d: Accept it.
+  - t: A list with no action
+    d: Write actions for the circles.
+wrap: Choose one doable action for each circle.
+room:
+  inperson: Three nested circles, sticky notes and markers.
+  online: A shared board with three circles.
+print:
+  hint: "Topic: ......"
+  z1: Team
+  z2: We control
+  z3: We influence
+  z4: Soup
+  title: Circles and Soup
+  footer: Collab Games Lab · inspired by gamestorming.com

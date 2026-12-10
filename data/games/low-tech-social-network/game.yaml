@@ -1,0 +1,27 @@
+order: 71
+stage: open
+mode: neutral
+icon: network
+minutes:
+  - 25
+  - 40
+people:
+  - 20
+  - 200
+inputs: []
+outputs:
+  - feedback
+formats:
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/low-tech-social-network/
+art:
+  - person
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

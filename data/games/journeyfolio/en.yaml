@@ -1,0 +1,37 @@
+title: JourneyFolio
+subtitle: Arrange your path and portfolio with your own narrative
+answer: "Looking for a job is stressful, and a résumé can feel incomplete. JourneyFolio is a framework that arranges your path and portfolio with your own narrative: projects, skills and the small details that make you you. The result is a multi-dimensional story of yourself."
+steps:
+  - icon: help-circle
+    t: Write your goal
+    d: What work do you want?
+  - icon: clipboard-list
+    t: List your projects
+    d: The most important ones.
+  - icon: sparkles
+    t: Add skills and details
+    d: What sets you apart?
+  - icon: book-open
+    t: Write your narrative
+    d: Connect the path.
+  - icon: check-check
+    t: Review the final version
+    d: Read it to others.
+gets:
+  - A multi-dimensional professional story
+  - Confidence in introducing yourself
+when:
+  - You are job hunting
+  - Your résumé does not feel enough
+prep:
+  - A list of projects and skills
+  - Paper or slides
+mistakes:
+  - t: A dry résumé
+    d: Add story and detail.
+  - t: A list with no links
+    d: Narrate the path.
+wrap: Read one sentence of your narrative aloud.
+room:
+  inperson: Paper, markers and sticky notes.
+  online: Slides or a shared board.

@@ -1,0 +1,43 @@
+title: Flip It
+subtitle: Turn challenges into opportunities
+answer: Perspectives are made, not born. The group writes challenges on sheets and then flips each into an opportunity and a doable suggestion. Instead of rehashing problems, the result is a list of feasible steps.
+steps:
+  - icon: list
+    t: Write the challenges
+    d: One challenge per note.
+  - icon: refresh-cw
+    t: Flip each challenge
+    d: What opportunity is in it?
+  - icon: sticky-note
+    t: Write doable suggestions
+    d: A few steps per opportunity.
+  - icon: layout-grid
+    t: Place suggestions side by side
+    d: Cluster similar ones.
+  - icon: check-check
+    t: Select a few suggestions
+    d: For action.
+gets:
+  - A positive, practical view of problems
+  - A list of feasible suggestions
+when:
+  - The group is stuck complaining
+  - You want to turn talk toward solutions
+prep:
+  - Four to eight large sheets
+  - Sticky notes and markers
+mistakes:
+  - t: Superficial flipping
+    d: Suggestions must be practical.
+  - t: Staying in complaint
+    d: Each problem gets an opportunity.
+wrap: Write three suggestions with an owner and time.
+room:
+  inperson: Large sheets on the wall, sticky notes and markers.
+  online: A shared board with "challenge" and "opportunity" columns.
+print:
+  hint: "Topic: ......"
+  z1: Challenge
+  z2: Opportunity
+  title: Flip It
+  footer: Collab Games Lab · inspired by gamestorming.com

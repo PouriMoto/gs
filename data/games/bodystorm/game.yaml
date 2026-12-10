@@ -1,0 +1,32 @@
+status: ready
+order: 5
+stage: ideate
+mode: diverge
+icon: footprints
+minutes:
+  - 15
+  - 30
+people:
+  - 3
+  - 12
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/bodystorming/
+art:
+  - person
+  - inperson
+  - talk
+  - fill
+  - review
+hero: inperson
+sheet:
+  tpl: flow
+  n: 3

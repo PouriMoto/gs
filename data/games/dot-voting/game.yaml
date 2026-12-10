@@ -1,0 +1,14 @@
+status: ready
+order: 2
+stage: decide
+mode: converge
+icon: circle-dot
+minutes: [15, 30]
+people: [3, 20]
+inputs: [items]
+outputs: [ranked-items]
+formats: [online, inperson]
+materials: [sticky, dots, marker]
+source: https://gamestorming.com/dot-voting/
+art: [wall, dots, vote, rank, talk]   # صحنه هر گام (src/lib/scenes.mjs)؛ با تصویر واقعی قابل‌تعویض
+hero: vote

@@ -1,0 +1,33 @@
+order: 32
+stage: understand
+mode: neutral
+icon: handshake
+minutes:
+  - 60
+  - 90
+people:
+  - 3
+  - 10
+inputs:
+  - stakeholder
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/give-and-take-matrix/
+art:
+  - person
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: grid
+  n: 1
+status: ready

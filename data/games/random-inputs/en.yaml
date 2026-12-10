@@ -1,0 +1,45 @@
+title: Random Inputs
+subtitle: Use unrelated words to find ideas beyond habit
+answer: In this game random words are linked to a topic to pull thinking out of its usual track. Each time a word is drawn, the group writes many ideas using broad, even silly connections. Afterwards you cluster the most interesting ideas and choose among them.
+steps:
+  - icon: dices
+    t: Build a random word list
+    d: Fifty to seventy nouns unrelated to the group's work.
+  - icon: help-circle
+    t: Write the topic
+    d: On the shared surface, such as a new campaign.
+  - icon: shuffle
+    t: Draw and read a word
+    d: Draw a quick picture of it too.
+  - icon: sticky-note
+    t: Everyone writes ideas
+    d: Link the word to the topic, even oddly.
+  - icon: check-check
+    t: Pick the appealing ideas
+    d: Vote and move on.
+faq:
+  - q: Where do the words come from?
+    a: A book, dictionary or any custom list.
+gets:
+  - Out-of-the-box ideas
+  - A playful tone without fear of judgment
+when:
+  - You are stuck on a topic
+  - The team thinks in repeated patterns
+prep:
+  - Fifty to seventy words on separate slips
+  - A container to draw from
+mistakes:
+  - t: Related words
+    d: Words must stay far from the group's work.
+  - t: Censoring ideas
+    d: Write the odd ones too.
+wrap: Choose the top three ideas and write each one's next step.
+room:
+  inperson: Word slips, a container, sticky notes and markers.
+  online: Words are shown with a random picker.
+print:
+  hint: "Topic: ......"
+  z1: Ideas
+  title: Random Inputs
+  footer: Collab Games Lab · inspired by gamestorming.com

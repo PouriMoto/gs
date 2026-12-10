@@ -1,0 +1,28 @@
+order: 64
+stage: ideate
+mode: diverge
+icon: utensils
+minutes:
+  - 30
+  - 90
+people:
+  - 3
+  - 30
+inputs:
+  - question
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/back-of-the-napkin/
+art:
+  - question
+  - fill
+  - talk
+  - vote
+  - review
+hero: fill
+status: ready

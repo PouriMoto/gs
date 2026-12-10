@@ -1,0 +1,48 @@
+title: Cover Story
+subtitle: Write the dream future as a magazine cover story
+answer: "Cover Story is a game of imagination: the group pretends a brilliant future has happened and a respected magazine has put it on its cover. It builds the cover, headlines, sidebars and quotes, so the group thinks big and plants seeds of the desired future."
+steps:
+  - icon: newspaper
+    t: Prepare the magazine template
+    d: Cover, headlines, sidebars, quotes.
+  - icon: users
+    t: Four to six people per group
+    d: One big template per group.
+  - icon: pencil
+    t: Draw the cover and write headlines
+    d: Set doubts about problems aside.
+  - icon: quote
+    t: Write quotes and sidebars
+    d: Who says what?
+  - icon: presentation
+    t: Present the covers
+    d: Discuss what they share.
+faq:
+  - q: How bold should we be?
+    a: Bold enough for a famous magazine cover.
+gets:
+  - A shared, inspiring vision
+  - A tangible picture of success
+when:
+  - You are working on vision or strategy
+  - The team thinks cautiously
+prep:
+  - A large magazine template per group
+  - Markers and big sheets
+mistakes:
+  - t: Falling back to realism
+    d: Be bold first.
+  - t: General headlines
+    d: Write specific ones.
+wrap: Each group announces one element shared across the covers.
+room:
+  inperson: A large template, markers and a wall.
+  online: A shared board with four areas.
+print:
+  hint: "Magazine: ......"
+  z1: Cover
+  z2: Headlines
+  z3: Sidebars
+  z4: Quotes
+  title: Cover Story
+  footer: Collab Games Lab · inspired by gamestorming.com

@@ -1,0 +1,96 @@
+# فهرست تصاویر مورد نیاز — هر خط یک تصویر. تا وقتی فایل نباشد، آیکن جایگزین نمایش داده می‌شود.
+# قاعده: همه تصاویر با همین {STYLE} ساخته شوند تا یکپارچه بمانند. فرمت WebP، حداکثر ۸۰ کیلوبایت.
+STYLE: minimal flat vector illustration, thin hand-drawn dark outline, white background, pink accent (#D81B60) plus one soft stage color, simple people with round heads, no text, no shadows, lots of white space
+
+id: home-hero
+path: public/img/home-hero.webp
+size: 1600x900 (16:9)
+prompt: {STYLE} a small team around a big wall of colorful sticky notes, playful and calm
+
+id: og-default
+path: public/img/og-default.webp
+size: 1200x630
+prompt: {STYLE} a dice and sticky notes, centered composition with empty left third
+
+id: dot-voting-step1
+path: public/img/games/dot-voting/step1.webp
+size: 560x440 (برای مراحل ۱ تا ۵ همین اندازه)
+prompt: {STYLE} a wall with many sticky notes in a tidy grid
+
+id: dot-voting-step2
+path: public/img/games/dot-voting/step2.webp
+size: 560x440
+prompt: {STYLE} one hand giving five round pink stickers to a person
+
+id: dot-voting-step3
+path: public/img/games/dot-voting/step3.webp
+size: 560x440
+prompt: {STYLE} three people placing round stickers on sticky notes at the same time
+
+id: dot-voting-step4
+path: public/img/games/dot-voting/step4.webp
+size: 560x440
+prompt: {STYLE} sticky notes sorted in a vertical list, top note has many dots
+
+id: dot-voting-step5
+path: public/img/games/dot-voting/step5.webp
+size: 560x440
+prompt: {STYLE} team talking around the top two notes, speech bubbles without text
+
+id: empathy-map-step1
+path: public/img/games/empathy-map/step1.webp
+size: 560x440
+prompt: {STYLE} a large circle drawn as a side-profile head with simple face, name tag below
+
+id: empathy-map-step2
+path: public/img/games/empathy-map/step2.webp
+size: 560x440
+prompt: {STYLE} a head profile with a big question mark above it
+
+id: empathy-map-step3
+path: public/img/games/empathy-map/step3.webp
+size: 560x440
+prompt: {STYLE} a head profile divided into five areas with icons: brain, heart, mouth, hand, ear
+
+id: empathy-map-step4
+path: public/img/games/empathy-map/step4.webp
+size: 560x440
+prompt: {STYLE} a person writing sticky notes while imagining another person in a thought bubble
+
+id: empathy-map-step5
+path: public/img/games/empathy-map/step5.webp
+size: 560x440
+prompt: {STYLE} two people reviewing a finished empathy map, some areas empty
+
+# ── تصاویر مرجع خزنده (فقط لینک؛ دانلود نشود؛ برای الهام سبک/ترکیب‌بندی) ──
+ref: affinity
+  - https://i0.wp.com/farm3.static.flickr.com/2332/2193597946_b94125cac7.jpg (500x375)
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_603.png (508x418)
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_602.png (407x329)
+ref: bodystorm
+  - https://i0.wp.com/farm3.static.flickr.com/2653/3763798434_99470b7723.jpg (500x375)
+ref: cardsort
+  - https://i0.wp.com/farm1.static.flickr.com/105/277522874_6049afc17c.jpg (500x338)
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_604.png (544x432)
+ref: dot-voting
+  - https://i0.wp.com/farm4.static.flickr.com/3120/5713611646_e71c23e6fe.jpg (500x313)
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_605.png (335x420)
+ref: empathy-map
+  - https://i0.wp.com/farm3.static.flickr.com/2170/2367300595_0bcf1e3395.jpg (nullxnull)
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2017/07/Empathy-Map-006-PNG.png (980x634)
+ref: fof
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/06/Screen-Shot-2018-06-07-at-2.22.03-PM.png (619x316)
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/06/mapping-matrixed-orgs.gif (400x225)
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/06/mapping-orgs-2.gif (400x225)
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/06/mapping-orgs-3.gif (400x225)
+ref: forced
+  - https://i0.wp.com/farm4.static.flickr.com/3035/2368163332_ca0a49c64f.jpg (500x349)
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_606.png (430x444)
+ref: pd
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/12/PlusDelta.png (508x412)
+  - https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/12/PlusDelta1-PlayNow.png (250x250)
+ref: postup
+  - https://i0.wp.com/farm3.static.flickr.com/2022/2192733751_8d7d8a2501.jpg (nullxnull)
+ref: story
+  - https://i0.wp.com/farm2.static.flickr.com/1025/910123989_0ac798e976.jpg (nullxnull)
+  - https://i0.wp.com/farm3.static.flickr.com/2051/2193490330_86e952dda1.jpg (500x375)

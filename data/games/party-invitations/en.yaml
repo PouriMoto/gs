@@ -1,0 +1,45 @@
+title: Party Invitations
+subtitle: Turn a product into a party invitation to improve onboarding
+answer: "Participants imagine a product or service as a party and write an invitation: what to bring, what the host provides, where and when. The result is a list of what a new user needs for a smooth, pleasant start."
+steps:
+  - icon: mail
+    t: Imagine the product as a party
+    d: Each person gets paper and a marker.
+  - icon: pencil
+    t: Write a realistic invitation
+    d: Time, place, what to bring, what the host gives.
+  - icon: repeat
+    t: Improve the invitation a few times
+    d: At least ten to fifteen minutes.
+  - icon: mic
+    t: Read the elements aloud
+    d: Collect ideas for each element.
+  - icon: lightbulb
+    t: Redesign the first experience
+    d: What should change at the start?
+faq:
+  - q: What products suit this?
+    a: Any where user onboarding matters.
+gets:
+  - A list of new-user needs
+  - Ideas to improve the first use
+when:
+  - You want better onboarding
+  - New users get confused
+prep:
+  - Paper and markers for everyone
+  - A specific product or service
+mistakes:
+  - t: A vague invitation
+    d: Write real details.
+  - t: Forgetting the host
+    d: Write the company's duties too.
+wrap: Pick three things that make entry easier.
+room:
+  inperson: A4 paper, markers and a wall.
+  online: Each person writes an invitation on the shared board.
+print:
+  hint: "Product: ......"
+  z1: Invited to
+  title: Party Invitations
+  footer: Collab Games Lab · inspired by gamestorming.com

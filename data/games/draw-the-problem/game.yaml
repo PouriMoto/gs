@@ -1,0 +1,28 @@
+order: 63
+stage: understand
+mode: diverge
+icon: pencil
+minutes:
+  - 20
+  - 30
+people:
+  - 6
+  - 10
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/draw-the-problem/
+art:
+  - question
+  - fill
+  - talk
+  - zones
+  - review
+hero: fill
+status: ready

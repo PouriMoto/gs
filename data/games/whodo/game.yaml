@@ -1,0 +1,32 @@
+status: ready
+order: 11
+stage: plan
+mode: converge
+icon: users-round
+minutes:
+- 20
+- 45
+people:
+- 1
+- 10
+inputs:
+- question
+outputs:
+- items
+formats:
+- online
+- inperson
+materials:
+- sticky
+- marker
+source: https://gamestorming.com/whodo/
+art:
+- question
+- zones
+- person
+- fill
+- review
+hero: zones
+sheet:
+  tpl: cols
+  n: 2

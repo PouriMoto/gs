@@ -1,0 +1,31 @@
+order: 14
+stage: review
+mode: neutral
+icon: list-checks
+minutes:
+  - 10
+  - 60
+people:
+  - 1
+  - 10
+inputs: []
+outputs:
+  - feedback
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/start-stop-continue/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 3
+status: ready

@@ -1,0 +1,31 @@
+order: 37
+stage: ideate
+mode: diverge
+icon: package-open
+minutes:
+  - 30
+  - 60
+people:
+  - 2
+  - 15
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/object-brainstorm/
+art:
+  - question
+  - inperson
+  - fill
+  - wall
+  - review
+hero: inperson
+sheet:
+  tpl: grid
+  n: 1
+status: ready

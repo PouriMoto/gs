@@ -1,0 +1,32 @@
+order: 97
+stage: plan
+mode: converge
+icon: link
+minutes:
+  - 30
+  - 120
+people:
+  - 1
+  - 10
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/understanding-chain/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: flow
+  n: 4
+status: ready

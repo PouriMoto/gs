@@ -1,0 +1,17 @@
+---
+import Base from '../../../layouts/Base.astro'; import Icon from '../../../components/Icon.astro'; import RecipeCard from '../../../components/RecipeCard.astro'; import Filter from '../../../components/Filter.astro';
+import { LANGS, L, ui, stages, recipes } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.map(lang => ({ params: { lang } }));
+const { lang } = Astro.params, u = ui(lang), R = recipes();
+---
+<Base lang={lang} title={u.recipes} alt="recipes/" crumbs={[[u.recipes, `${lang}/recipes/`]]}>
+  <div class="w">
+    <div class="bar"><input id="q" type="search" placeholder={u.search} aria-label={u.search} /><span><b id="count">{R.length}</b> {u.results}</span></div>
+    <div class="stagebar"><button class="chip on" data-k="s" data-v="">{u.all}</button>
+      {stages().filter(s => R.some(r => r.goal === s.id)).map(s => <button class="chip" style={`--c:${s.c}`} data-k="s" data-v={s.id}><i><Icon name={s.icon} size={18} /></i>{L(s, lang)}</button>)}</div>
+    <div id="rows" class="rows">{stages().map(s => { const l = R.filter(r => r.goal === s.id); return l.length > 0 && (
+      <section class="row" style={`--c:${s.c}`}><div class="row-h"><h2 class="h" style="margin:0"><i style={`color:${s.c}`}><Icon name={s.icon} /></i>{L(s, lang)}</h2><button class="chip all" data-k="s" data-v={s.id}>{u.all} ›</button></div>
+        <div class="track">{l.map(r => <RecipeCard r={r} lang={lang} />)}</div></section>); })}</div>
+    <p id="none" hidden>{u.none}</p>
+  </div>
+</Base><Filter />

@@ -1,0 +1,31 @@
+order: 58
+stage: understand
+mode: diverge
+icon: mail
+minutes:
+  - 30
+  - 60
+people:
+  - 5
+  - 30
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/party-invitations/
+art:
+  - question
+  - fill
+  - talk
+  - zones
+  - review
+hero: fill
+sheet:
+  tpl: list
+  n: 6
+status: ready

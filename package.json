@@ -1,0 +1,36 @@
+{
+  "name": "gs-fa",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "check": "node scripts/check-data.mjs",
+    "build": "astro build",
+    "build:demo": "cross-env PUBLIC_MODE=demo astro build",
+    "build:vps": "cross-env PUBLIC_MODE=full astro build",
+    "crawl": "node scripts/crawl-gamestorming.mjs",
+    "db": "node scripts/build-db.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "test": "npm run check && npm run build:demo && npm run check:links",
+    "check:copy": "node --no-warnings scripts/check-copy.mjs",
+    "bundle": "node scripts/import-bundle.mjs",
+    "a1": "node scripts/gen-a1-products.mjs",
+    "mini": "node scripts/mini.mjs",
+    "img": "node --no-warnings scripts/build-images.mjs",
+    "rank": "node --no-warnings scripts/rank-games.mjs"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource/vazirmatn": "^5.3.0",
+    "astro": "^7.4.14",
+    "lucide-static": "^1.87.0",
+    "marked": "^18.4.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0",
+    "cross-env": "^10.1.0"
+  }
+}

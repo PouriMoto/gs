@@ -1,0 +1,47 @@
+title: Elevator Pitch
+subtitle: A short, convincing description of an idea in a few sentences
+answer: "This game leads a group to write a short, compelling description of an idea: which problem it solves, for whom, and with what distinct benefit. Ideas are generated and prioritized, then the pitch text is written, rehearsed and reviewed."
+steps:
+  - icon: help-circle
+    t: Write the problem and audience
+    d: Each person writes ideas silently.
+  - icon: star
+    t: Choose one key benefit
+    d: Dot vote.
+  - icon: pencil
+    t: Write the pitch text
+    d: "Three sentences: problem, audience, benefit."
+  - icon: mic
+    t: Say the pitch to others
+    d: Each pitch under one minute.
+  - icon: repeat
+    t: Get feedback and refine
+    d: What was missing or extra?
+faq:
+  - q: How long does it take?
+    a: About ninety to a hundred fifty minutes with a break.
+gets:
+  - A clear description of the idea
+  - Agreement on what is and is not in the pitch
+when:
+  - You need to introduce a new idea
+  - The idea is still vague
+prep:
+  - Three-column sheets for problem, audience and benefit
+  - A timer
+mistakes:
+  - t: Listing many benefits
+    d: Highlight only one.
+  - t: Technical language
+    d: Write plainly so anyone gets it.
+wrap: Read the final pitch aloud once more.
+room:
+  inperson: Three-column worksheet, sticky notes and a timer.
+  online: A board with three columns and a shared timer.
+print:
+  hint: "Idea: ......"
+  z1: Problem
+  z2: For whom
+  z3: Main benefit
+  title: Elevator Pitch
+  footer: Collab Games Lab · inspired by gamestorming.com

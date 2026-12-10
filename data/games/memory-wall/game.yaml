@@ -1,0 +1,31 @@
+order: 30
+stage: open
+mode: neutral
+icon: images
+minutes:
+  - 45
+  - 90
+people:
+  - 10
+  - 50
+inputs: []
+outputs:
+  - concept
+formats:
+  - inperson
+  - online
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/memory-wall/
+art:
+  - question
+  - fill
+  - wall
+  - talk
+  - review
+hero: wall
+sheet:
+  tpl: grid
+  n: 1
+status: ready

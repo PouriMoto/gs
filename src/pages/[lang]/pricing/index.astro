@@ -1,0 +1,11 @@
+---
+import Base from '../../../layouts/Base.astro'; import Plans from '../../../components/Plans.astro';
+import { LANGS, L, ui, plans, money } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.map(lang => ({ params: { lang } }));
+const { lang } = Astro.params, u = ui(lang), per = { month: u.per_month, session: u.per_session, none: '' };
+---
+<Base lang={lang} title={u.pricing} alt="pricing/" crumbs={[[u.pricing, `${lang}/pricing/`]]}>
+  <div class="w"><h1 style="margin:20px 0">{u.pricing}</h1>
+    <Plans lang={lang} />
+  </div>
+</Base>

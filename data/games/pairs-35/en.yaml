@@ -1,0 +1,37 @@
+title: Prioritize 35
+subtitle: Quick pairwise comparison to prioritize without influence
+answer: This game prioritizes items quickly and energetically without endless debate or influence. Like the 20-20 game, items are compared in pairs. First items are generated with another game, then placed in the middle one by one with a short explanation.
+steps:
+  - icon: sticky-note
+    t: Generate the items
+    d: With another idea game.
+  - icon: layout-grid
+    t: Place the items in the middle
+    d: Explain each briefly.
+  - icon: arrow-left-right
+    t: Compare in pairs
+    d: Each person chooses independently.
+  - icon: vote
+    t: Count the choices
+    d: How many wins per item?
+  - icon: check-check
+    t: Announce the final list
+    d: Highest score first.
+gets:
+  - Fast, unbiased prioritization
+  - An ordered list without long debates
+when:
+  - The idea list is long
+  - You do not want people to influence each other
+prep:
+  - Generated ideas
+  - Notes and space in the middle of the group
+mistakes:
+  - t: Long explanations of each item
+    d: Keep them short.
+  - t: Consulting before choosing
+    d: Each person chooses independently.
+wrap: Read the top five items aloud.
+room:
+  inperson: Sticky notes, a shared table and markers.
+  online: Pairwise voting with a shared form.

@@ -1,0 +1,8 @@
+# مراحل چرخه جلسه؛ هر بازی فقط یک مرحله دارد
+- { id: open,       c: "#C2587A", icon: door-open,    fa: افتتاح,       en: Open,      d: { fa: شروع جلسه و آشنایی, en: Start and break the ice } }
+- { id: understand, c: "#D9774F", icon: search,       fa: فهمیدن,       en: Understand, d: { fa: شناخت آدم‌ها و مسئله, en: Know people and problem } }
+- { id: ideate,     c: "#D4A93C", icon: lightbulb,    fa: ایده‌پردازی,  en: Ideate,    d: { fa: تولید گزینه‌های زیاد, en: Generate many options } }
+- { id: organize,   c: "#7E9F55", icon: layout-grid,  fa: سازمان‌دهی,   en: Organize,  d: { fa: دسته‌بندی و ساختن نظم, en: Group and structure } }
+- { id: decide,     c: "#3E9AA6", icon: circle-check, fa: تصمیم,        en: Decide,    d: { fa: انتخاب و اولویت‌بندی, en: Choose and prioritize } }
+- { id: plan,       c: "#6572B0", icon: map,          fa: برنامه,       en: Plan,      d: { fa: تبدیل انتخاب به گام‌ها, en: Turn choices into steps } }
+- { id: review,     c: "#9A63AB", icon: rotate-ccw,   fa: مرور,         en: Review,    d: { fa: یادگیری و بستن جلسه, en: Learn and close } }

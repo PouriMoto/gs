@@ -1,0 +1,10 @@
+icon: users
+goal: understand
+order: 1
+people: [4, 12]
+fa: { title: شناخت کاربر و انتخاب اولویت, summary: "کاربر را بشناسید، یافته‌ها را دسته‌بندی کنید و مهم‌ترین مورد را انتخاب کنید." }
+en: { title: Know your user, pick a priority, summary: "Understand the user, group the findings and choose the most important one." }
+steps:
+  - { game: empathy-map, min: 30 }
+  - { game: affinity,    min: 30 }
+  - { game: dot-voting,  min: 15, note: { fa: "هر نفر ۵ نقطه.", en: "5 dots each." } }

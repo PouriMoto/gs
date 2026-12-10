@@ -1,0 +1,32 @@
+order: 33
+stage: ideate
+mode: diverge
+icon: palette
+minutes:
+  - 30
+  - 120
+people:
+  - 1
+  - 10
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/mood-board/
+art:
+  - question
+  - wall
+  - fill
+  - talk
+  - review
+hero: wall
+sheet:
+  tpl: grid
+  n: 1
+status: ready

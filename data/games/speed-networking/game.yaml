@@ -1,0 +1,26 @@
+order: 111
+stage: open
+mode: neutral
+icon: footprints
+minutes:
+  - 20
+  - 20
+people:
+  - 12
+  - 1000
+inputs:
+  - question
+outputs:
+  - feedback
+formats:
+  - inperson
+materials: []
+source: https://gamestorming.com/impromptu-speed-networking/
+art:
+  - person
+  - question
+  - talk
+  - talk
+  - review
+hero: talk
+status: ready

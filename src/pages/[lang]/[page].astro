@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro'; import Social from '../../components/Social.astro'; import Icon from '../../components/Icon.astro';
+import { LANGS, ui, pages, site } from '../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.flatMap(lang => Object.keys(pages()).map(page => ({ params: { lang, page } })));
+const { lang, page } = Astro.params, u = ui(lang), d = pages()[page][lang], c = site().contact || {};
+---
+<Base lang={lang} title={d.t} alt={`${page}/`} crumbs={[[d.t, `${lang}/${page}/`]]}>
+  <div class="w prose" style="margin:24px auto"><h1>{d.t}</h1>
+    {d.blocks.map(b => <section><h2>{b.h}</h2>{(Array.isArray(b.p) ? b.p : [b.p]).map(x => <p>{x}</p>)}</section>)}
+    {page === 'contact' && <section>{c.email && <p><Icon name="mail" size={18} /> <a href={`mailto:${c.email}`}>{c.email}</a></p>}{c.phone && <p><Icon name="phone" size={18} /> <a href={`tel:${c.phone}`} dir="ltr">{c.phone}</a></p>}<Social lang={lang} labels={true} /></section>}
+  </div>
+</Base>

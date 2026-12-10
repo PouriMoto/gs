@@ -1,0 +1,53 @@
+title: Force Field Analysis
+subtitle: Weigh the forces for and against a change
+answer: The group draws a potential change in the middle and writes the forces driving it and the forces restraining it. Each force gets a weight from one to five. Clustering and adding up weights shows how feasible the change is and in which direction it can be steered.
+steps:
+  - icon: image
+    t: Draw the change in the middle
+    d: A literal picture or a metaphor, with a label.
+  - icon: arrow-left-right
+    t: Write the two sides
+    d: Forces for and forces against, with arrows pointing to the middle.
+  - icon: sticky-note
+    t: Write forces silently
+    d: Five to ten minutes per side, one force per note.
+  - icon: gauge
+    t: Weigh each force
+    d: One (weak) to five (strong) for each force.
+  - icon: layout-grid
+    t: Cluster
+    d: Group similar forces and name the clusters.
+    tip: To ease a change, first weaken the opposing forces.
+faq:
+  - q: What is the goal?
+    a: To judge how feasible a change is, not merely list reasons.
+  - q: Does it work for large groups?
+    a: Yes; five to thirty people.
+gets:
+  - A systems view of the change
+  - A weight for each force
+  - A way to steer the change
+when:
+  - A change is coming
+  - You want to test its feasibility
+  - Before an organizational change
+prep:
+  - A large sheet or board
+  - Sticky notes and markers
+  - A picture or name for the change
+mistakes:
+  - t: Writing without weights
+    d: Weights from one to five reveal each force's value.
+  - t: Looking at only one side
+    d: List both sides in depth.
+wrap: Pick the strongest opposing force and decide who will reduce it and how.
+room:
+  inperson: A big sheet with the change picture and arrows; the hub sheet for drafting.
+  online: A shared board with two sides and a one-to-five weighting tool.
+print:
+  title: Force Field Analysis
+  hint: Write the change in the center and weigh the forces (1 to 5).
+  z1: Change
+  z2: Forces for
+  z3: Forces against
+  footer: Collab Games Lab · inspired by gamestorming.com

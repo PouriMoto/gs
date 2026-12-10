@@ -1,0 +1,56 @@
+title: Bodystorming
+subtitle: Build ideas by acting them out and trying them
+answer: Bodystorming is brainstorming done with the body. Instead of sitting around a table, the group goes to the real place, acts out the experience with simple roles and props, then reflects on what happened. Trying things physically exposes problems and hidden assumptions much sooner.
+steps:
+  - icon: eye
+    t: Go to the real place and observe
+    d: Do your normal work there and notice the cues around you.
+    tip: Do not analyze yet; just look.
+  - icon: users
+    t: Assign the key roles
+    d: Start with the "user" role; they are the main character.
+  - icon: drama
+    t: Improvise the experience
+    d: Build the scene from whatever is at hand and keep going.
+    tip: Say "yes, and..." instead of "yes, but...".
+  - icon: video
+    t: Record it
+    d: If possible, film it so the group can review later.
+  - icon: message-circle
+    t: Reflect on what happened
+    d: Ask what worked and why.
+faq:
+  - q: What if the group is shy?
+    a: Begin with observation, then a scripted run with set roles, before moving to full improvisation.
+  - q: Do we have to leave the room?
+    a: No; if you cannot, recreate the place in the room with tables, chairs and simple props.
+gets:
+  - A real feel for the user's experience
+  - Hidden problems and assumptions revealed
+  - Ideas that would never come up in a meeting room
+when:
+  - You work on an experience or service that happens in a real place
+  - Table talk has stalled
+  - You want to test an idea quickly and cheaply
+prep:
+  - Pick a suitable location
+  - Bring simple props such as a table, chairs and paper
+  - Have a phone or camera ready to record
+mistakes:
+  - t: Analyzing before looking
+    d: Observe first, then draw conclusions.
+  - t: Fear of looking silly
+    d: Even a rough, half-finished act can spark ideas.
+  - t: No recording
+    d: Without video or notes the findings fade quickly.
+wrap: Have everyone write the key takeaways on one sheet, then decide which idea to test again, more carefully, in the next round.
+room:
+  inperson: A real location or a room with simple props and, ideally, a camera; the three-stage sheet is for notes.
+  online: Each person plays their role on camera or as an avatar, with findings captured on a shared board.
+print:
+  title: Bodystorming
+  hint: Write the important findings at each stage.
+  z1: 1. Observe
+  z2: 2. Try it out
+  z3: 3. Reflect
+  footer: Collab Games Lab · inspired by gamestorming.com

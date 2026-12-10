@@ -1,0 +1,51 @@
+title: World Café
+subtitle: Make large-group talk feel like a café chat
+answer: 'World Café improves large-group conversation with café ideas: round tables, cross-pollinating ideas and questions that matter. Three twenty-minute rounds run at tables of four or five; after each round one person stays as "host" while the others travel as "ambassadors" to other tables.'
+steps:
+  - icon: help-circle
+    t: Find "questions that matter"
+    d: Simple, tangible questions tied to the group's challenge.
+  - icon: coffee
+    t: Create an inviting space
+    d: Round tables with markers and paper or paper tablecloths.
+  - icon: users
+    t: Round one, twenty minutes
+    d: Each table discusses the question.
+  - icon: shuffle
+    t: Host stays, ambassadors travel
+    d: The host shares ideas; ambassadors bring theirs.
+    tip: Leave evidence on the table so the next group can build on it.
+  - icon: sparkles
+    t: Round three and group synthesis
+    d: Write patterns in the table center and review with everyone.
+faq:
+  - q: How many people are needed?
+    a: About twenty-four to thirty in groups of four or five.
+  - q: What if someone talks too much?
+    a: Use a talking stick or a button to manage turns.
+gets:
+  - Ideas linked across tables
+  - Participation from a large group
+  - Shared patterns and themes
+when:
+  - You have a large group
+  - You want real conversation to form
+  - Ideas must circulate among people
+prep:
+  - The main question or questions
+  - Round tables and markers
+  - Flip charts or paper tablecloths
+mistakes:
+  - t: General questions
+    d: A question that matters is simple, evocative and tangible.
+  - t: Leaving no evidence
+    d: Without notes on the table the next group cannot build on it.
+wrap: Write the patterns in the synthesis and have each table share one finding with the whole group.
+room:
+  inperson: Round tables with paper tablecloths; the free-form sheet for traces.
+  online: Small rooms of four or five with a shared board and ambassadors moving between rooms.
+print:
+  title: World Café
+  hint: "Table question: ...... ; draw or write the key ideas."
+  z1: Conversation trail
+  footer: Collab Games Lab · inspired by gamestorming.com

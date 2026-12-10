@@ -1,0 +1,37 @@
+title: SQUID
+subtitle: Map questions and insights step by step on the wall
+answer: SQUID stands for Sequential Question and Insight Diagram. As the group talks, it posts questions and answers on sticky notes and sees what has been covered and what is left behind. The diagram grows with the talk and breathes between questions and answers.
+steps:
+  - icon: help-circle
+    t: Write the main question in the middle
+    d: On a board or big sheet.
+  - icon: sticky-note
+    t: Post the answers
+    d: One answer per note.
+  - icon: git-branch
+    t: Add new questions
+    d: Each answer raises new questions.
+  - icon: eye
+    t: Review the map
+    d: What was left behind?
+  - icon: check-check
+    t: Collect the insights
+    d: What you learned.
+gets:
+  - A map of questions and insights
+  - Knowing where you are
+when:
+  - You explore a large information space
+  - You want the discussion structured
+prep:
+  - Two colors of sticky notes
+  - A big wall
+mistakes:
+  - t: Only questions or only answers
+    d: Alternate between both.
+  - t: A disordered map
+    d: Draw lines.
+wrap: Read the key insights aloud.
+room:
+  inperson: Two-color sticky notes, markers and a wall.
+  online: A board with question and answer nodes.

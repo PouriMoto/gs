@@ -1,0 +1,55 @@
+title: WhoDo
+subtitle: To reach a big goal, who do you need to do what?
+answer: Any big endeavor needs help from others. This game uses a two-column table of WHO and DO to identify the people or groups involved and the specific, measurable action you want from each. Then you prioritize the most important ones.
+steps:
+  - icon: flag
+    t: Write the big goal
+    d: Write out or picture the vision.
+  - icon: columns-2
+    t: Draw a two-column table
+    d: WHO
+    DO: on the other.
+  - icon: users-round
+    t: List the WHOs
+    d: Decision maker, resource holder, possible obstacles and supporters.
+  - icon: footprints
+    t: Write a specific DO for each
+    d: What must they do, or do differently?
+    tip: Just understand
+  - icon: arrow-up-narrow-wide
+    t: Prioritize
+    d: Pick the most important ones and who comes first.
+faq:
+  - q: What if we have no clear action for someone?
+    a: Ask what should happen once they understand; the answer is the action.
+  - q: What comes next?
+    a: Build an Empathy Map for the most important WHOs.
+gets:
+  - A list of key people
+  - A specific, measurable action for each
+  - A priority order to start with
+when:
+  - You have a big goal that depends on others
+  - You want to clarify the scope of work
+  - A project is just starting
+prep:
+  - Write the goal in one sentence
+  - A sheet or board for the table
+  - Markers and sticky notes
+mistakes:
+  - t: We just want them to understand
+    d: Ask what you want them to do afterward.
+  - t: Vague actions
+    d: Write a measurable action for each person.
+  - t: No priorities
+    d: Not everything matters equally; put one person first.
+wrap: Choose the first person and decide who will contact them, and by when.
+room:
+  inperson: A large sheet or board with two columns and sticky notes.
+  online: A shared two-column table where each person adds rows.
+print:
+  title: WhoDo
+  hint: Write one specific action for each person.
+  z1: WHO
+  z2: DO
+  footer: Collab Games Lab · inspired by gamestorming.com

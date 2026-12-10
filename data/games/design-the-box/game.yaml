@@ -1,0 +1,32 @@
+order: 83
+stage: plan
+mode: diverge
+icon: package
+minutes:
+  - 45
+  - 90
+people:
+  - 4
+  - 24
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/design-the-box/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: grid
+  n: 1
+status: ready

@@ -1,0 +1,29 @@
+order: 56
+stage: ideate
+mode: diverge
+icon: video
+minutes:
+  - 360
+  - 480
+people:
+  - 6
+  - 12
+inputs:
+  - stakeholder
+outputs:
+  - concept
+formats:
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/video-card-family-game/
+art:
+  - person
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

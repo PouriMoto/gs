@@ -1,0 +1,37 @@
+title: Staple Yourself to Something
+subtitle: Follow an object through the process to see the work path
+answer: The group follows an order or object from start to finish through a process and builds a visual story of the core process. The result helps identify improvement opportunities and educate others. It suits undocumented, overly complex or slow processes.
+steps:
+  - icon: package
+    t: Choose an object or order
+    d: For example a real order.
+  - icon: route
+    t: Follow its path
+    d: One sheet per station.
+  - icon: image
+    t: Draw each station
+    d: Who, what, how long?
+  - icon: alert-triangle
+    t: Mark the bottlenecks
+    d: Where did it wait?
+  - icon: lightbulb
+    t: Write improvement opportunities
+    d: What will we simplify?
+gets:
+  - A visual story of the process
+  - Improvement opportunities
+when:
+  - The process is slow or undocumented
+  - Nobody knows how the work gets done
+prep:
+  - Large sheets and sticky notes
+  - A real order sample
+mistakes:
+  - t: Idealizing the process
+    d: Record the real path.
+  - t: Judging people
+    d: See the process, not the people.
+wrap: Pick the three main bottlenecks for action.
+room:
+  inperson: A long sheet, sticky notes and markers.
+  online: A shared path with stations.

@@ -1,0 +1,32 @@
+order: 60
+stage: ideate
+mode: diverge
+icon: timer
+minutes:
+  - 30
+  - 30
+people:
+  - 4
+  - 15
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/3-12-3-brainstorm/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: flow
+  n: 3
+status: ready

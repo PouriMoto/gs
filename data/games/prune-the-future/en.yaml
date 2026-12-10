@@ -1,0 +1,37 @@
+title: Prune the Future
+subtitle: Shape the future one leaf at a time
+answer: "Change in large organizations is slow and happens in small steps. Prune the Future uses a tree as a metaphor: branches are categories of the future and leaves are small steps. The group posts leaves and prunes branches."
+steps:
+  - icon: trees
+    t: Draw the big tree
+    d: Branches are categories of the future.
+  - icon: leaf
+    t: Prepare the leaves
+    d: Leaf-shaped sticky notes.
+  - icon: sticky-note
+    t: Write ideas on leaves
+    d: One small step per leaf.
+  - icon: scissors
+    t: Prune the branches
+    d: Which branch deserves nurturing?
+  - icon: check-check
+    t: Select the leaves to keep
+    d: For action.
+gets:
+  - A map of small future steps
+  - Prioritized paths of change
+when:
+  - You have gradual change in a large organization
+  - The future is very uncertain
+prep:
+  - A board with a big tree
+  - Paper leaves
+mistakes:
+  - t: Big steps
+    d: Keep each leaf small.
+  - t: Ignored branches
+    d: Review every branch.
+wrap: Pick three leaves to start.
+room:
+  inperson: A tree on the wall, paper leaves and markers.
+  online: A shared tree with addable leaves.

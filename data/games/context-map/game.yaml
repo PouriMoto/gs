@@ -1,0 +1,33 @@
+order: 62
+stage: understand
+mode: diverge
+icon: globe
+minutes:
+  - 45
+  - 90
+people:
+  - 5
+  - 25
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/context-map-2/
+art:
+  - zones
+  - fill
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: hub
+  n: 6
+status: ready

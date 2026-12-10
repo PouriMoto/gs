@@ -1,0 +1,40 @@
+title: Graphic Jam
+subtitle: Turn abstract concepts into pictures
+answer: Abstract words like strategy or justice are harder to picture than "computer". In this game the group draws several abstract concepts and compares the results. It is a good warm-up before other games and activates visual thinking.
+steps:
+  - icon: list
+    t: Pick a few abstract words
+    d: Strategy, justice, trust.
+  - icon: pencil
+    t: Everyone draws with a marker
+    d: Short time; no definitions.
+  - icon: layout-grid
+    t: Lay the results side by side
+    d: One row per word.
+  - icon: eye
+    t: Notice the differences
+    d: Why do interpretations vary?
+  - icon: messages-square
+    t: Discuss shared meaning
+    d: Which drawing spoke best?
+faq:
+  - q: Must I be an artist?
+    a: No; simple shapes are enough.
+gets:
+  - A visual-thinking warm-up
+  - New metaphors for concepts
+when:
+  - Before design or presentation work
+  - You want to wake up minds
+prep:
+  - Paper and markers
+  - A list of abstract words
+mistakes:
+  - t: Judging the drawing
+    d: Artistic quality does not matter.
+  - t: Concrete words
+    d: Words should be abstract.
+wrap: Each person shares a favorite metaphor.
+room:
+  inperson: Paper, markers and a wall.
+  online: Each person draws on the board.

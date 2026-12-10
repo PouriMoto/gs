@@ -1,0 +1,33 @@
+order: 115
+stage: plan
+mode: diverge
+icon: handshake
+minutes:
+  - 45
+  - 90
+people:
+  - 2
+  - 8
+inputs:
+  - stakeholder
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/building-partnerships/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 2
+status: ready

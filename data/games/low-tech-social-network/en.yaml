@@ -1,0 +1,40 @@
+title: Low-Tech Social Network
+subtitle: Draw participants' connections on a wall
+answer: Event participants get to know each other by building a mural-sized visual network of their connections. Each person draws an avatar on a card, sticks it on butcher paper and draws lines of connection. The network stays up during the event and keeps growing.
+steps:
+  - icon: credit-card
+    t: Each person takes a card
+    d: Big card and a marker.
+  - icon: pencil
+    t: Draw an avatar and name
+    d: A simple self-image.
+  - icon: pin
+    t: Stick the card on the wall
+    d: On large butcher paper.
+  - icon: waypoints
+    t: Connect lines to people they know
+    d: Use colors for kinds of ties.
+  - icon: eye
+    t: Watch and extend the network
+    d: Throughout the event.
+faq:
+  - q: What size suits an event?
+    a: Large groups; you need a big wall.
+gets:
+  - Quick introductions in a large crowd
+  - A visual map of connections
+when:
+  - The start of an event or conference
+  - You want to see the group's hidden links
+prep:
+  - A big wall with paper
+  - Cards and markers for everyone
+mistakes:
+  - t: A small wall
+    d: Provide enough space.
+  - t: Ignoring the network
+    d: Return to it during the event.
+wrap: A few people share one interesting connection.
+room:
+  inperson: Large butcher paper, cards, markers and tape.
+  online: A shared board with nodes and lines.

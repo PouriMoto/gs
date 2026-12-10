@@ -1,0 +1,50 @@
+title: Who/What/When Matrix
+subtitle: End the meeting with clear commitments
+answer: People often voice strong opinions in meetings and then dodge follow-up. In this matrix, instead of a task list handed out later, you start with WHO and each person writes the action they defined and committed to, with a deadline.
+steps:
+  - icon: table
+    t: Draw a three-column table
+    d: Who, What and When on the board.
+  - icon: users
+    t: Start with WHO
+    d: Not with tasks; write the people first.
+  - icon: pencil
+    t: Each person states their own action
+    d: One they define and accept themselves.
+  - icon: calendar
+    t: Write a deadline for each
+    d: A specific, trackable date.
+  - icon: camera
+    t: Capture and share the table
+    d: Photograph it and send it to everyone.
+faq:
+  - q: Why start with WHO?
+    a: So actions come from committed people rather than being handed to them.
+gets:
+  - Clear commitments
+  - Unambiguous actions with deadlines
+  - Easier follow-up
+when:
+  - At the end of a meeting
+  - Actions are vague or ownerless
+  - You want the meeting to end in action
+prep:
+  - A board or flip chart
+  - Markers
+  - Fifteen to thirty minutes
+mistakes:
+  - t: Assigning work to people
+    d: Each person defines and accepts their own.
+  - t: No deadline
+    d: Every action needs a date or it gets dropped.
+wrap: Read the table, get confirmation and set the next review date.
+room:
+  inperson: A board with a three-column table; the column sheet.
+  online: A shared table with a deadline column and reminders.
+print:
+  title: Who · What · When
+  hint: Each person writes their own action with a deadline.
+  z1: Who
+  z2: What
+  z3: When
+  footer: Collab Games Lab · inspired by gamestorming.com

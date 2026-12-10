@@ -1,0 +1,48 @@
+title: 6-8-5
+subtitle: Many ideas in five minutes, then refine the best
+answer: Ideas are rarely born overnight, yet we usually stick with the first good one. This game fights that pattern by forcing many ideas in a short time, and then the best can be refined again. Each round gives you five minutes of sketching.
+steps:
+  - icon: grid-2x2
+    t: Prepare gridded sheets
+    d: A two-by-two or two-by-three grid; one idea per box.
+  - icon: file-text
+    t: Hand out the sheets
+    d: About ten boxes per person per round.
+  - icon: target
+    t: Remind the goal of the session
+    d: Say you want many ideas in little time.
+  - icon: timer
+    t: Sketch for five minutes
+    d: One simple idea per box; speed beats polish.
+  - icon: messages-square
+    t: Review and repeat the round
+    d: Pick the best and develop them again.
+faq:
+  - q: Why short rounds?
+    a: To push past the first idea and explore complementary approaches.
+gets:
+  - Many varied ideas
+  - Getting past the first idea
+  - A chance to repeat and refine the best
+when:
+  - Ideas feel thin
+  - You want options fast
+  - Before choosing
+prep:
+  - Gridded sheets
+  - Markers
+  - A timer
+mistakes:
+  - t: Oversized boxes
+    d: Keep boxes small so each holds one idea.
+  - t: Fussing over looks
+    d: Keep ideas raw and quick.
+wrap: Pick the best ideas and, if time allows, run a second round on them.
+room:
+  inperson: Gridded paper and markers; the free-form sheet.
+  online: A shared board with small boxes and a shared timer.
+print:
+  title: 6-8-5
+  hint: Five minutes; one idea per box.
+  z1: Ideas
+  footer: Collab Games Lab · inspired by gamestorming.com

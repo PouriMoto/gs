@@ -1,0 +1,31 @@
+order: 27
+stage: understand
+mode: neutral
+icon: users-round
+minutes:
+  - 30
+  - 60
+people:
+  - 3
+  - 12
+inputs:
+  - stakeholder
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/stakeholder-analysis/
+art:
+  - person
+  - wall
+  - zones
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: matrix
+status: ready

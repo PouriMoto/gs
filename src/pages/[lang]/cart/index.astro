@@ -1,0 +1,34 @@
+---
+import Base from '../../../layouts/Base.astro'; import Icon from '../../../components/Icon.astro';
+import { LANGS, href, L, ui, site, products } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.map(lang => ({ params: { lang } }));
+const { lang } = Astro.params, u = ui(lang), s = site();
+const P = Object.fromEntries(products().map(p => [p.id, { t: L(p, lang).t, price: p.price, stock: p.stock, href: href(`${lang}/shop/${p.id}/`) }]));
+---
+<Base lang={lang} title={u.cart} alt="cart/" noindex={true}>
+  <div class="w"><h1 style="margin:20px 0">{u.cart}</h1>
+    <div id="cart" data-p={JSON.stringify(P)} data-cur={L(s.currency, lang)} data-order={s.order_url || ''} data-lang={lang}
+      data-t-empty={u.cart_empty} data-t-total={u.cart_total} data-t-order={u.cart_order} data-t-copy={u.cart_copy} data-t-copied={u.cart_copied} data-t-note={u.order_off} data-t-rm={u.remove} data-t-shop={u.shop}
+      data-shop={href(`${lang}/shop/`)}></div>
+  </div>
+</Base>
+<script>
+  import { getCart, setCart } from '../../../scripts/cart.js';
+  const el = document.getElementById('cart'), D = el.dataset, P = JSON.parse(D.p), nf = new Intl.NumberFormat(D.lang === 'fa' ? 'fa-IR' : 'en-US'), $ = (s, r = el) => r.querySelector(s);
+  const fm = n => nf.format(n) + ' ' + D.cur, esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  function draw() {
+    const c = getCart(), ids = Object.keys(c).filter(i => P[i]); let tot = 0;
+    if (!ids.length) { el.innerHTML = `<p class="empty">${D.tEmpty}</p><a class="btn" href="${D.shop}">${D.tShop}</a>`; return; }
+    const sum = ids.map(i => `${P[i].t} × ${c[i]}`).join('\n');
+    el.innerHTML = '<ul class="cl">' + ids.map(i => { const p = P[i], q = Math.min(c[i], p.stock || 99); tot += q * p.price;
+      return `<li data-id="${i}"><a href="${p.href}">${esc(p.t)}</a><span class="qty"><button type="button" data-cd="-1" aria-label="−">−</button><input type="number" min="1" max="${p.stock || 99}" value="${q}" aria-label="#"/><button type="button" data-cd="1" aria-label="+">+</button></span><b>${fm(q * p.price)}</b><button type="button" class="chip" data-rm>${D.tRm}</button></li>`; }).join('') + `</ul><p class="tot"><span>${D.tTotal}</span> <b>${fm(tot)}</b></p>` +
+      (D.order ? `<a class="btn" href="${D.order}${D.order.includes('?') ? '&' : '?'}order=${encodeURIComponent(sum + '\n' + fm(tot))}" rel="nofollow noopener">${D.tOrder}</a>` : `<button class="btn" type="button" id="cp">${D.tCopy}</button><p class="note">${D.tNote}</p>`);
+    $('#cp')?.addEventListener('click', async e => { try { await navigator.clipboard.writeText(sum + '\n' + fm(tot)); e.target.textContent = D.tCopied; } catch {} });
+  }
+  el.addEventListener('click', e => {
+    const li = e.target.closest('li'); if (!li) return; const id = li.dataset.id, c = getCart(), b = e.target.closest('[data-cd]');
+    if (b) c[id] = Math.max(1, Math.min(P[id].stock || 99, (c[id] || 1) + +b.dataset.cd)); else if (e.target.closest('[data-rm]')) delete c[id]; else return; setCart(c);
+  });
+  el.addEventListener('change', e => { const li = e.target.closest('li'); if (!li) return; const c = getCart(); c[li.dataset.id] = Math.max(1, Math.min(P[li.dataset.id].stock || 99, +e.target.value || 1)); setCart(c); });
+  document.addEventListener('cart', draw); draw();
+</script>

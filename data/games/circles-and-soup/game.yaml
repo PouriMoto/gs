@@ -1,0 +1,33 @@
+order: 109
+stage: plan
+mode: converge
+icon: circle
+minutes:
+  - 30
+  - 90
+people:
+  - 4
+  - 15
+inputs:
+  - insights
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/circles-and-soup/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: hub
+  n: 3
+status: ready

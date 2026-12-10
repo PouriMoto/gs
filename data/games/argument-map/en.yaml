@@ -1,0 +1,40 @@
+title: Argument Map
+subtitle: Map a debate on one big visible chart
+answer: The Argument Map arranges a debate on one large chart instead of a quarrel. Each stakeholder listens carefully to others' arguments; the central question, positions, reasons and objections are written down, building mutual understanding before decisions.
+steps:
+  - icon: help-circle
+    t: Write the central question
+    d: A yes or no, or a choice.
+  - icon: message-square
+    t: Add the positions
+    d: One position per note.
+  - icon: list
+    t: Write reasons under each
+    d: For and against.
+  - icon: git-branch
+    t: Connect objections and replies
+    d: Lines between notes.
+  - icon: eye
+    t: Review the map
+    d: Where do you agree or differ?
+faq:
+  - q: How is it different from arguing?
+    a: Mapping replaces defending with listening.
+gets:
+  - Mutual understanding of positions
+  - Better-informed decisions on complex topics
+when:
+  - The issue is complex and contentious
+  - Stakeholders must hear each other
+prep:
+  - A wall or a very big sheet
+  - Sticky notes and markers
+mistakes:
+  - t: Unfair arguments
+    d: Write even opposing positions correctly.
+  - t: A crowded map
+    d: Summarize to keep order.
+wrap: Read the areas of agreement and write the next step.
+room:
+  inperson: A wall, big sheet, sticky notes and markers.
+  online: A shared board with nodes and lines.

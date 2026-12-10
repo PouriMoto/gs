@@ -1,0 +1,37 @@
+title: Product Pinocchio
+subtitle: Imagine the product alive to improve its features
+answer: We usually see products as lifeless instruments. In this game you imagine the product has come alive and is the customer's friend. Personifying it lets you shape features with a human eye and raise its value to the customer.
+steps:
+  - icon: bot
+    t: Bring the product to life
+    d: Give it a personality and name.
+  - icon: pencil
+    t: Draw its face and traits
+    d: What is its character?
+  - icon: heart
+    t: Write about its customer relationship
+    d: How does it become a friend?
+  - icon: mic
+    t: Tell the product's story
+    d: A few minutes per group.
+  - icon: check-check
+    t: Choose new features
+    d: To improve the product.
+gets:
+  - More human features for the product
+  - An empathic view of the customer
+when:
+  - The product is still early
+  - You want to build an emotional bond
+prep:
+  - Large sheets and markers
+  - Sticky notes
+mistakes:
+  - t: A personality unrelated to the customer
+    d: Write the relationship.
+  - t: Only play
+    d: Reach real features.
+wrap: Write three new features for the product.
+room:
+  inperson: Large sheets, markers and sticky notes.
+  online: A shared board with the product's persona.

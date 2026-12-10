@@ -1,0 +1,54 @@
+title: Pain-Gain Map
+subtitle: Understand a key person's motivations and decisions
+answer: Many decisions come down to a choice between benefit and harm. The group steps into a key person's shoes and records their pains and gains on either side of their picture. The result shows which points matter most for presenting, offering value or influencing their decision.
+steps:
+  - icon: user
+    t: Write the key person's name or sketch
+    d: They may be the end user or a deciding leader.
+  - icon: frown
+    t: Capture the pains
+    d: What does a bad day look like? What are they afraid of?
+  - icon: sticky-note
+    t: Add responsibilities and obstacles
+    d: What do they carry, and what stands in their way?
+  - icon: smile
+    t: Write the gains on the other side
+    d: What do they want? How do they measure success?
+    tip: Gains can invert the pains or go beyond them.
+  - icon: arrow-up-narrow-wide
+    t: Prioritize
+    d: Pick out the top pains and gains.
+faq:
+  - q: How is it different from an Empathy Map?
+    a: "It is shorter and focuses on two things: what hurts them and what they want."
+  - q: Where is the output used?
+    a: In presentations, value propositions and anywhere you try to influence a decision.
+gets:
+  - An understanding of the person's motives and choices
+  - A prioritized list of pains and gains
+  - Raw material for a value proposition
+when:
+  - You must persuade someone
+  - You want to know a customer or user better
+  - Before pitching a product to a manager
+prep:
+  - The person's name or sketch on a wall
+  - Two colors of sticky notes
+  - Ten to fifteen minutes
+mistakes:
+  - t: Shallow guesses
+    d: Think from their seat and picture their real day.
+  - t: Only pains
+    d: Gains are half the picture.
+  - t: No priorities
+    d: Choose the top items to use in the pitch.
+wrap: Summarize the top three pains and gains and write which ones your offer targets directly.
+room:
+  inperson: The person's picture on a wall with two colors of sticky notes.
+  online: A shared board with two columns and the person's picture; everyone adds notes.
+print:
+  title: Pain-Gain Map
+  hint: "Person's name: ...... "
+  z1: Pains
+  z2: Gains
+  footer: Collab Games Lab · inspired by gamestorming.com

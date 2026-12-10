@@ -1,0 +1,32 @@
+order: 41
+stage: decide
+mode: converge
+icon: banknote
+minutes:
+  - 30
+  - 90
+people:
+  - 3
+  - 5
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/100-test/
+art:
+  - question
+  - rank
+  - talk
+  - vote
+  - review
+hero: rank
+sheet:
+  tpl: list
+  n: 8
+status: ready

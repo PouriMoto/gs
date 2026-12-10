@@ -1,0 +1,8 @@
+name: { fa: آزمایشگاه بازی‌های همکاری, en: Collab Games Lab }
+tagline: { fa: بازی‌های همکاری برای جلسه‌های تیمی, en: Collaboration games for team sessions }
+currency: { fa: تومان, en: IRT }
+order_url: ""   # لینک سفارش محصولات خودمان (تلگرام/واتساپ/فرم)؛ خالی = دکمه غیرفعال
+contact: { email: "", phone: "" }   # در صفحه تماس نمایش داده می‌شود
+print_watermark: ashimweb.ir   # واترمارک کاربرگ A3/A4 آنلاین؛ A1 چاپی بدون واترمارک؛ خالی = بدون واترمارک
+analytics: { provider: "", src: "", id: "" }   # بدون کوکی. provider: umami (id=website-id) | plausible (id=دامنه) | خالی = خاموش. فقط در نسخه نهایی ساخته‌شده فعال می‌شود
+short_name: { fa: "آزمایشگاه بازی", en: "Games Lab" }   # نام کوتاه نصب PWA

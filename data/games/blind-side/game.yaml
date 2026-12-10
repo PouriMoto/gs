@@ -1,0 +1,33 @@
+order: 36
+stage: understand
+mode: neutral
+icon: eye-off
+minutes:
+  - 30
+  - 45
+people:
+  - 5
+  - 15
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/the-blind-side/
+art:
+  - person
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 4
+status: ready

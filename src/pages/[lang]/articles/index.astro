@@ -1,0 +1,16 @@
+---
+import Base from '../../../layouts/Base.astro'; import Icon from '../../../components/Icon.astro'; import ArticleCard from '../../../components/ArticleCard.astro'; import Filter from '../../../components/Filter.astro';
+import { LANGS, href, L, ui, articles, topics } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.map(lang => ({ params: { lang } }));
+const { lang } = Astro.params, u = ui(lang), A = articles().filter(a => a.tx[lang]);
+---
+<Base lang={lang} title={u.articles} alt="articles/" crumbs={[[u.articles, `${lang}/articles/`]]}>
+  <div class="w">
+    <div class="bar"><input id="q" type="search" placeholder={u.search} aria-label={u.search} /><span><b id="count">{A.length}</b> {u.results}</span></div>
+    <div class="stagebar"><button class="chip on" data-k="t" data-v="">{u.all}</button>{topics().map(c => <button class="chip" data-k="t" data-v={c.id}><Icon name={c.icon} size={16} />{L(c, lang)}</button>)}</div>
+    <div id="rows" class="rows">{topics().map(c => { const l = A.filter(a => a.topic === c.id); return l.length > 0 && (
+      <section class="row"><div class="row-h"><h2 class="h" style="margin:0"><Icon name={c.icon} />{L(c, lang)}</h2><button class="chip all" data-k="t" data-v={c.id}>{u.all} ›</button></div>
+        <div class="track">{l.map(a => <ArticleCard a={a} lang={lang} />)}</div></section>); })}</div>
+    <p id="none" hidden>{u.none}</p>
+  </div>
+</Base><Filter />

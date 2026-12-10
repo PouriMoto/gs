@@ -1,0 +1,20 @@
+---
+import Base from '../../../layouts/Base.astro'; import Icon from '../../../components/Icon.astro'; import GameCard from '../../../components/GameCard.astro'; import BuyBox from '../../../components/BuyBox.astro';
+import { LANGS, href, L, ui, site, products, games, productGames, affUrl, affiliates, money, SITE_URL } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.flatMap(lang => products().map(p => ({ params: { lang, id: p.id }, props: { p } })));
+const { lang, id } = Astro.params, { p } = Astro.props, u = ui(lang), t = L(p, lang), ok = p.stock > 0, s = site();
+const a = affUrl(p, lang), an = p.aff ? L(affiliates()[p.aff.id], lang) : '', gs = games().filter(g => productGames(p).includes(g.id));
+const order = s.order_url ? s.order_url + (s.order_url.includes('?') ? '&' : '?') + 'product=' + p.id : '';
+const ld = { '@context': 'https://schema.org', '@type': 'Product', name: t.t, description: t.d, sku: p.id, offers: { '@type': 'Offer', price: p.price, priceCurrency: 'IRR', availability: ok ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock' } };
+---
+<Base lang={lang} title={t.t} desc={t.d} alt={`shop/${id}/`} ld={ld} crumbs={[[u.shop, `${lang}/shop/`], [t.t, `${lang}/shop/${id}/`]]}>
+  <div class="w"><a href={href(`${lang}/shop/`)} class="chip"><Icon name="arrow-right" size={16} />{u.back}</a>
+    <div class="hd"><div class="big"><Icon name={p.icon} size={56} /></div><div><h1>{t.t}</h1><p style="margin:0;color:var(--mu)">{t.d}</p></div></div>
+    <div class="meta"><span class="chip on">{money(p.price, lang)}</span><span class={'chip' + (ok ? '' : ' off')}>{ok ? u.in_stock : u.out_stock}</span></div>
+    <div class="meta">
+      <BuyBox p={p} lang={lang} />
+      {p.game && <a class="btn o" href={href(`${lang}/print/${p.game}/`)}><Icon name="printer" />{u.print_t}</a>}
+    </div>
+    {gs.length > 0 && <><h2 class="h" style="margin-top:24px">{u.related_games}</h2><div class="track">{gs.map(g => <GameCard g={g} lang={lang} />)}</div></>}
+  </div>
+</Base>

@@ -1,0 +1,31 @@
+order: 25
+stage: organize
+mode: neutral
+icon: sliders-horizontal
+minutes:
+  - 30
+  - 60
+people:
+  - 5
+  - 15
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/spectrum-mapping/
+art:
+  - question
+  - fill
+  - wall
+  - rank
+  - talk
+hero: rank
+sheet:
+  tpl: spectrum
+status: ready

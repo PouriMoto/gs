@@ -1,0 +1,49 @@
+title: Fishbowl
+subtitle: Practice listening and observing before conversing
+answer: "People who do not know each other's views often reply rather than listen. In this game chairs form two circles: the inner circle converses while the outer circle only observes and records with a handout. Then you switch places and roles."
+steps:
+  - icon: help-circle
+    t: Prepare topic and questions
+    d: Before the session, write a topic and some questions.
+  - icon: armchair
+    t: Arrange two circles of chairs
+    d: Inner circle talks; outer circle observes.
+  - icon: user-check
+    t: Assign roles
+    d: Each person is a player or observer with their handout.
+  - icon: messages-square
+    t: Converse for fifteen minutes
+    d: Observers write points and evidence.
+  - icon: repeat
+    t: Switch seats and roles
+    d: Another fifteen minutes, then review the experience.
+faq:
+  - q: What do observers do?
+    a: Listen closely and write discussion points and evidence on the handout.
+gets:
+  - Deeper listening
+  - An outside view of the conversation
+  - Structured notes from the discussion
+when:
+  - People are meeting for the first time
+  - Conversations are shallow or tense
+  - The group is large
+prep:
+  - Arrange chairs in two circles
+  - Prepare the observer handout
+  - A pen for everyone
+mistakes:
+  - t: Observers interrupting
+    d: Observers only write until the round ends.
+  - t: No prepared questions
+    d: Pre-written questions keep discussion flowing.
+wrap: Ask volunteers to share findings and compare the inner-circle and outer-circle experience.
+room:
+  inperson: Chairs in two circles and an observer handout; the two-column sheet.
+  online: A main room for players and observers with cameras off and shared notes; swap roles in turns.
+print:
+  title: Fishbowl
+  hint: "Topic: ...... "
+  z1: Discussion points
+  z2: Evidence and examples
+  footer: Collab Games Lab · inspired by gamestorming.com

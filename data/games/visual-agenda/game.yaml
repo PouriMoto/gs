@@ -1,0 +1,29 @@
+order: 76
+stage: open
+mode: neutral
+icon: calendar-days
+minutes:
+  - 20
+  - 60
+people:
+  - 5
+  - 50
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/visual-agenda/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

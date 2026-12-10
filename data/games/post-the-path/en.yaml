@@ -1,0 +1,46 @@
+title: Post the Path
+subtitle: Quickly gauge a group's understanding of a process's steps
+answer: Often nobody knows who does what and when, and each person uses their own terms. In this game the group posts the process steps at a high level and finds confusing points. The goal is not a better process but a better grasp of the current one.
+steps:
+  - icon: route
+    t: Introduce the process
+    d: From start to end.
+  - icon: sticky-note
+    t: Everyone writes the steps
+    d: One step per note.
+  - icon: arrow-right
+    t: Post steps in order
+    d: On the path line.
+  - icon: alert-triangle
+    t: Mark the disagreements
+    d: What is unclear?
+  - icon: messages-square
+    t: Discuss the unclear points
+    d: What needs clarifying?
+gets:
+  - A shared picture of the process
+  - Knowledge of the process's ambiguities
+when:
+  - The process is undocumented
+  - Terms and roles are confusing
+prep:
+  - A wall or long sheet
+  - Sticky notes
+mistakes:
+  - t: Jumping to process improvement
+    d: First know the current state.
+  - t: Ignoring disagreements
+    d: Disagreements are themselves results.
+wrap: Write three unclear points for follow-up.
+room:
+  inperson: A wall, sticky notes and markers.
+  online: A shared timeline with notes.
+print:
+  hint: "Process: ......"
+  z1: Start
+  z2: Steps
+  z3: Steps
+  z4: Steps
+  z5: End
+  title: Post the Path
+  footer: Collab Games Lab · inspired by gamestorming.com

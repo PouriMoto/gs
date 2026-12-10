@@ -1,0 +1,29 @@
+hero:
+  fa: { t: "جلسه‌های تیمی‌ات را با بازی‌های همکاری نتیجه‌بخش کن", s: "راهنمای تصویری، کاربرگ چاپی رایگان و (به‌زودی) اتاق آنلاین؛ برای تیم‌هایی که می‌خواهند سریع‌تر به تصمیم برسند.", c1: "پیدا کردن بازی مناسب", c2: "دیدن قیمت‌ها" }
+  en: { t: "Make team sessions productive with collaboration games", s: "Visual guides, free printable worksheets and (soon) an online room, for teams that want to decide faster.", c1: "Find the right game", c2: "See pricing" }
+how:
+  fa: { t: "چطور کار می‌کند؟", s: "از پرسش تا نتیجه در چهار قدم ساده." }
+  en: { t: "How does it work?", s: "From question to result in four simple steps." }
+  steps:
+    - { scene: question, fa: { t: "سه پرسش جواب بدهید", d: "مرحله، تعداد نفرات و حضوری یا آنلاین." }, en: { t: "Answer three questions", d: "Stage, group size and in person or online." } }
+    - { scene: wall, fa: { t: "راهنمای بازی را بخوانید", d: "چه کار می‌کند، چه لازم دارید و چه به دست می‌آورید." }, en: { t: "Read the game guide", d: "What it does, what you need and what you get." } }
+    - { scene: inperson, fa: { t: "چاپ کنید یا آنلاین اجرا کنید", d: "کاربرگ A4 و A3 رایگان است." }, en: { t: "Print it or run it online", d: "A4 and A3 worksheets are free." } }
+    - { scene: rank, fa: { t: "نتیجه را نگه دارید", d: "فهرست اولویت‌ها و قدم بعدی." }, en: { t: "Keep the result", d: "A priority list and the next step." } }
+formats:
+  fa: { t: "حضوری یا آنلاین؟", s: "هر دو را پوشش می‌دهیم؛ هر کدام با تصویر و لوازم روشن.", inperson: "حضوری", online: "آنلاین" }
+  en: { t: "In person or online?", s: "We cover both, each with clear pictures and supplies.", inperson: "In person", online: "Online" }
+  inperson:
+    fa: ["کاربرگ A4 و A3 رایگان برای چاپ", "لوازم ساده: استیکی‌نوت، ماژیک، برچسب نقطه‌ای", "مناسب تیم‌هایی که کنار هم‌اند"]
+    en: ["Free A4 and A3 worksheets to print", "Simple supplies: sticky notes, markers, dot stickers", "Best for teams in the same room"]
+  online:
+    fa: ["همان گام‌ها روی هر تابلوی مشترک", "اتاق آنلاین اختصاصی (به‌زودی)", "مناسب تیم‌های پراکنده"]
+    en: ["The same steps on any shared board", "Dedicated online room (soon)", "Best for distributed teams"]
+labels:
+  fa: { games: "بازی‌های آماده", agendas: "دستورهای جلسهٔ آماده", pricing: "قیمت‌ها", articles: "بخوانید", faq: "سؤال‌های رایج", all_games: "همهٔ بازی‌ها", all_agendas: "همهٔ دستورها", all_articles: "همهٔ مقالات", cta: "جلسهٔ بعدی‌ات را بازی کن", cta_b: "شروع رایگان" }
+  en: { games: "Ready games", agendas: "Ready-made agendas", pricing: "Pricing", articles: "Read", faq: "Frequently asked questions", all_games: "All games", all_agendas: "All agendas", all_articles: "All articles", cta: "Play your next session", cta_b: "Start free" }
+faq:
+  - { fa: { q: "برای استفاده باید ثبت‌نام کنم؟", a: "نه. راهنماها و کاربرگ‌های A4 و A3 رایگان‌اند. ثبت‌نام فقط برای اتاق آنلاین در نسخهٔ کامل لازم می‌شود." }, en: { q: "Do I need to sign up?", a: "No. Guides and A4/A3 worksheets are free. Sign-up is only needed for the online room in the full version." } }
+  - { fa: { q: "بازی‌ها از کجا آمده‌اند؟", a: "از روش‌های شناخته‌شدهٔ بازی‌های همکاری. متن‌ها بازنویسی شده‌اند و منبع الهام هر بازی در صفحه‌اش آمده است." }, en: { q: "Where do the games come from?", a: "From well-known collaboration methods. Texts are rewritten and each game page links its inspiration." } }
+  - { fa: { q: "چند نفر می‌توانند شرکت کنند؟", a: "بسته به بازی از ۳ تا ۲۰ نفر؛ در صفحهٔ هر بازی نوشته شده است." }, en: { q: "How many people can join?", a: "From 3 to 20 depending on the game; each game page says so." } }
+  - { fa: { q: "لوازم را از کجا بگیرم؟", a: "از فروشگاه ما. اگر موجود نبود، به دیجی‌کالا هدایت می‌شوید." }, en: { q: "Where do I get supplies?", a: "From our shop. If out of stock, you are sent to Digikala." } }
+  - { fa: { q: "اتاق آنلاین کی فعال می‌شود؟", a: "در نسخهٔ کامل. تا آن موقع همین گام‌ها را روی هر تابلوی مشترک اجرا کنید." }, en: { q: "When does the online room launch?", a: "In the full version. Until then run the same steps on any shared board." } }

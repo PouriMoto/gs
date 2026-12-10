@@ -1,0 +1,3 @@
+- { id: stationery, icon: pen-line, fa: لوازم‌التحریر, en: Stationery }
+- { id: paper,      icon: frame,    fa: کاغذ و پوستر,   en: Paper and posters }
+- { id: print,      icon: printer,  fa: کاربرگ چاپی,    en: Printed worksheets }

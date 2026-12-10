@@ -1,0 +1,32 @@
+order: 55
+stage: decide
+mode: converge
+icon: layout-dashboard
+minutes:
+  - 30
+  - 60
+people:
+  - 3
+  - 12
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/homepage-bingo/
+art:
+  - zones
+  - fill
+  - rank
+  - talk
+  - review
+hero: rank
+sheet:
+  tpl: grid
+  n: 1
+status: ready

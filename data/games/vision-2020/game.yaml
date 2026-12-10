@@ -1,0 +1,32 @@
+order: 31
+stage: decide
+mode: converge
+icon: telescope
+minutes:
+  - 30
+  - 90
+people:
+  - 5
+  - 10
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/2020-vision/
+art:
+  - wall
+  - fill
+  - rank
+  - talk
+  - review
+hero: rank
+sheet:
+  tpl: list
+  n: 6
+status: ready

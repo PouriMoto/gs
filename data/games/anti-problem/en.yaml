@@ -1,0 +1,50 @@
+title: The Anti-Problem
+subtitle: Flip the problem when ideas have run out
+answer: This game helps people get unstuck when solution ideas are exhausted. You ask the group to find ways to solve the problem's opposite; for example, if the problem is sales conversion, how to make customers avoid buying. Flipping shows where a current solution strays or an obvious one is unused.
+steps:
+  - icon: flag
+    t: Find the problem beforehand
+    d: A situation that must be resolved.
+  - icon: package
+    t: Provide creative supplies
+    d: Sticky notes, markers, cards, pipe cleaners and clay.
+  - icon: undo-2
+    t: Form groups of three or four
+    d: Each builds the "anti-problem", the problem's opposite.
+    tip: The more extreme the anti-problem, the better.
+  - icon: sparkles
+    t: Build solutions for the anti-problem
+    d: How would we guarantee the worst result?
+  - icon: refresh-cw
+    t: Flip it back
+    d: Turn each anti-solution into a solution for the real problem.
+faq:
+  - q: When is it useful?
+    a: When a team is working on a problem but running out of ideas.
+gets:
+  - A way out of the deadlock
+  - Seeing where the current solution strays
+  - Unexpected ideas
+when:
+  - Ideas have dried up
+  - The current solution is not working
+  - You want to change perspective
+prep:
+  - A specific problem
+  - Creative supplies
+  - Groups of three or four
+mistakes:
+  - t: A mild anti-problem
+    d: The more extreme, the easier to see mistakes.
+  - t: Stopping after the anti-problem
+    d: Always return to the original problem.
+wrap: Ask each group for one flipped-back solution and choose one to test next week.
+room:
+  inperson: Sticky notes, markers and supplies; the two-column sheet.
+  online: "A shared board with two columns: anti-problem and flipped solution."
+print:
+  title: The Anti-Problem
+  hint: "Problem: ......"
+  z1: "Anti-problem: how do we make it worse?"
+  z2: Flipped solution
+  footer: Collab Games Lab · inspired by gamestorming.com

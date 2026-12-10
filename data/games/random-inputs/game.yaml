@@ -1,0 +1,32 @@
+order: 50
+stage: ideate
+mode: diverge
+icon: shuffle
+minutes:
+  - 30
+  - 60
+people:
+  - 5
+  - 10
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/113/
+art:
+  - question
+  - fill
+  - fill
+  - rank
+  - review
+hero: fill
+sheet:
+  tpl: list
+  n: 6
+status: ready

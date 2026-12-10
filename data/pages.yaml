@@ -1,0 +1,152 @@
+# صفحه‌های متنی ساده: about, contact, terms, privacy. هر بلوک: h (عنوان)، p (متن یا فهرست). 
+about:
+  fa:
+    t: درباره ما
+    blocks:
+    - h: آزمایشگاه بازی‌های همکاری
+      p: این سایت راهنمای فارسی و انگلیسیِ بازی‌های همکاری است؛ روش‌هایی که به تیم‌ها کمک می‌کنند ایده بدهند، دسته‌بندی کنند و تصمیم بگیرند. هر بازی راهنمای تصویری، لوازم لازم و کاربرگ چاپی دارد. اتاق آنلاین در نسخهٔ کامل می‌آید.
+    - h: منبع محتوا
+      p: متن‌ها بازنویسی شده‌اند و منبع الهام هر بازی در صفحهٔ همان بازی آمده است. تصویرها و کاربرگ‌ها را خودمان می‌سازیم.
+    - h: درباره من؛ پوریا باقرزاده همائی
+      p:
+      - کارآفرین مستقل و توسعه‌دهندهٔ محصول در بندرعباس (هرمزگان). مجموعه‌ای از ابزارها و پلتفرم‌های دیجیتال برای بازار ایران می‌سازم.
+      - پیش‌زمینه‌ام مدیریت مالی و تحلیل تکنیکال (روش رابرت ماینر) است و کنار کار دیجیتال، یک کافینت (دفتر خدمات اداری) هم اداره می‌کنم.
+      - محصول‌ها را با کمک ابزارهای هوش مصنوعی می‌سازم و ایده‌ها را با دودل و اسکچ‌نوت توضیح می‌دهم.
+    photo: ''
+  en:
+    t: About
+    blocks:
+    - h: Collab Games Lab
+      p: 'A Persian and English guide to collaboration games: methods that help teams generate ideas, group them and decide. Every game has a visual guide, the supplies you need and a printable worksheet. The online room arrives in the full version.'
+    - h: Where content comes from
+      p: Texts are rewritten, and each game page links its inspiration. We draw our own images and worksheets.
+    - h: 'About me: Pouria Bagherzadeh Homaei'
+      p:
+      - Solo entrepreneur and product developer based in Bandar Abbas (Hormozgan, Iran). I build digital tools and platforms for the Iranian market.
+      - My background is financial management and technical analysis (Robert Miner method), and alongside digital work I run a kafinet (administrative services office).
+      - I build products with AI-assisted tools and explain ideas with doodles and sketchnotes.
+    photo: ''
+contact:
+  fa:
+    t: تماس
+    blocks:
+    - h: با ما در ارتباط باشید
+      p: از راه‌های زیر پیام بدهید. (راه‌ها در data/social.yaml و data/site.yaml تنظیم می‌شوند.)
+  en:
+    t: Contact
+    blocks:
+    - h: Get in touch
+      p: Message us through the channels below. (Set them in data/social.yaml and data/site.yaml.)
+terms:
+  fa:
+    t: قوانین استفاده
+    blocks:
+    - h: پیش‌نویس (نیازمند بازبینی حقوقی)
+      p: این متن پیش‌نویس است و پیش از راه‌اندازی پرداخت و ثبت‌نام باید توسط مشاور حقوقی و مطابق قوانین تجارت الکترونیک بازبینی و نهایی شود.
+    - h: خدمات سایت
+      p:
+      - سایت راهنمای بازی‌های همکاری، کاربرگ‌های قابل‌چاپ، فروشگاه لوازم و (در نسخه کامل) اتاق‌های آنلاین ارائه می‌کند.
+      - راهنماها و کاربرگ‌های A4 و A3 برای استفادهٔ شخصی و جلسه‌های تیمی رایگان‌اند.
+    - h: حساب کاربری
+      p: در نسخه کامل، ثبت‌نام با کد یکبارمصرف، گوگل یا گیت‌هاب انجام می‌شود. مسئولیت نگه‌داری اطلاعات ورود با خود کاربر است و نباید حساب را در اختیار دیگران بگذارد.
+    - h: اتاق‌های آنلاین و پرداخت
+      p:
+      - یک جلسهٔ رایگان در ماه در نظر گرفته شده است؛ جلسه‌های بیشتر به‌صورت پرداخت برای هر جلسه یا اشتراک یک‌ماهه خواهد بود.
+      - پرداخت‌ها از طریق درگاه زرین‌پال انجام می‌شود. مبلغ و شرایط هر پلن پیش از پرداخت نمایش داده می‌شود.
+    - h: سفارش کالا
+      p: شرایط ارسال و بازگشت کالا در صفحهٔ «ارسال و بازگشت» آمده است و پیش از فعال‌شدن فروش نهایی می‌شود.
+    - h: مالکیت و استفاده از محتوا
+      p:
+      - متن و تصویر سایت متعلق به ما است و بازنشر آن بدون اجازه مجاز نیست.
+      - بازی‌ها الهام‌گرفته از gamestorming.com و با توافق با تیم اصلی آن بازنویسی شده‌اند؛ لینک منبع هر بازی در صفحه آن آمده است.
+    - h: محدودیت مسئولیت
+      p: نتیجهٔ جلسه‌ها به نحوه اجرای شما بستگی دارد. سایت تضمینی دربارهٔ نتیجهٔ تصمیم‌های گرفته‌شده با این بازی‌ها نمی‌دهد.
+    - h: تغییر قوانین
+      p: این قوانین ممکن است به‌روز شود؛ نسخهٔ جاری همیشه در همین صفحه است.
+  en:
+    t: Terms of use
+    blocks:
+    - h: Draft (needs legal review)
+      p: This text is a draft. Before payments and sign-up go live it must be reviewed and finalized by a legal advisor in line with e-commerce law.
+    - h: The service
+      p:
+      - The site offers collaboration-game guides, printable worksheets, a supplies shop and, in the full version, online rooms.
+      - Guides and A4/A3 worksheets are free for personal and team sessions.
+    - h: Accounts
+      p: In the full version, sign-up uses a one-time code, Google or GitHub. You are responsible for keeping your login safe and must not share the account.
+    - h: Online rooms and payment
+      p:
+      - One free session per month is planned; further sessions will be pay-per-session or a one-month subscription.
+      - Payments go through the ZarinPal gateway. The price and terms of each plan are shown before you pay.
+    - h: Product orders
+      p: Shipping and return terms are on the Shipping & returns page and will be finalized before sales open.
+    - h: Ownership and use of content
+      p:
+      - The site text and images belong to us; republishing without permission is not allowed.
+      - Games are inspired by gamestorming.com and rewritten with agreement from its original team; each game page links to its source.
+    - h: Limitation of liability
+      p: Session outcomes depend on how you run them. The site gives no guarantee about the results of decisions made with these games.
+    - h: Changes
+      p: These terms may be updated; the current version is always on this page.
+privacy:
+  fa:
+    t: حریم خصوصی
+    blocks:
+    - h: پیش‌نویس (نیازمند بازبینی حقوقی)
+      p: این متن پیش‌نویس است و پیش از راه‌اندازی بک‌اند و ثبت‌نام باید نهایی شود.
+    - h: چه چیزی در مرورگر شما می‌ماند
+      p:
+      - سبد خرید، تم (روشن/تاریک) و زبان فقط در مرورگر خودتان ذخیره می‌شود.
+      - سایت کوکی تبلیغاتی یا ردیاب شخص ثالث ندارد.
+    - h: آمار بازدید
+      p: اگر آمار بازدید در تنظیمات سایت فعال شود، فقط شمارش کلی بازدید و صفحه‌ها، بدون کوکی و بدون شناسهٔ فردی ثبت می‌شود. در نسخهٔ دمو هیچ آمارگیری فعال نیست.
+    - h: سفارش و حساب کاربری
+      p: پس از فعال‌شدن سفارش، نام، تلفن و نشانی فقط برای ارسال و پیگیری سفارش نگه‌داری می‌شود. در نسخه کامل، اطلاعات حساب و تاریخچه جلسه‌ها برای ارائه سرویس ذخیره می‌شود و داده‌های تیم، بدون نام، می‌تواند برای بهبود سیستم استفاده شود.
+    - h: اشتراک با دیگران
+      p: اطلاعات شما به تبلیغ‌دهنده فروخته نمی‌شود. فقط ارائه‌دهندگان لازم، مثل درگاه پرداخت و پیامک سفارش، به اندازهٔ ضرورت داده می‌گیرند.
+    - h: حقوق شما
+      p: می‌توانید درخواست مشاهده یا حذف اطلاعات خود را از طریق صفحه تماس بفرستید.
+  en:
+    t: Privacy
+    blocks:
+    - h: Draft (needs legal review)
+      p: This text is a draft and must be finalized before the backend and sign-up launch.
+    - h: What stays in your browser
+      p:
+      - Your cart, theme (light/dark) and language are stored only in your browser.
+      - The site has no advertising cookies or third-party trackers.
+    - h: Visit statistics
+      p: If visit statistics are enabled in site settings, only overall page-view counts are recorded, without cookies or personal identifiers. The demo version has no statistics enabled.
+    - h: Orders and accounts
+      p: Once orders open, your name, phone and address are kept only to deliver and follow up the order. In the full version, account details and session history are stored to provide the service, and anonymous team data may be used to improve the system.
+    - h: Sharing
+      p: Your data is not sold to advertisers. Only necessary providers, such as the payment gateway and order SMS, receive data, and only as much as needed.
+    - h: Your rights
+      p: You can ask to see or delete your data through the Contact page.
+shipping:
+  fa:
+    t: ارسال و بازگشت
+    blocks:
+    - h: پیش‌نویس (پیش از فروش نهایی می‌شود)
+      p: جزئیات زیر پیش از فعال‌شدن فروش تکمیل و با مشاور حقوقی بازبینی می‌شود.
+    - h: ارسال
+      p: هزینه و زمان ارسال بر اساس شهر مقصد در صفحه پرداخت نمایش داده می‌شود. پس از ثبت سفارش پیامک تأیید می‌آید و اپراتور برای پیگیری با شما تماس می‌گیرد.
+    - h: کاربرگ‌های A1 چاپی
+      p: این کاربرگ‌ها سفارشی چاپ می‌شوند و بدون واترمارک‌اند. پیش از چاپ، فایل را می‌توانید بخواهید.
+    - h: بازگشت کالا
+      p: شرایط، مهلت و روش بازگشت کالا یا وجه پیش از فعال‌شدن فروش در همین صفحه نوشته می‌شود.
+    - h: کالاهای افیلیت
+      p: برای کالاهایی که با لینک همکاری فروشگاه دیگری (مثل دیجی‌کالا) خریداری می‌شوند، ارسال و بازگشت تابع قوانین همان فروشگاه است.
+  en:
+    t: Shipping & returns
+    blocks:
+    - h: Draft (finalized before sales open)
+      p: The details below will be completed and legally reviewed before sales go live.
+    - h: Shipping
+      p: Shipping cost and time depend on the destination city and are shown at checkout. After you order, you get a confirmation SMS and an operator contacts you to follow up.
+    - h: Printed A1 worksheets
+      p: These are printed to order and carry no watermark. You can ask for the file before printing.
+    - h: Returns
+      p: Terms, deadlines and the method for returning goods or money will be written on this page before sales open.
+    - h: Affiliate products
+      p: For items bought through an affiliate link to another shop (such as Digikala), shipping and returns follow that shop's rules.

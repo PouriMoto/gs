@@ -1,0 +1,29 @@
+order: 92
+stage: plan
+mode: converge
+icon: table
+minutes:
+  - 90
+  - 90
+people:
+  - 2
+  - 6
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/raci-matrix/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+status: ready

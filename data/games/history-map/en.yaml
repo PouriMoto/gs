@@ -1,0 +1,52 @@
+title: History Map
+subtitle: See the moments and metrics that shaped your organization
+answer: The past can be as informative as the future. In this game you post and visualize the moments and metrics that shaped the organization along a long timeline. It helps in periods of deep change and introduces newcomers to the organization's history and culture.
+steps:
+  - icon: ruler
+    t: Draw a long timeline
+    d: Hang sheets end to end and write years beneath.
+  - icon: calendar
+    t: Choose the windows
+    d: For an older organization, five- or ten-year windows.
+  - icon: sticky-note
+    t: Write the events
+    d: Important moments and metrics on sticky notes.
+  - icon: layout-dashboard
+    t: Post them on the timeline
+    d: Place them in the right window.
+  - icon: messages-square
+    t: Discuss
+    d: What does the past show, and what lesson does it hold for the future?
+faq:
+  - q: How many people?
+    a: Ten to fifty; the more people, the richer the history.
+gets:
+  - A visual map of the organization's history
+  - An understanding of what got us here
+  - Familiarity for newcomers
+when:
+  - The organization is in a period of change
+  - There are many new people
+  - Planning based on the past
+prep:
+  - Flip-chart paper and markers
+  - A long wall
+  - Sticky notes
+mistakes:
+  - t: A timeline that is too long
+    d: Go back only as far as needed.
+  - t: No space between years
+    d: Leave enough room between windows.
+wrap: Ask which moment is a guide for the future and which needs a course correction.
+room:
+  inperson: A long wall with a timeline; the flow sheet for drafting.
+  online: A shared board with a horizontal timeline.
+print:
+  title: History Map
+  hint: Write important events and metrics in each window.
+  z1: Era 1
+  z2: Era 2
+  z3: Era 3
+  z4: Era 4
+  z5: Era 5
+  footer: Collab Games Lab · inspired by gamestorming.com

@@ -1,0 +1,32 @@
+order: 82
+stage: plan
+mode: diverge
+icon: users
+minutes:
+  - 60
+  - 180
+people:
+  - 3
+  - 10
+inputs:
+  - stakeholder
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/customer-employee-shareholder/
+art:
+  - question
+  - person
+  - fill
+  - talk
+  - review
+hero: person
+sheet:
+  tpl: cols
+  n: 3
+status: ready

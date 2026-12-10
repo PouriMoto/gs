@@ -1,0 +1,11 @@
+---
+import fs from 'node:fs';
+import Icon from './Icon.astro';
+import { href } from '../lib/data.mjs';
+const { a, lang } = Astro.props, t = a.tx[lang];
+const img = a.image || (fs.existsSync(`public/img/articles/${a.id}.webp`) ? `img/articles/${a.id}.webp` : null);
+---
+<a class="card art" href={href(`${lang}/articles/${a.id}/`)} data-t={a.topic} data-q={(a.tx.fa?.title + ' ' + a.tx.en?.title + ' ' + t.summary).toLowerCase()}>
+  <div class="thumb">{img ? <img src={href(img)} alt="" loading="lazy" width="400" height="225" /> : <Icon name={a.icon} size={48} />}</div>
+  <h3>{t.title}</h3><p>{t.summary}</p><small>{a.date}</small>
+</a>

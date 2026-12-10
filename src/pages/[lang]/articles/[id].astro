@@ -1,0 +1,21 @@
+---
+import Base from '../../../layouts/Base.astro'; import Icon from '../../../components/Icon.astro'; import GameCard from '../../../components/GameCard.astro'; import Tip from '../../../components/Tip.astro';
+import { LANGS, href, ui, articles, games, md, mdToc, site, L, SITE_URL } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.flatMap(lang => articles().filter(a => a.tx[lang]).map(a => ({ params: { lang, id: a.id }, props: { a } })));
+const mods = import.meta.glob('/data/articles/*/*.mdx', { eager: true });
+const { lang, id } = Astro.params, { a } = Astro.props, u = ui(lang), t = a.tx[lang], rel = games().filter(g => a.games?.includes(g.id));
+const M = t.ext === 'mdx' ? mods[`/data/articles/${id}/${lang}.mdx`] : null;
+let html = '', toc = [];
+if (M) toc = M.getHeadings().filter(h => h.depth > 1 && h.depth < 4); else { const r = mdToc(md(t.body)); html = r.html; toc = r.toc; }
+const url = new URL(href(`${lang}/articles/${id}/`), SITE_URL).href;
+const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: t.title, description: t.summary, datePublished: a.date, inLanguage: lang, mainEntityOfPage: url, publisher: { '@type': 'Organization', name: L(site().name, lang) } };
+---
+<Base lang={lang} title={t.title} desc={t.summary} alt={`articles/${id}/`} ld={ld} og="article" crumbs={[[u.articles, `${lang}/articles/`], [t.title, `${lang}/articles/${id}/`]]}>
+  <div class="w art-pg"><a href={href(`${lang}/articles/`)} class="chip"><Icon name="arrow-right" size={16} />{u.back}</a>
+    <div class="agl">
+      {toc.length > 0 && <nav class="atoc" aria-label={u.g_toc}><b>{u.g_toc}</b><ol>{toc.map(h => <li class={`d${h.depth}`}><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>}
+      <article class="prose"><h1>{t.title}</h1><small>{a.date}</small>
+        {M ? <M.Content components={{ Tip }} /> : <Fragment set:html={html} />}</article></div>
+    {rel.length > 0 && <><h2 class="h">{u.related_games}</h2><div class="track">{rel.map(g => <GameCard g={g} lang={lang} />)}</div></>}
+  </div>
+</Base>

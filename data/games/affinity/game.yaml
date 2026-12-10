@@ -1,0 +1,32 @@
+status: ready
+order: 6
+stage: organize
+mode: neutral
+icon: layout-grid
+minutes:
+  - 15
+  - 30
+people:
+  - 3
+  - 12
+inputs:
+  - question
+outputs:
+  - clusters
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/affinity-map/
+sheet:
+  tpl: cols
+  n: 3
+art:
+  - question
+  - fill
+  - wall
+  - zones
+  - review
+hero: zones

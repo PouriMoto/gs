@@ -1,0 +1,1 @@
+{"phases":["collect","vote","reveal"],"zones":[{"id":"items","type":"list"}],"tokens":{"dot":{"perPerson":5}},"reveal":"on-phase"}

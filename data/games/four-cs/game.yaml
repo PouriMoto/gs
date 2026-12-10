@@ -1,0 +1,32 @@
+order: 26
+stage: understand
+mode: diverge
+icon: layers
+minutes:
+  - 30
+  - 60
+people:
+  - 5
+  - 20
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/4cs/
+art:
+  - question
+  - zones
+  - talk
+  - fill
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 4
+status: ready

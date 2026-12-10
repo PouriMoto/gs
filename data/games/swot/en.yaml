@@ -1,0 +1,60 @@
+title: SWOT Analysis
+subtitle: See strengths, weaknesses, opportunities and threats together
+answer: SWOT is a long-standing technique showing what works for you toward a desired end state and what you should improve. You build four areas, strengths, weaknesses, opportunities and threats, and by understanding these conditions you can influence what comes next.
+steps:
+  - icon: flag
+    t: Write and draw the desired end state
+    d: On a large sheet, before the session.
+  - icon: grid-2x2
+    t: Build four areas
+    d: Strengths, weaknesses, opportunities, threats; draw a small picture for each.
+  - icon: sticky-note
+    t: Write silently for each area
+    d: Five to ten minutes, one idea per note.
+    tip: Take the areas one at a time.
+  - icon: layout-grid
+    t: Place the notes
+    d: Each person posts notes in the matching area.
+  - icon: messages-square
+    t: Discuss what you see
+    d: What will you strengthen or what danger do you foresee?
+faq:
+  - q: What separates a weakness from a threat?
+    a: A weakness comes from inside you; a threat comes from outside.
+  - q: How long does it take?
+    a: One to two hours for a group of five to twenty.
+gets:
+  - A whole picture of the situation
+  - Awareness of coming opportunities and threats
+  - Input for planning
+when:
+  - You want to gauge the team's chance of success
+  - Before strategic planning
+  - In a periodic organizational review
+prep:
+  - The desired end state on a large sheet
+  - Four sheets or a board for the areas
+  - Sticky notes and markers
+mistakes:
+  - t: Mixing weaknesses and threats
+    d: Keep internal and external separate.
+  - t: General lists
+    d: Write specific, actionable items.
+  - t: Ending without action
+    d: Each area should lead to a next step.
+wrap: Pick one important item per area and write what you will do to strengthen or reduce it.
+room:
+  inperson: Four sheets or a board, sticky notes and markers; the printed matrix sheet.
+  online: A shared board with four areas and draggable notes.
+print:
+  title: SWOT Analysis
+  hint: "Desired end state: ......"
+  z1: Strengths
+  z2: Weaknesses
+  z3: Opportunities
+  z4: Threats
+  x1: Helpful
+  x2: Harmful
+  y1: External
+  y2: Internal
+  footer: Collab Games Lab · inspired by gamestorming.com

@@ -1,0 +1,37 @@
+title: Talking Chips
+subtitle: Balance participation with chips
+answer: In group work a few people always talk a lot and the rest little. In this method each person draws a chip and places it in the center to speak. When all chips are in the middle, people take them back. Everyone's contribution becomes tangible and self-managed.
+steps:
+  - icon: coins
+    t: Give each person a chip
+    d: A coin or token works too.
+  - icon: help-circle
+    t: State the question or topic
+    d: For the group discussion.
+  - icon: mic
+    t: Place a chip to speak
+    d: Put the chip in the center.
+  - icon: repeat
+    t: When all are placed, take them back
+    d: A new round starts.
+  - icon: check-check
+    t: Announce the end
+    d: When the discussion is enough.
+gets:
+  - Balanced participation
+  - A self-managing group
+when:
+  - A few people dominate the discussion
+  - You want everyone to speak
+prep:
+  - A chip or coin per person
+  - A shared table
+mistakes:
+  - t: Ignoring the chips
+    d: Remind people of the rule.
+  - t: Pressure to speak
+    d: Passing is allowed.
+wrap: Ask what effect the method had on balance.
+room:
+  inperson: Chips or coins and a table.
+  online: A virtual chip beside each person's name.

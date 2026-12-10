@@ -1,0 +1,11 @@
+---
+import Icon from './Icon.astro';
+import { L, ui, plans, money } from '../lib/data.mjs';
+const { lang } = Astro.props, u = ui(lang), per = { month: u.per_month, session: u.per_session, none: '' };
+---
+<div class="plans">{plans().map(p => { const t = L(p, lang); return <div class={'card plan' + (p.featured ? ' ft' : '')}>
+  <div class="pic"><Icon name={p.icon} size={44} /></div><h3>{t.t}</h3><p>{t.d}</p>
+  <b class="pr">{money(p.price, lang)} <small>{per[p.period]}</small></b>
+  <ul>{t.f.map(x => <li><Icon name="check" size={16} /> {x}</li>)}</ul>
+  <span class="btn o" aria-disabled="true">{p.price === 0 ? u.plan_free_cta : u.plan_cta}</span></div>; })}</div>
+<p class="note">{u.plan_note}</p>

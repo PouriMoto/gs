@@ -1,0 +1,51 @@
+title: Forced Analogy
+subtitle: Combine unrelated things to reach new ideas
+answer: "We understand things by grouping them: an airplane resembles a helicopter and both are closer to a bird than to an earthworm. Forced Analogy breaks these categories. Using cards of random things and their attributes, you build analogies to your problem and gain a fresh angle."
+steps:
+  - icon: list
+    t: Make a random list of things
+    d: Animals, objects or people on cards.
+  - icon: pencil
+    t: Write their attributes
+    d: For example
+    an airplane flies and has an autopilot: .
+  - icon: shuffle
+    t: Shuffle and deal the cards
+    d: Each person gets a few random cards.
+  - icon: link
+    t: Build an analogy to the problem
+    d: How does this thing work like our problem?
+  - icon: sticky-note
+    t: Write and post the ideas
+    d: Turn analogies into ideas.
+faq:
+  - q: What if an analogy seems meaningless?
+    a: That is fine; the distance sometimes makes the best ideas.
+gets:
+  - A fresh angle
+  - Unexpected ideas
+  - Broken mental templates
+when:
+  - You are stuck on a problem
+  - Ideas are repetitive
+  - You want to think creatively
+prep:
+  - Cards or sticky notes
+  - A random list of things
+  - A clear problem
+mistakes:
+  - t: Choosing things close to the problem
+    d: Randomness is the point.
+  - t: Skipping the attributes
+    d: Attributes are the bridge for the analogy.
+wrap: Pick the three best analogies and pull one testable idea from each.
+room:
+  inperson: Random cards and sticky notes; the three-column sheet.
+  online: Random digital cards and a shared board.
+print:
+  title: Forced Analogy
+  hint: "Problem: ......"
+  z1: Random thing and its attributes
+  z2: Analogy to the problem
+  z3: Idea
+  footer: Collab Games Lab · inspired by gamestorming.com

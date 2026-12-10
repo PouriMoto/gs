@@ -1,0 +1,11 @@
+---
+import Icon from './Icon.astro'; import Social from './Social.astro';
+import { href, L, ui, site, footerCols, trust } from '../lib/data.mjs';
+const { lang } = Astro.props, u = ui(lang), s = site(), T = Object.entries(trust()).filter(([, v]) => v.enabled);
+---
+<footer><div class="w ft">
+  <div class="fb"><a class="brand" href={href(`${lang}/`)}><img src={href('logo.svg')} alt="" width="32" height="32" /><span>{L(s.name, lang)}</span></a><p>{L(s.tagline, lang)}</p><Social lang={lang} /></div>
+  {footerCols().map(c => <nav aria-label={L(c, lang)}><h4>{L(c, lang)}</h4><ul>{c.links.map(l => <li><a href={href(`${lang}/${l.path}`)}>{L(l, lang)}</a></li>)}</ul></nav>)}
+  {T.length > 0 && <div class="trust">{T.map(([k, v]) => <div class="tr" title={L(v, lang)}>{v.html ? <Fragment set:html={v.html} /> : <span><Icon name="shield-check" size={20} />{L(v, lang)}</span>}</div>)}</div>}
+</div>
+<div class="fbar"><div class="w"><span>© {new Date().getFullYear()} {L(s.name, lang)} · {u.footer}</span><span>ashimweb.ir · <a href={href('llms.txt')}>llms.txt</a></span></div></div></footer>

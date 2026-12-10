@@ -1,0 +1,21 @@
+# قیمت‌ها نمونه‌اند. period: none | session | month. اتاق آنلاین فقط در نسخه کامل (VPS) فعال است.
+- id: free
+  icon: gift
+  price: 0
+  period: month
+  limit: 1
+  fa: { t: رایگان, d: "یک جلسه آنلاین در هر ماه.", f: ["۱ جلسه در ماه", "همه راهنماها", "کاربرگ A4 و A3"] }
+  en: { t: Free, d: "One online session per month.", f: ["1 session per month", "All guides", "A4 and A3 worksheets"] }
+- id: session
+  icon: ticket
+  price: 90000
+  period: session
+  fa: { t: تک‌جلسه, d: "فقط وقتی لازم دارید پرداخت کنید.", f: ["هر جلسه جداگانه", "همه بازی‌ها", "ذخیره نتیجه"] }
+  en: { t: Pay per session, d: "Pay only when you need it.", f: ["Per session", "All games", "Saved results"] }
+- id: monthly
+  icon: crown
+  price: 690000
+  period: month
+  featured: true
+  fa: { t: اشتراک ماهانه, d: "جلسه نامحدود برای همه محصولات.", f: ["جلسه نامحدود", "همه بازی‌ها", "تاریخچه و پروفایل", "اولویت پشتیبانی"] }
+  en: { t: Monthly, d: "Unlimited sessions for all products.", f: ["Unlimited sessions", "All games", "History and profile", "Priority support"] }

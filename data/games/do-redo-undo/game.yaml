@@ -1,0 +1,32 @@
+order: 84
+stage: plan
+mode: diverge
+icon: undo-2
+minutes:
+  - 30
+  - 60
+people:
+  - 3
+  - 10
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/do-redo-undo/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 3
+status: ready

@@ -1,0 +1,32 @@
+order: 110
+stage: ideate
+mode: diverge
+icon: cpu
+minutes:
+  - 60
+  - 60
+people:
+  - 5
+  - 8
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/innovation-generator/
+art:
+  - question
+  - zones
+  - fill
+  - rank
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 2
+status: ready

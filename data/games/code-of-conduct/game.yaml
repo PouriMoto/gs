@@ -1,0 +1,29 @@
+order: 112
+stage: open
+mode: converge
+icon: scroll-text
+minutes:
+  - 30
+  - 30
+people:
+  - 4
+  - 30
+inputs:
+  - question
+outputs:
+  - clusters
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/code-of-conduct/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

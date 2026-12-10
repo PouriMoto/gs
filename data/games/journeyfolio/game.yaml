@@ -1,0 +1,29 @@
+order: 125
+stage: plan
+mode: diverge
+icon: briefcase
+minutes:
+  - 45
+  - 90
+people:
+  - 1
+  - 6
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/journeyfolio/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: fill
+status: ready

@@ -1,0 +1,33 @@
+order: 124
+stage: plan
+mode: converge
+icon: layout-dashboard
+minutes:
+  - 90
+  - 180
+people:
+  - 4
+  - 12
+inputs:
+  - concept
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/bring-your-own-dashboard/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: grid
+  n: 1
+status: ready

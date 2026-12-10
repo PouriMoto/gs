@@ -1,0 +1,30 @@
+order: 77
+stage: understand
+mode: diverge
+icon: globe
+minutes:
+  - 30
+  - 60
+people:
+  - 8
+  - 20
+inputs:
+  - stakeholder
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/welcome-to-my-world/
+art:
+  - person
+  - fill
+  - talk
+  - zones
+  - review
+hero: person
+status: ready

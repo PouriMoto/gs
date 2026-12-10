@@ -1,0 +1,56 @@
+title: Affinity Map
+subtitle: Turn scattered ideas into meaningful groups
+answer: An affinity map has everyone write ideas on small notes, then the group places related notes side by side. Each cluster then gets a name. The result shows where the team's thinking concentrates and which patterns were hiding inside the raw data.
+steps:
+  - icon: help-circle
+    t: Write one clear question
+    d: Pick a question likely to draw over twenty answers.
+    tip: With fewer than twenty answers there is little to sort.
+  - icon: sticky-note
+    t: Write silently for ten minutes
+    d: Each person puts one idea per note.
+  - icon: layout-dashboard
+    t: Post the notes on a wall
+    d: Put every note where everyone can see it.
+  - icon: layout-grid
+    t: Sort together into clusters
+    d: Let players step up and place notes themselves.
+    tip: Keep a "parking lot" for notes that fit nowhere.
+  - icon: tag
+    t: Name each cluster
+    d: If two names are proposed, write both.
+faq:
+  - q: How many clusters are right?
+    a: Too many scatters the data, too few makes the analysis shallow; look for the middle.
+  - q: Should duplicates be removed?
+    a: No; repeats show how many people think alike, which is useful information.
+gets:
+  - Clusters that emerge from the ideas themselves
+  - A view of where most people's thinking sits
+  - Patterns that were invisible before
+when:
+  - Brainstorming left you with many scattered ideas
+  - You want to understand patterns in opinions
+  - Survey or interview answers need organizing
+prep:
+  - Write the question on a large sheet
+  - Gather enough sticky notes and markers
+  - Choose a big empty wall or table
+mistakes:
+  - t: Predefined categories
+    d: Let groups grow from the notes, not from the manager's head.
+  - t: Long debates over names
+    d: If there is no agreement, write both names and move on.
+  - t: Removing duplicates
+    d: Repetition is information; leave it visible.
+wrap: 'Ask the group: "Which cluster surprised us?" Then photograph the main clusters and write one next step for each.'
+room:
+  inperson: A big wall or table, sticky notes and markers; a printed three-column sheet helps with clusters.
+  online: A shared board with movable notes everyone can drag, plus a way to name each cluster.
+print:
+  title: Affinity Map
+  hint: Place related ideas in the same column and name each column at the top.
+  z1: "Group 1: ......"
+  z2: "Group 2: ......"
+  z3: Parking lot
+  footer: Collab Games Lab · inspired by gamestorming.com

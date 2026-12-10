@@ -1,0 +1,10 @@
+---
+import Icon from './Icon.astro';
+import { href, L, ui, money, productGames } from '../lib/data.mjs';
+const { p, lang } = Astro.props, u = ui(lang), t = L(p, lang), ok = p.stock > 0;
+const q = [p.fa.t, p.en.t, p.fa.d, p.en.d].join(' ').toLowerCase();
+---
+<a class="card prod" href={href(`${lang}/shop/${p.id}/`)} data-c={p.cat} data-g={productGames(p).join(' ')} data-s={ok ? '1' : '0'} data-q={q}>
+  <div class="pic"><Icon name={p.icon} size={44} /></div><h3>{t.t}</h3><p>{t.d}</p>
+  <b>{money(p.price, lang)}</b><span class={'badge' + (ok ? ' ok' : '')}>{ok ? u.in_stock : u.out_stock}</span>
+</a>

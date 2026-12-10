@@ -1,0 +1,31 @@
+status: ready
+order: 12
+stage: open
+mode: neutral
+icon: calendar-check
+minutes:
+- 20
+- 40
+people:
+- 2
+- 12
+inputs: []
+outputs:
+- concept
+formats:
+- online
+- inperson
+materials:
+- sticky
+- marker
+source: https://gamestorming.com/7ps-framework/
+art:
+- question
+- fill
+- person
+- wall
+- review
+hero: zones
+sheet:
+  tpl: list
+  n: 7

@@ -1,0 +1,55 @@
+title: Start, Stop, Continue
+subtitle: Three simple prompts to decide next steps
+answer: "The group considers the current situation or goal and thinks in three kinds of actions: what to start doing, what we can or should stop, and what works and should continue. It is simple and suits both opening and closing a meeting."
+steps:
+  - icon: flag
+    t: Clarify the topic
+    d: State the situation or goal under review.
+  - icon: columns-3
+    t: Draw three columns
+    d: Start, Stop and Continue.
+  - icon: play
+    t: Each person writes alone
+    d: What should we start doing?
+  - icon: square
+    t: Also write stop and continue
+    d: What should we stop? What should continue?
+    tip: Continuing good habits matters as much as changing.
+  - icon: megaphone
+    t: Share the results
+    d: Each person reads and posts their notes.
+faq:
+  - q: When is it best used?
+    a: As an opener or closer, or to define steps toward a vision.
+  - q: How long does it take?
+    a: Ten minutes to an hour, depending on group size.
+gets:
+  - A clear list of starts, stops and continues
+  - Quick feedback
+  - Concrete next steps
+when:
+  - You want to review the current situation
+  - A problem-solving meeting needs framing
+  - You need steps toward a vision
+prep:
+  - A board or sheet with three columns
+  - Sticky notes and markers
+  - State the review topic in one sentence
+mistakes:
+  - t: Only listing stops
+    d: Write what to continue so good things are not lost.
+  - t: General slogans
+    d: Write specific actions, not slogans.
+  - t: No owner
+    d: Assign an owner to important starts.
+wrap: Pick one important item from each column and set a date to start it.
+room:
+  inperson: A board with three columns and sticky notes.
+  online: A shared board with three columns where each person adds notes.
+print:
+  title: Start · Stop · Continue
+  hint: Write specific actions in each column.
+  z1: Start
+  z2: Stop
+  z3: Continue
+  footer: Collab Games Lab · inspired by gamestorming.com

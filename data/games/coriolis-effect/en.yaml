@@ -1,0 +1,40 @@
+title: Coriolis Effect
+subtitle: A physical challenge that reveals team working styles
+answer: Groups use plastic pipes and balls to find the fastest, most efficient way to move the balls. The experience shows how much information and detail people need, whether they prefer structure or freedom, and how fast they move; it ends with a talk about team process.
+steps:
+  - icon: users
+    t: Form groups of four to six
+    d: One pipe per person, a few balls per group.
+  - icon: file-text
+    t: Hand each group the instruction sheet
+    d: Stick to the written guide only.
+  - icon: timer
+    t: Give them thirty minutes
+    d: Any number of attempts.
+  - icon: message-circle
+    t: They answer process questions
+    d: Who took which role?
+  - icon: messages-square
+    t: Discuss working styles
+    d: Structure, speed and detail.
+faq:
+  - q: What if a group asks questions?
+    a: Point them back to the written guide.
+gets:
+  - Awareness of different team working styles
+  - A talk about speed and information needs
+when:
+  - A newly formed team
+  - You want to see style differences
+prep:
+  - A pipe or gutter for each person
+  - Balls, a timer and open space
+mistakes:
+  - t: Interfering with the script
+    d: Keep the sheet as the reference.
+  - t: Skipping the debrief
+    d: The closing talk matters most.
+wrap: Each person says their style in teams and what they need.
+room:
+  inperson: Pipes or gutters, balls, a timer and a yard or open space.
+  online: Not suitable; run it in person.

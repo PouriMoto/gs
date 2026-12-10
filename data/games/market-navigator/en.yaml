@@ -1,0 +1,37 @@
+title: Market Opportunity Navigator
+subtitle: Map the market opportunities for an innovation
+answer: Any invention or technology can serve different types of customers. Understanding your market opportunities raises your chances of success and avoids a fatal lock-in. This tool from Where To Play by Sharon Tal and Marc Gruber gives a broad view of options.
+steps:
+  - icon: lightbulb
+    t: Write the innovation or technology
+    d: The center of the map.
+  - icon: users
+    t: List possible customers
+    d: Each market segment.
+  - icon: layout-grid
+    t: Place applications side by side
+    d: What does each customer want?
+  - icon: star
+    t: Assess each opportunity
+    d: Size, fit, access.
+  - icon: check-check
+    t: Pick the focus market
+    d: Without closing other doors.
+gets:
+  - A broad view of possible markets
+  - Avoiding early lock-in
+when:
+  - You have a new technology or innovation
+  - You must choose a target market
+prep:
+  - A large sheet and sticky notes
+  - Knowledge of the technology
+mistakes:
+  - t: Choosing too early
+    d: See all options first.
+  - t: Shallow review
+    d: Assess each opportunity by criteria.
+wrap: Write the focus market and two backup options.
+room:
+  inperson: A large sheet, sticky notes and markers.
+  online: A shared board with market segments.

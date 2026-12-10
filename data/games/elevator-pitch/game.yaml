@@ -1,0 +1,33 @@
+order: 51
+stage: plan
+mode: converge
+icon: presentation
+minutes:
+  - 90
+  - 150
+people:
+  - 1
+  - 6
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/elevator-pitch/
+art:
+  - question
+  - fill
+  - rank
+  - talk
+  - review
+hero: rank
+sheet:
+  tpl: cols
+  n: 3
+status: ready

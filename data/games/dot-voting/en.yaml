@@ -1,0 +1,58 @@
+title: Dot Voting
+subtitle: Choose fast among many ideas
+answer: Dot voting is a fast way to prioritize. Each person places a few dots (usually 5) on the options they like, and the options with the most dots rise to the top. It works well when ideas have piled up and the team must decide without a long debate.
+steps:
+  - icon: layout-list
+    t: Gather the options
+    d: Put every idea on a wall or shared board.
+    tip: With many options, group similar ones first.
+  - icon: circle-dot
+    t: Give each person 5 dots
+    d: A rule of thumb; change the number if needed.
+    tip: For 10 options, 3 to 5 dots is usually enough.
+  - icon: hand
+    t: Everyone votes at once
+    d: Several dots on one option are allowed.
+    tip: Voting together avoids anchoring on early voters.
+  - icon: list-ordered
+    t: Count and rank
+    d: Write the list by number of dots.
+  - icon: messages-square
+    t: Discuss the leaders
+    d: Also glance at options with no votes.
+    tip: A good idea may simply be explained badly.
+faq:
+  - q: How many dots?
+    a: Usually 5 per person, but it is not a fixed rule.
+  - q: What is it good for?
+    a: Prioritizing features, meeting topics and solutions.
+gets:
+  - A ranked list of options
+  - The team's real priorities, not the loudest voice
+  - A decision everyone helped shape
+when:
+  - Ideas have piled up and must be cut down
+  - There is no time for a long debate
+  - You want every voice counted
+prep:
+  - Write each option briefly on one sticky note
+  - Prepare 5 dots per person
+  - Pick an empty wall or table
+mistakes:
+  - t: Voting one after another
+    d: Later voters get influenced; everyone votes together.
+  - t: Vague options
+    d: An option nobody understands gets no votes; give a short explanation first.
+  - t: Treating the count as final
+    d: Use the result to start the discussion, not to end it.
+wrap: 'Read the top three options aloud and ask: "Which result surprised us?" Then write the decision and an owner for each.'
+room:
+  inperson: A big wall or table, sticky notes, dot stickers or markers. The printed worksheet helps.
+  online: A shared board where each person places marks; everyone gets the same number of marks.
+print:
+  title: Dot Voting
+  hint: 5 dots each; place them on the options that matter most.
+  zone1: Options
+  zone2: Your dots
+  zone3: Ranking
+  footer: Collab Games Lab · inspired by gamestorming.com

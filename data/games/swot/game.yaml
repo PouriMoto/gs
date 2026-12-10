@@ -1,0 +1,32 @@
+order: 19
+stage: understand
+mode: neutral
+icon: scale
+minutes:
+  - 60
+  - 120
+people:
+  - 5
+  - 20
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/swot-analysis/
+art:
+  - question
+  - zones
+  - fill
+  - wall
+  - review
+hero: zones
+sheet:
+  tpl: matrix
+status: ready

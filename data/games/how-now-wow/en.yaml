@@ -1,0 +1,60 @@
+title: How-Now-Wow Matrix
+subtitle: Weigh ideas rather than just picking the familiar ones
+answer: "In the selection phase people often pick the ideas most familiar to them. This matrix breaks that habit by weighing each idea on two parameters: originality and ease of implementation. Ideas fall into Now, How and Wow groups, and the group picks Wow ideas to develop."
+steps:
+  - icon: grid-2x2
+    t: Draw a two-by-two matrix
+    d: Originality on the horizontal axis, ease of implementation on the vertical.
+  - icon: tag
+    t: Label the areas
+    d: Now (normal, easy), How (original, hard), Wow (original, easy).
+  - icon: layout-dashboard
+    t: Place ideas on the matrix
+    d: Position each idea by both parameters.
+  - icon: circle-dot
+    t: Vote with colored dots
+    d: Give each area its own dot color.
+    tip: "Three dot colors: blue, yellow and green."
+  - icon: rocket
+    t: Pick Wow ideas to develop
+    d: Keep How ideas in mind for the future.
+faq:
+  - q: What does "How" mean?
+    a: An original idea that current technology or budget cannot deliver, but worth thinking about for the future.
+  - q: What kind of ideas are "Now"?
+    a: Simple, low-risk ideas that usually bring incremental gains.
+gets:
+  - Ideas that are original and doable
+  - Future ideas separated from today's
+  - Selection based on two criteria
+when:
+  - After idea generation
+  - The group drifts to familiar ideas
+  - You want to pick one to develop
+prep:
+  - Large paper and markers
+  - Voting dots in three colors
+  - Ideas ready on sticky notes
+mistakes:
+  - t: Judging on one criterion
+    d: Weigh each idea for both originality and ease.
+  - t: Throwing away "How" ideas
+    d: Keep them for the future.
+  - t: Voting one by one
+    d: Everyone votes at the same time.
+wrap: Select the winning ideas in the Wow area and write the first step for each.
+room:
+  inperson: Large paper with the matrix and colored dots.
+  online: A shared board with the matrix and three colors of markers.
+print:
+  title: How-Now-Wow Matrix
+  hint: Place ideas by originality and ease of implementation.
+  z1: "Now: normal and easy"
+  z2: "Wow: original and easy"
+  z3: "Low priority: normal and hard"
+  z4: "How: original and hard"
+  x1: Normal idea
+  x2: Original idea
+  y1: Hard to implement
+  y2: Easy to implement
+  footer: Collab Games Lab · inspired by gamestorming.com

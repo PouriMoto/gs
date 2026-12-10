@@ -1,0 +1,55 @@
+title: Card Sort
+subtitle: See how people naturally organize things
+answer: In card sorting, information is written on prepared cards and participants sort them into groups that feel right, then name each group. It works for building a website menu, ordering slides, or any case where information needs a sensible structure.
+steps:
+  - icon: copy
+    t: Prepare the cards
+    d: Thirty to a hundred cards, each with one short item.
+  - icon: shuffle
+    t: Shuffle and hand over the deck
+    d: Add a few blank cards beside it.
+  - icon: help-circle
+    t: Explain the challenge
+    d: Say what purpose the cards must be organized for.
+  - icon: layout-grid
+    t: Players sort into groups
+    d: If something is unclear or missing, they may change the card.
+    tip: Creating or editing cards is allowed.
+  - icon: tag
+    t: Name the groups
+    d: Write a short name and description for each.
+faq:
+  - q: How many cards do we need?
+    a: Usually thirty to a hundred; more overwhelms people, fewer shows little of value.
+  - q: How is it different from an affinity map?
+    a: The cards are prepared in advance and can be reused with several groups to compare patterns.
+gets:
+  - A structure that comes from users' own thinking
+  - Names people choose for categories
+  - Pattern comparison across several groups
+when:
+  - You are building a site structure or menu
+  - You have lots of information and no order
+  - You want to test an existing categorization
+prep:
+  - Write one short item per card
+  - Prepare blank cards and markers
+  - Choose a big empty table
+mistakes:
+  - t: Too much text per card
+    d: Wordy cards slow the sorting down.
+  - t: Too few or too many cards
+    d: Stay within the thirty to a hundred range.
+  - t: Concluding from one person
+    d: Patterns only appear after several rounds and groups.
+wrap: Photograph the finished groups and record the names; if several groups played, put their results side by side and note the differences.
+room:
+  inperson: Paper cards on a large table; the three-column sheet marks where groups go.
+  online: Draggable digital cards that each person or group sorts separately, with results saved.
+print:
+  title: Card Sort
+  hint: Place cards in groups that belong together.
+  z1: "Group 1: ......"
+  z2: "Group 2: ......"
+  z3: "Group 3: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com

@@ -1,0 +1,31 @@
+order: 108
+stage: review
+mode: converge
+icon: trophy
+minutes:
+  - 45
+  - 60
+people:
+  - 6
+  - 20
+inputs:
+  - stakeholder
+outputs:
+  - feedback
+formats:
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/project-jeopardy/
+art:
+  - question
+  - zones
+  - vote
+  - talk
+  - review
+hero: vote
+sheet:
+  tpl: grid
+  n: 1
+status: ready

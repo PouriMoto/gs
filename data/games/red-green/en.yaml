@@ -1,0 +1,49 @@
+title: Red:Green Cards
+subtitle: Instant feedback in busy meetings
+answer: "Gathering feedback in a large group is hard. Each person holds two cards: green and red. Green means yes or approval and red means no or disapproval. The presenter asks a question and takes the room's pulse at once; people can also show their feeling any time."
+steps:
+  - icon: copy
+    t: Give everyone two cards
+    d: One red and one green.
+  - icon: help-circle
+    t: Ask a clear question
+    d: For example, Have we covered this enough?
+  - icon: hand
+    t: Everyone raises a card together
+    d: Green means yes, red means no.
+  - icon: eye
+    t: Read the room
+    d: If they disagree or are confused, ask why.
+  - icon: messages-square
+    t: Discuss if needed
+    d: Only when there is disagreement or confusion.
+faq:
+  - q: Is it only for specific questions?
+    a: No; people can also use the cards any time to show how they feel about a topic.
+gets:
+  - Instant feedback
+  - Everyone's view at once
+  - Better connection between presenter and room
+when:
+  - The group has over twenty people
+  - A presentation or talk
+  - You need quick approval
+prep:
+  - One red and one green card per person
+  - Prepared questions
+  - A room where all can see
+mistakes:
+  - t: A vague question
+    d: Ask clear yes/no questions.
+  - t: Skipping past disagreement
+    d: When there is lots of red, ask why.
+wrap: If there was a lot of red, re-explain one point and ask again.
+room:
+  inperson: Colored cards for each person; the sheet is for making cards.
+  online: Green and red buttons or colored reactions in the meeting.
+print:
+  title: Red:Green Cards
+  hint: Cut out this page to make your cards.
+  z1: "Green: yes"
+  z2: "Red: no"
+  footer: Collab Games Lab · inspired by gamestorming.com

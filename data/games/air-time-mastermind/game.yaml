@@ -1,0 +1,27 @@
+order: 57
+stage: ideate
+mode: diverge
+icon: plane
+minutes:
+  - 30
+  - 90
+people:
+  - 10
+  - 50
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/air-time-mastermind/
+art:
+  - question
+  - fill
+  - talk
+  - fill
+  - review
+hero: talk
+status: ready

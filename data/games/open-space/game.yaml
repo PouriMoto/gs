@@ -1,0 +1,28 @@
+order: 68
+stage: plan
+mode: neutral
+icon: door-open
+minutes:
+  - 480
+  - 1440
+people:
+  - 5
+  - 200
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/open-space/
+art:
+  - question
+  - fill
+  - talk
+  - zones
+  - review
+hero: zones
+status: ready

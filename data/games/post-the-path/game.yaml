@@ -1,0 +1,32 @@
+order: 91
+stage: understand
+mode: diverge
+icon: route
+minutes:
+  - 30
+  - 60
+people:
+  - 4
+  - 15
+inputs:
+  - stakeholder
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/post-the-path/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: flow
+  n: 5
+status: ready
