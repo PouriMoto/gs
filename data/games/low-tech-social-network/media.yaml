@@ -22,3 +22,5 @@ steps:
     alt: با خط به آشنایان وصل کنند
   - src: step5.svg
     alt: شبکه را تماشا و تکمیل کنند
+cover:
+  src: cover.webp
