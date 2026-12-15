@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/innovationgames.com/wp-content/uploads/2011/07/Pic-300x274.png
+    by: innovationgames.com
+    by_url: https://gamestorming.com/actions-for-retrospectives/
+    via: gamestorming.com
+    w: 300
+    h: 274
+steps:
+  - src: step1.svg
+    alt: رویداد یا پروژه را مرور کنید
+  - src: step2.svg
+    alt: از سه زاویه بنویسید
+  - src: step3.svg
+    alt: ایده‌ها را بنویسید
+  - src: step4.svg
+    alt: الگوها را دسته‌بندی کنید
+  - src: step5.svg
+    alt: اقدام‌های آینده را انتخاب کنید

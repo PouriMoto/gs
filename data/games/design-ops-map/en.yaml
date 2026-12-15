@@ -1,0 +1,45 @@
+title: Design Ops Map
+subtitle: Map design operations in the organization's context
+answer: Companies want to improve design capability. A new discipline, Design Ops, scales design and design thinking across the organization. This game builds shared understanding of how Design Ops works in the larger context; it maps one if it exists and designs one if it does not.
+steps:
+  - icon: help-circle
+    t: Clarify the goal
+    d: Mapping or designing?
+  - icon: building
+    t: Draw the organization in the middle
+    d: Units and audiences.
+  - icon: sticky-note
+    t: Write the Design Ops elements
+    d: People, tools, process.
+  - icon: git-branch
+    t: Connect the relationships
+    d: What reaches what?
+  - icon: check-check
+    t: Mark the gaps
+    d: For action.
+gets:
+  - Shared understanding of Design Ops
+  - Gaps and improvement opportunities
+when:
+  - The organization wants to scale design
+  - The design team has no structure
+prep:
+  - A large sheet and sticky notes
+  - Representatives of related units
+mistakes:
+  - t: A map without the organization
+    d: Consider the context.
+  - t: Only tools
+    d: Write people and process too.
+wrap: Pick three important gaps for action.
+room:
+  inperson: A large sheet, sticky notes and markers.
+  online: A shared board with a network of elements.
+print:
+  hint: "Organization: ......"
+  z1: Design Ops
+  z2: People
+  z3: Tools
+  z4: Process
+  title: Design Ops Map
+  footer: Collab Games Lab · inspired by gamestorming.com

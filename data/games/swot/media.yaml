@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: وضعیت مطلوب را بنویسید و بکشید
+  - src: step2.svg
+    alt: چهار ناحیه بسازید
+  - src: step3.svg
+    alt: برای هر ناحیه بی‌صدا بنویسید
+  - src: step4.svg
+    alt: برگه‌ها را جا بدهید
+  - src: step5.svg
+    alt: دربارهٔ آنچه دیدید بحث کنید

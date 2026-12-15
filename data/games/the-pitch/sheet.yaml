@@ -1,0 +1,19 @@
+# کاربرگ این بازی: قالب (flow) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: flow
+n: 4
+fa:
+  title: پیچ سرمایه‌گذار
+  hint: "محصول: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: مشکل
+  z2: مزیت
+  z3: درآمد
+  z4: خواسته
+en:
+  title: The Pitch
+  hint: "Product: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Problem
+  z2: Benefit
+  z3: Revenue
+  z4: The ask

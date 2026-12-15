@@ -1,0 +1,26 @@
+# کاربرگ این بازی: قالب (matrix) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: matrix
+fa:
+  title: تحلیل ذینفعان
+  hint: ذینفعان را بر اساس قدرت و علاقه بچینید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: قدرت زیاد · علاقه کم
+  z2: قدرت زیاد · علاقه زیاد
+  z3: قدرت کم · علاقه کم
+  z4: قدرت کم · علاقه زیاد
+  x1: علاقه کم
+  x2: علاقه زیاد
+  y1: قدرت کم
+  y2: قدرت زیاد
+en:
+  title: Stakeholder Analysis
+  hint: Place stakeholders by power and interest.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: High power · Low interest
+  z2: High power · High interest
+  z3: Low power · Low interest
+  z4: Low power · High interest
+  x1: Low interest
+  x2: High interest
+  y1: Low power
+  y2: High power

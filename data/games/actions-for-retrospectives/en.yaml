@@ -1,0 +1,44 @@
+title: Actions for Retrospectives
+subtitle: Rescue retrospectives from boring repetition
+answer: Repetitive retrospectives dull ideas. Inspired by Nick Oostvogel's Actions Centered, this method lets a team examine an event or project from several angles to form original ideas for improving the future.
+steps:
+  - icon: calendar
+    t: Review the event or project
+    d: What happened?
+  - icon: columns-3
+    t: Write from three angles
+    d: Good, bad, change.
+  - icon: sticky-note
+    t: Write the ideas
+    d: One idea per note.
+  - icon: layout-grid
+    t: Cluster the patterns
+    d: What repeated?
+  - icon: check-check
+    t: Choose future actions
+    d: Each with an owner.
+gets:
+  - New ideas for improvement
+  - Specific actions with owners
+when:
+  - A project or event has ended
+  - Retrospectives have become repetitive
+prep:
+  - Three columns on a wall
+  - Sticky notes
+mistakes:
+  - t: Blaming
+    d: Look at the process.
+  - t: A list with no action
+    d: Give each item an action.
+wrap: Write three actions with owner and time.
+room:
+  inperson: Three columns on a wall, sticky notes and markers.
+  online: A shared three-column table.
+print:
+  hint: "Project: ......"
+  z1: Went well
+  z2: Went badly
+  z3: We will change
+  title: Actions for Retrospectives
+  footer: Collab Games Lab · inspired by gamestorming.com

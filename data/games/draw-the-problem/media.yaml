@@ -1,0 +1,29 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm2.static.flickr.com/1238/909520300_a5f2e93fc2.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/909520300/
+    w: 500
+    h: 375
+    alt: Bill Keaggy sketching
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_622.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/draw-the-problem/
+    w: 500
+    h: 310
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_623.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/draw-the-problem/
+    w: 500
+    h: 310
+steps:
+  - src: step1.svg
+    alt: دربارهٔ مشکل فکر کنند
+  - src: step2.svg
+    alt: هر نفر مشکل را بکشد
+  - src: step3.svg
+    alt: تصویرها را معرفی کنند
+  - src: step4.svg
+    alt: مشابه‌ها را کنار هم بگذارید
+  - src: step5.svg
+    alt: تعریف مشترک را بنویسید

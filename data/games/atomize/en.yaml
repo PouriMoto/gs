@@ -1,0 +1,49 @@
+title: Atomize
+subtitle: Break a large structure into base components, layer by layer
+answer: Knowledge work sometimes needs depth. This exercise starts with one topic and breaks it down layer by layer until you see what it is made of. The result is a pyramid map of tangible components that is easier to understand and to use for problem solving or ideation.
+steps:
+  - icon: sticky-note
+    t: Put the system's name at the top
+    d: On a large sticky note at the top of the board.
+  - icon: help-circle
+    t: Ask what it is made of
+    d: Write three to five large components below the topic.
+  - icon: split
+    t: Split each component again
+    d: Ask "what combines to create this?"
+  - icon: layers
+    t: Go down the pyramid
+    d: Four to five levels deep is usually a turning point.
+    tip: Where items stop diversifying you have reached the fundamental level.
+  - icon: file-text
+    t: Document the map
+    d: It can feed other activities.
+faq:
+  - q: What can be atomized?
+    a: A firm's offering, a technology platform, an enterprise initiative, a supply chain or a group's culture.
+gets:
+  - A structure map from top to base
+  - Tangible components for ideation
+  - Discovery of hidden attitudes
+when:
+  - You have a large, poorly understood structure
+  - You want fundamental characteristics
+  - Before ideation
+prep:
+  - A large board
+  - Sticky notes and markers
+  - A specific system
+mistakes:
+  - t: Stopping too early
+    d: Continue until components become fundamental.
+  - t: Vague components
+    d: Write each component short and tangible.
+wrap: Review the fundamental components and ask which one sparks a new idea.
+room:
+  inperson: A big board with a sticky-note pyramid; the layer-list sheet.
+  online: A shared board with a splitting tree.
+print:
+  title: Atomize
+  hint: Break each layer into its components.
+  z1: System layers
+  footer: Collab Games Lab · inspired by gamestorming.com

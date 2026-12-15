@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (swimlane) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: swimlane
+n: 3
+fa:
+  title: فضای باز
+  hint: رویداد بدون برنامهٔ از پیش‌تعیین‌شده؛ شرکت‌کنندگان برنامه را می‌سازند
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: موضوع‌ها
+  z2: گروه‌ها
+  z3: نتیجه‌ها
+en:
+  title: Open Space
+  hint: An event with no preset agenda; participants build it
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Topics
+  z2: Groups
+  z3: Outcomes

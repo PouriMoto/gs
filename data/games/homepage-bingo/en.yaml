@@ -1,0 +1,45 @@
+title: Homepage Bingo
+subtitle: Quickly prioritize a homepage like a bingo card
+answer: Participants arrange a site or product homepage like a bingo card. A list of features is read in random order, and each person must decide fast which goes high and which low. The result reveals people's real priorities.
+steps:
+  - icon: layout-dashboard
+    t: Prepare the homepage frame
+    d: Each person gets a frame and an identical card set.
+  - icon: dices
+    t: Call out cards at random
+    d: Explain each briefly and neutrally.
+  - icon: mouse-pointer-click
+    t: Everyone places instantly
+    d: High or low, without peeking at neighbors.
+  - icon: layout-grid
+    t: Lay the results side by side
+    d: Which features always went high?
+  - icon: messages-square
+    t: Discuss the differences
+    d: Why did choices differ?
+faq:
+  - q: Why use bingo?
+    a: It speeds decisions and reduces overthinking.
+gets:
+  - Real priorities for the homepage
+  - Understanding how views differ
+when:
+  - You want to rank homepage content
+  - Ordinary ranking has become dull
+prep:
+  - A page frame and identical card sets
+  - Space between people
+mistakes:
+  - t: Explaining cards too much
+    d: Do not add your own value.
+  - t: Seeing neighbors' layouts
+    d: Keep distance.
+wrap: Pick the three always-high features for the final design.
+room:
+  inperson: Printed frames, cards and markers.
+  online: A shared frame with draggable cards.
+print:
+  hint: "Homepage: ......"
+  z1: Page layout
+  title: Homepage Bingo
+  footer: Collab Games Lab · inspired by gamestorming.com

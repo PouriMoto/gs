@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/Give-and-Take.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/give-and-take-matrix/
+    w: 300
+    h: 236
+steps:
+  - src: step1.svg
+    alt: فهرست بازیگران را بسازید
+  - src: step2.svg
+    alt: ماتریس بکشید
+  - src: step3.svg
+    alt: انگیزه اصلی را روی قطر بنویسید
+  - src: step4.svg
+    alt: خانه‌های تقاطع را پر کنید
+  - src: step5.svg
+    alt: خانه‌های خالی را بررسی کنید

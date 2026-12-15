@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cards) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cards
+n: 5
+fa:
+  title: ژتون گفت‌وگو
+  hint: مشارکت همه را با ژتون متعادل کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: به هر نفر ژتون بدهید
+  z2: پرسش یا موضوع را اعلام کنید
+  z3: برای حرف زدن ژتون بگذارید
+  z4: وقتی همه ژتون گذاشتند، دوباره بردارید
+  z5: پایان را اعلام کنید
+en:
+  title: Talking Chips
+  hint: Balance participation with chips
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Give each person a chip
+  z2: State the question or topic
+  z3: Place a chip to speak
+  z4: When all are placed, take them back
+  z5: Announce the end

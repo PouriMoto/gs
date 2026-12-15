@@ -1,0 +1,21 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2017/07/Empathy-Map-006-PNG.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/empathy-map/
+    w: 980
+    h: 634
+  - src: https://i0.wp.com/farm3.static.flickr.com/2170/2367300595_0bcf1e3395.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/2367300595/
+steps:
+  - src: step1.svg
+    alt: نیم‌رخ بکشید
+  - src: step2.svg
+    alt: یک پرسش تعیین کنید
+  - src: step3.svg
+    alt: شش بخش بسازید
+  - src: step4.svg
+    alt: خودتان را جای او بگذارید
+  - src: step5.svg
+    alt: با دیگران بازبینی کنید

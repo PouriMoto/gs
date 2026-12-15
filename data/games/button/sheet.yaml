@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cards) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cards
+n: 5
+fa:
+  title: دکمه
+  hint: نوبت حرف‌زدن را با یک شیء دست‌به‌دست کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: یک شیء یا دکمه انتخاب کنید
+  z2: پرسش را بگویید
+  z3: فرد دکمه‌دار حرف بزند
+  z4: دکمه را به دیگری بدهد
+  z5: بعد از دور کامل، آزاد شوید
+en:
+  title: Button
+  hint: Pass the speaking turn around with an object
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Choose a button or object
+  z2: State the question
+  z3: The button holder speaks
+  z4: Pass it to someone else
+  z5: After a full round, open up

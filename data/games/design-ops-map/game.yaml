@@ -1,0 +1,33 @@
+order: 119
+stage: plan
+mode: diverge
+icon: network
+minutes:
+  - 60
+  - 120
+people:
+  - 5
+  - 20
+inputs:
+  - stakeholder
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/mapping-design-operations/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: hub
+  n: 3
+status: ready

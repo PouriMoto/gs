@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (swimlane) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: swimlane
+n: 3
+fa:
+  title: جادوگر شهر اُز
+  hint: تعامل ماشین و انسان را با نقش‌آفرینی آزمایش کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: کاربر
+  z2: جادوگر (پشت صحنه)
+  z3: سیستم ظاهری
+en:
+  title: Wizard of Oz
+  hint: Test a human-machine interaction through role play
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: User
+  z2: Wizard (behind the scenes)
+  z3: Visible system

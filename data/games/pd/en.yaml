@@ -1,0 +1,54 @@
+title: Plus/Delta
+subtitle: Get constructive feedback without the fight
+answer: 'You collect feedback in two columns: "plus" for what worked and should be repeated, and "delta" (the symbol for change) for what you would change. Focusing on change rather than negatives helps people speak honestly and produces improvement ideas.'
+steps:
+  - icon: columns-2
+    t: Draw two columns
+    d: One "plus" and one "delta" (change).
+  - icon: smile
+    t: Ask for the positives
+    d: What went well and should be repeated?
+  - icon: triangle
+    t: Ask for the changes
+    d: What would you change? Capture every idea.
+    tip: Delta, which softens the tone of criticism.
+  - icon: arrow-up-narrow-wide
+    t: Mark the most important
+    d: Move high-impact items up or flag them.
+  - icon: list-checks
+    t: Turn changes into actions
+    d: Write an owner for each important one.
+faq:
+  - q: What can be reviewed with it?
+    a: Any activity, idea, work product or action, from one meeting to a whole project.
+  - q: How long does it take?
+    a: Ten to forty-five minutes, depending on group size and topic.
+gets:
+  - A list of strengths and improvement ideas
+  - More honest feedback
+  - Clear steps for next time
+when:
+  - A meeting or project just ended
+  - You want feedback without tension
+  - The team needs to improve something
+prep:
+  - A board or large sheet with two columns
+  - Sticky notes and markers
+  - State the topic being reviewed in one sentence
+mistakes:
+  - t: Only voicing criticism
+    d: Collect the positives first to balance the talk.
+  - t: Not assigning owners
+    d: Changes without owners rarely happen.
+  - t: Losing the list
+    d: Photograph it immediately and keep it.
+wrap: Ask each person to say aloud the one plus and one delta that matters most to them, then set action dates for the deltas.
+room:
+  inperson: A board or flip chart with two columns and sticky notes.
+  online: A shared board with two columns and marking tools; an external online sample game also exists.
+print:
+  title: Plus / Delta
+  hint: Mark the most important points beside each column.
+  z1: + Plus
+  z2: Δ Delta
+  footer: Collab Games Lab · inspired by gamestorming.com

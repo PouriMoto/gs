@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cards) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cards
+n: 5
+fa:
+  title: کارت‌های مبادله
+  hint: یک کارت شخصی بسازید و با دیگران عوض کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: کارت بزرگ و ماژیک بدهید
+  z2: خودنگاره و چند ویژگی بنویسید
+  z3: کارت‌ها را عوض کنید
+  z4: کارت‌هایی که گرفتید را ببینید
+  z5: چند نفر کارت جالب را معرفی کنند
+en:
+  title: Trading Cards
+  hint: Make a personal card and swap it with others
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Hand out big cards and markers
+  z2: Draw a portrait and some traits
+  z3: Swap the cards
+  z4: Look at the cards you got
+  z5: A few people introduce a card

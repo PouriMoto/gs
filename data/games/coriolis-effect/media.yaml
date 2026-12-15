@@ -1,0 +1,31 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/09/UniversityatBuffaloUniversityApartmentsTeamBuilding200950.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/coriolis-affect/
+    alt: corporate team building
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/09/LeadershipTrainingBuffaloNY.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/coriolis-affect/
+    alt: Leadership Training Buffalo NY
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/09/Univ.atBuffaloWomensSoftballTeamBuildingBuffaloNY12.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/coriolis-affect/
+    alt: "Univ. at Buffalo Womens Softball - Team Building Buffalo, NY "
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/09/UniversityatBuffaloUniversityApartmentsTeamBuilding200950_thumb.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/coriolis-affect/
+    w: 404
+    h: 304
+    alt: corporate team building
+steps:
+  - src: step1.svg
+    alt: گروه‌های چهار تا شش‌نفره بسازید
+  - src: step2.svg
+    alt: برگهٔ دستور را به گروه بدهید
+  - src: step3.svg
+    alt: سی دقیقه تلاش کنند
+  - src: step4.svg
+    alt: پرسش‌های فرایند را پاسخ دهند
+  - src: step5.svg
+    alt: دربارهٔ سبک‌ها حرف بزنید

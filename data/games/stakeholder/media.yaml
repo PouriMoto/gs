@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm2.static.flickr.com/1414/909982146_b0e77fba75.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/909982146/
+    w: 500
+    h: 275
+steps:
+  - src: step1.svg
+    alt: فهرست ذینفعان را بسازید
+  - src: step2.svg
+    alt: ماتریس قدرت و علاقه بکشید
+  - src: step3.svg
+    alt: ذینفعان را روی ماتریس بچینید
+  - src: step4.svg
+    alt: استراتژی تعامل بنویسید
+  - src: step5.svg
+    alt: مسئول تماس تعیین کنید

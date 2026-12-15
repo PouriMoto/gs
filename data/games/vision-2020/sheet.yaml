@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (list) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: list
+n: 6
+fa:
+  title: چشم‌انداز بیست‌بیست
+  hint: پروژه‌ها را مقایسه و رتبه بدهید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: پروژه‌ها به ترتیب اولویت
+en:
+  title: 20/20 Vision
+  hint: Compare projects and rank them.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Projects in priority order

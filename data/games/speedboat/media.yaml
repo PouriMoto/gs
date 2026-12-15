@@ -1,0 +1,23 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/speedboat.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/speedboat/
+    w: 300
+    h: 242
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/04/speedboat1.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/speedboat/
+    w: 270
+    h: 247
+steps:
+  - src: step1.svg
+    alt: قایق و لنگرها را بکشید
+  - src: step2.svg
+    alt: پرسش را کنار قایق بنویسید
+  - src: step3.svg
+    alt: پنج تا ده دقیقه بنویسند
+  - src: step4.svg
+    alt: برگه‌ها را کنار لنگرها بچسبانید
+  - src: step5.svg
+    alt: گفت‌وگو کنید

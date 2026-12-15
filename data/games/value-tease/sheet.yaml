@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cards) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cards
+n: 5
+fa:
+  title: ارزش‌هایت را نشان بده
+  hint: با تصویر بگویید چه ارزش‌هایی پشت موضوع است
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: موضوع را روی سطح بنویسید
+  z2: هر نفر تصویر ببُرد
+  z3: هر نفر تصویر و داستانش را بگوید
+  z4: تصویرها را دسته‌بندی کنید
+  z5: دربارهٔ الگوها گفت‌وگو کنید
+en:
+  title: Show Me Your Values
+  hint: Use pictures to say which values stand behind a topic
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Write the topic on the surface
+  z2: Everyone cuts out an image
+  z3: Each shares image and story
+  z4: Cluster the images
+  z5: Discuss the patterns

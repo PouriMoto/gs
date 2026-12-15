@@ -1,0 +1,10 @@
+icon: search
+goal: understand
+order: 5
+people: [4, 12]
+fa: { title: "تعریف دقیق مسئله", summary: "در ۷۵ دقیقه مسئله را بکشید، ریشه‌اش را پیدا کنید و مهم‌ترین بخش را انتخاب کنید." }
+en: { title: "Frame the problem", summary: "Draw it, find the root cause and pick what matters most in 75 minutes." }
+steps:
+  - { game: draw-the-problem, min: 30 }
+  - { game: five-whys, min: 30 }
+  - { game: dot-voting, min: 15, note: { fa: "روی ریشه‌ها رأی بدهید.", en: "Vote on the root causes." } }

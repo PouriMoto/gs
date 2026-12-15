@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/02/Atomize.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/atomize/
+    w: 300
+    h: 242
+steps:
+  - src: step1.svg
+    alt: نام سیستم را بالای تخته بنویسید
+  - src: step2.svg
+    alt: بپرسید از چه ساخته شده
+  - src: step3.svg
+    alt: هر جزء را دوباره بشکنید
+  - src: step4.svg
+    alt: تا ته هرم پیش بروید
+  - src: step5.svg
+    alt: نقشه را مستند کنید

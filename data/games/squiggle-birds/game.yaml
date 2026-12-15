@@ -1,0 +1,27 @@
+order: 116
+stage: open
+mode: neutral
+icon: bird
+minutes:
+  - 5
+  - 5
+people:
+  - 2
+  - 100
+inputs: []
+outputs:
+  - feedback
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/squiggle-birds/
+art:
+  - person
+  - fill
+  - talk
+  - review
+  - review
+hero: fill
+status: ready

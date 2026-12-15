@@ -1,0 +1,40 @@
+title: Campfire
+subtitle: Tell work stories around the fire
+answer: "Most employee know-how is gained through storytelling, not manuals. Campfire gives a space and format for sharing work stories: trial and error, failure, success and teamwork. It serves as informal training and reveals shared experiences."
+steps:
+  - icon: flame
+    t: Create the campfire setting
+    d: A calm, inviting circle.
+  - icon: book-open
+    t: Announce the story theme
+    d: For example "the day I made a mistake".
+  - icon: mic
+    t: Each person tells a story
+    d: Two to three minutes.
+  - icon: sticky-note
+    t: Listeners write lessons
+    d: One lesson per note.
+  - icon: layout-grid
+    t: Collect the shared lessons
+    d: What pattern repeated?
+faq:
+  - q: What kind of story?
+    a: A real work experience with a lesson.
+gets:
+  - Tacit team knowledge gets shared
+  - Shared experiences become visible
+when:
+  - The team has new hires
+  - You want to pass on unwritten knowledge
+prep:
+  - A comfortable, calm circle
+  - Sticky notes
+mistakes:
+  - t: Promotional stories
+    d: Tell real experiences.
+  - t: Judging stories
+    d: Just listen.
+wrap: Each person names one shared lesson they heard.
+room:
+  inperson: Chairs around a spot, sticky notes and a calm space.
+  online: Open mics and a shared notes board.

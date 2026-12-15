@@ -1,0 +1,19 @@
+# کاربرگ این بازی: قالب (flow) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: flow
+n: 4
+fa:
+  title: زنجیرهٔ درک
+  hint: "مخاطب: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: پرسش اول
+  z2: پرسش دوم
+  z3: پرسش سوم
+  z4: پیام نهایی
+en:
+  title: Understanding Chain
+  hint: "Audience: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: First question
+  z2: Second question
+  z3: Third question
+  z4: Final message

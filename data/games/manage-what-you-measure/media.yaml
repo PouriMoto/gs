@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2017/12/Screen-Shot-2017-12-31-at-5.21.40-PM.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/manage-what-you-measure/
+    w: 976
+    h: 507
+steps:
+  - src: step1.svg
+    alt: اهداف کلان را بنویسید
+  - src: step2.svg
+    alt: شاخص‌های رفتار مشتری را بنویسید
+  - src: step3.svg
+    alt: هر شاخص را به هدف وصل کنید
+  - src: step4.svg
+    alt: مؤثرترین‌ها را علامت بزنید
+  - src: step5.svg
+    alt: شاخص‌های پایش را انتخاب کنید

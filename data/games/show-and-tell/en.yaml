@@ -1,0 +1,41 @@
+title: Show and Tell
+subtitle: Everyone brings an object that shows their view of the topic
+answer: Show and Tell is a visual way to understand how people see a project, a reorganization or the direction of a team. Each person brings a symbolic object and presents it; the group sees the views on one shared surface, groups them and compares them.
+steps:
+  - icon: gift
+    t: Ask for an object beforehand
+    d: Something that stands for the topic in their eyes.
+    tip: Keep it hidden until their turn.
+  - icon: pencil
+    t: Write the topic on a shared surface
+    d: Write or draw the game name and topic.
+  - icon: mic
+    t: Each person shows their object
+    d: Why this object? About two minutes.
+  - icon: layout-grid
+    t: Cluster the similarities
+    d: Group notes or photos that go together.
+  - icon: messages-square
+    t: Discuss the whole picture
+    d: What surprised you?
+faq:
+  - q: What object works?
+    a: Any small thing that reminds the person of the topic.
+gets:
+  - Hidden views inside the team
+  - A shared language about the topic
+when:
+  - A change or new project is coming
+  - You want to hear stakeholders
+prep:
+  - Announce the topic a few days early
+  - A white surface and markers
+mistakes:
+  - t: Underrating the game
+    d: It looks simple, but take it seriously.
+  - t: Judging the objects
+    d: Just ask and listen.
+wrap: Each person says one thing they learned from others' objects.
+room:
+  inperson: Real objects, a big table or wall, markers and sticky notes.
+  online: Each person posts a photo of the object on the shared board.

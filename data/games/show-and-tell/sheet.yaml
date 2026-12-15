@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (timeline) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: timeline
+n: 5
+fa:
+  title: تماشا و تعریف
+  hint: هر نفر شیئی می‌آورد که نگاهش به موضوع را نشان می‌دهد
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: از پیش شیء بخواهید
+  z2: موضوع را روی سطح مشترک بنویسید
+  z3: هر نفر شیئش را نشان دهد
+  z4: شباهت‌ها را کنار هم بچینید
+  z5: دربارهٔ تصویر کلی گفت‌وگو کنید
+en:
+  title: Show and Tell
+  hint: Everyone brings an object that shows their view of the topic
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Ask for an object beforehand
+  z2: Write the topic on a shared surface
+  z3: Each person shows their object
+  z4: Cluster the similarities
+  z5: Discuss the whole picture

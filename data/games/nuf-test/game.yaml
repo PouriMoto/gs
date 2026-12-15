@@ -1,0 +1,32 @@
+order: 42
+stage: decide
+mode: converge
+icon: check-check
+minutes:
+  - 15
+  - 30
+people:
+  - 3
+  - 10
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/nuf-test/
+art:
+  - wall
+  - zones
+  - rank
+  - talk
+  - review
+hero: rank
+sheet:
+  tpl: list
+  n: 8
+status: ready

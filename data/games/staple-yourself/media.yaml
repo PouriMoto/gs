@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: یک شیء یا سفارش را انتخاب کنید
+  - src: step2.svg
+    alt: مسیر آن را دنبال کنید
+  - src: step3.svg
+    alt: هر ایستگاه را بکشید
+  - src: step4.svg
+    alt: گلوگاه‌ها را علامت بزنید
+  - src: step5.svg
+    alt: فرصت‌های بهبود را بنویسید

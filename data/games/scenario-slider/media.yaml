@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2009/11/scenario_slider_web.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/knowledge-game-the-scenario-slider/
+    w: 500
+    h: 331
+    alt: scenario_slider_web
+steps:
+  - src: step1.svg
+    alt: دو یا سه متغیر انتخاب کنید
+  - src: step2.svg
+    alt: وضعیت افراطی هر گروه را بدهید
+  - src: step3.svg
+    alt: هر گروه روش اجرا را مدل کند
+  - src: step4.svg
+    alt: گروه‌ها را به هم معرفی کنند
+  - src: step5.svg
+    alt: درس‌های مشترک را جمع کنید

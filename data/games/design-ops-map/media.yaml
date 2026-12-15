@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2017/12/Screen-Shot-2017-12-13-at-4.40.59-PM.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/mapping-design-operations/
+    w: 980
+    h: 629
+steps:
+  - src: step1.svg
+    alt: هدف را روشن کنید
+  - src: step2.svg
+    alt: سازمان را وسط بکشید
+  - src: step3.svg
+    alt: عناصر عملیات طراحی را بنویسید
+  - src: step4.svg
+    alt: ارتباط‌ها را وصل کنید
+  - src: step5.svg
+    alt: شکاف‌ها را علامت بزنید

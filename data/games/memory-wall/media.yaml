@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: وسایل را آماده کنید
+  - src: step2.svg
+    alt: خاطره‌ها را بنویسید
+  - src: step3.svg
+    alt: هر خاطره را بکشید
+  - src: step4.svg
+    alt: روی دیوار بچسبانید
+  - src: step5.svg
+    alt: خاطره‌ها را تعریف کنید

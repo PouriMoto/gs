@@ -1,0 +1,23 @@
+# کاربرگ این بازی: قالب (mindmap) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: mindmap
+n: 5
+fa:
+  title: دنیایی بساز
+  hint: آینده‌ٔ مطلوب را در مدل سه‌بعدی بسازید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: دنیایی بساز
+  z2: موضوع جلسه را مشخص کنید
+  z3: مواد ساده بدهید
+  z4: مدل سه‌بعدی را بسازید
+  z5: مدل را تعریف کنید
+  z6: گام اول را بنویسید
+en:
+  title: Make a World
+  hint: Build the desired future as a 3D model
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Make a World
+  z2: Set the meeting topic
+  z3: Hand out simple materials
+  z4: Build the 3D model
+  z5: Explain the model
+  z6: Write the first step

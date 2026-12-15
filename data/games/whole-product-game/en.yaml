@@ -1,0 +1,45 @@
+title: Whole Product Game
+subtitle: Find ways to stand out based on customer expectations
+answer: A product is not just an item; it is a combination of benefits, services and promises. Inspired by Levitt's whole product strategy, this game sorts product aspects by customer expectation to find ways to differentiate and go beyond what customers anticipate.
+steps:
+  - icon: package
+    t: Write the core product
+    d: The center of the sheet.
+  - icon: layout-grid
+    t: Build four layers
+    d: Core, expected, augmented, potential.
+  - icon: sticky-note
+    t: Write ideas for each layer
+    d: What does the customer want?
+  - icon: star
+    t: Mark differentiation opportunities
+    d: Where do we lead competitors?
+  - icon: check-check
+    t: Choose priorities
+    d: For action.
+gets:
+  - Opportunities to stand out from competitors
+  - Understanding the product's value layers
+when:
+  - The product is in a competitive market
+  - You want to keep customers
+prep:
+  - A large sheet with four layers
+  - Sticky notes
+mistakes:
+  - t: Only tangible features
+    d: Include services and promises.
+  - t: Ignoring the customer
+    d: Write from their view.
+wrap: Pick two differentiation opportunities to continue.
+room:
+  inperson: A large sheet, sticky notes and markers.
+  online: A shared board with four layers.
+print:
+  hint: "Product: ......"
+  z1: Core
+  z2: Expected
+  z3: Augmented
+  z4: Potential
+  title: Whole Product Game
+  footer: Collab Games Lab · inspired by gamestorming.com

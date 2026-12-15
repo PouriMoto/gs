@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (ladder) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: ladder
+n: 5
+fa:
+  title: اجماع پنج‌انگشتی
+  hint: میزان توافق را با شمردن انگشت بسنجید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: موضوع را اعلام کنید
+  z2: همه انگشت بالا ببرند
+  z3: عددها را ببینید
+  z4: مخالفان توضیح دهند
+  z5: دوباره بسنجید
+en:
+  title: Five-Fingered Consensus
+  hint: Gauge agreement by counting fingers
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: State the topic
+  z2: Everyone raises fingers
+  z3: Read the numbers
+  z4: Opponents explain
+  z5: Gauge again

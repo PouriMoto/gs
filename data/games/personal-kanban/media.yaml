@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2017/08/Personal-Kanban-board-001-PNG.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/personal-kanban/
+    w: 980
+    h: 635
+steps:
+  - src: step1.svg
+    alt: چهار ستون بسازید
+  - src: step2.svg
+    alt: همهٔ کارها را در ستون اول بنویسید
+  - src: step3.svg
+    alt: مهم‌ترین‌ها را به «آماده» ببرید
+  - src: step4.svg
+    alt: یک تا سه کار را شروع کنید
+  - src: step5.svg
+    alt: کارهای تمام را منتقل کنید

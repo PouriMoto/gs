@@ -1,0 +1,47 @@
+title: Scenario Slider
+subtitle: Test one idea under three extreme conditions
+answer: Once an idea is chosen, groups model it under extreme conditions. You pick two or three variables that shape delivery and build an approach for each setting. Clear boundaries let you escape endless debates about what might happen and start discussing real options.
+steps:
+  - icon: sliders-horizontal
+    t: Pick two or three variables
+    d: Such as budget, time or people.
+  - icon: users
+    t: Give each group an extreme setting
+    d: For example least budget or most speed.
+  - icon: pencil
+    t: Each group models its approach
+    d: Write steps and resources on a sheet.
+  - icon: presentation
+    t: Groups present to each other
+    d: Five minutes per group.
+  - icon: lightbulb
+    t: Collect the shared lessons
+    d: What was needed in every scenario?
+faq:
+  - q: What is a good variable?
+    a: One that changes delivery a lot.
+gets:
+  - A clear view of ways to deliver
+  - A list of what is always needed
+when:
+  - After an idea or product is chosen
+  - Delivery talk keeps going in circles
+prep:
+  - Two or three variables in advance
+  - A large sheet for each group
+mistakes:
+  - t: Too many variables
+    d: More than three confuses groups.
+  - t: Mild scenarios
+    d: Make the settings truly extreme.
+wrap: Each group picks one action needed in all scenarios.
+room:
+  inperson: A large sheet per group, markers and the three-column worksheet.
+  online: A shared board with one area per scenario.
+print:
+  hint: "Variables: ......"
+  z1: Setting one
+  z2: Setting two
+  z3: Setting three
+  title: Scenario Slider
+  footer: Collab Games Lab · inspired by gamestorming.com

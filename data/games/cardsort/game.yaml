@@ -1,0 +1,32 @@
+status: ready
+order: 7
+stage: organize
+mode: neutral
+icon: layers
+minutes:
+  - 15
+  - 30
+people:
+  - 3
+  - 12
+inputs:
+  - items
+outputs:
+  - clusters
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/card-sort/
+art:
+  - wall
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 3

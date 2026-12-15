@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cards) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cards
+n: 5
+fa:
+  title: یخ‌شکن ابرقهرمان
+  hint: با کارت ابرقهرمان، همه را معرفی کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: کارت و ماژیک بدهید
+  z2: نام و ماسک را روی روی کارت بکشند
+  z3: پشت کارت ابرنام و ابرقدرت بنویسند
+  z4: هر نفر کارتش را معرفی کند
+  z5: به نکتهٔ مشترک اشاره کنید
+en:
+  title: Superhero Ice Breaker
+  hint: Introduce everyone with superhero cards
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Hand out cards and markers
+  z2: Write name and mask on the front
+  z3: Write supername and power on the back
+  z4: Each person introduces their card
+  z5: Point out something shared

@@ -1,0 +1,27 @@
+order: 66
+stage: open
+mode: neutral
+icon: smile
+minutes:
+  - 10
+  - 20
+people:
+  - 5
+  - 30
+inputs: []
+outputs:
+  - feedback
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/ice-breaker/
+art:
+  - person
+  - fill
+  - talk
+  - talk
+  - review
+hero: person
+status: ready

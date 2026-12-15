@@ -1,0 +1,29 @@
+order: 67
+stage: organize
+mode: diverge
+icon: image
+minutes:
+  - 20
+  - 120
+people:
+  - 10
+  - 100
+inputs:
+  - question
+outputs:
+  - clusters
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/poster-session/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

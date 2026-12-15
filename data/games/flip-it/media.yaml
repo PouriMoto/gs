@@ -1,0 +1,23 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/Flip-It.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/flip-it/
+    w: 300
+    h: 252
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/Flip-It-2.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/flip-it/
+    w: 300
+    h: 243
+steps:
+  - src: step1.svg
+    alt: چالش‌ها را بنویسید
+  - src: step2.svg
+    alt: هر چالش را وارونه کنید
+  - src: step3.svg
+    alt: پیشنهادهای شدنی بنویسید
+  - src: step4.svg
+    alt: پیشنهادها را کنار هم بگذارید
+  - src: step5.svg
+    alt: چند پیشنهاد را انتخاب کنید

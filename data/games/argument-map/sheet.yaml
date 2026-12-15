@@ -1,0 +1,23 @@
+# کاربرگ این بازی: قالب (mindmap) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: mindmap
+n: 5
+fa:
+  title: نقشهٔ استدلال
+  hint: بحث را روی یک نمودار بزرگ و دیدنی نقشه کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: نقشهٔ استدلال
+  z2: پرسش اصلی را وسط بنویسید
+  z3: موضع‌ها را اضافه کنید
+  z4: دلایل را زیر هر موضع بنویسید
+  z5: ایراد‌ها و پاسخ‌ها را وصل کنید
+  z6: نقشه را مرور کنید
+en:
+  title: Argument Map
+  hint: Map a debate on one big visible chart
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Argument Map
+  z2: Write the central question
+  z3: Add the positions
+  z4: Write reasons under each
+  z5: Connect objections and replies
+  z6: Review the map

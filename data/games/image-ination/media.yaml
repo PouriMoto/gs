@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/06/Imagin-ation-171.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/image-ination/
+    w: 549
+    h: 366
+steps:
+  - src: step1.svg
+    alt: تصویرها را آماده کنید
+  - src: step2.svg
+    alt: موضوع را وسط برگه بنویسید
+  - src: step3.svg
+    alt: هر نفر تصویری انتخاب کند
+  - src: step4.svg
+    alt: ایده‌ها را به اشتراک بگذارید
+  - src: step5.svg
+    alt: ایده‌ها را دسته‌بندی کنید

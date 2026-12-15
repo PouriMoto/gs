@@ -1,0 +1,48 @@
+title: The Pitch
+subtitle: Sell an idea to imaginary investors
+answer: The Pitch is a role play that brings a group back from imagination to reality. Groups become entrepreneurs and present an idea to pretend investors. Questions stay on selling points, revenue and the reason to buy, so practical aspects become clear.
+steps:
+  - icon: users
+    t: Split groups and the investor role
+    d: Pairs or triads; one group invests.
+  - icon: package
+    t: Define the product or service
+    d: Everyone agrees on it.
+  - icon: pencil
+    t: Build the pitch in ten minutes
+    d: Write, draw and rehearse.
+  - icon: mic
+    t: Present the pitch
+    d: Investors ask questions.
+  - icon: vote
+    t: Investors decide
+    d: Who gets funded and why?
+faq:
+  - q: Can groups work apart?
+    a: Ideally in separate spaces.
+gets:
+  - Practical and economic aspects of the idea
+  - Practice selling and handling objections
+when:
+  - Ideas have become too fanciful
+  - You must focus on feasibility
+prep:
+  - An agreed topic or product
+  - A timer and separate spaces
+mistakes:
+  - t: Ignoring the economics
+    d: Answer revenue and customer questions.
+  - t: A long pitch
+    d: Keep the time short.
+wrap: Investors give each pitch one strength and one concern.
+room:
+  inperson: Separate spaces, paper and a timer.
+  online: Breakout rooms and a shared board for presenting.
+print:
+  hint: "Product: ......"
+  z1: Problem
+  z2: Benefit
+  z3: Revenue
+  z4: The ask
+  title: The Pitch
+  footer: Collab Games Lab · inspired by gamestorming.com

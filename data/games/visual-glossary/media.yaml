@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: فهرست واژه‌های دشوار را بنویسید
+  - src: step2.svg
+    alt: هر واژه را بکشید
+  - src: step3.svg
+    alt: تعریف‌ها را بگویید
+  - src: step4.svg
+    alt: تعریف‌ها را کنار هم بگذارید
+  - src: step5.svg
+    alt: تعریف نهایی را توافق کنید

@@ -1,0 +1,40 @@
+title: Heuristic Ideation Technique
+subtitle: Build combined ideas with a two-attribute matrix
+answer: Participants pick two attribute categories and place them on a matrix. Each cell is a pairing of two attributes that creates a new idea. The more unexpected the combination, the more compelling the idea.
+steps:
+  - icon: grid-2x2
+    t: Pick two attribute categories
+    d: For example product type and kind of use.
+  - icon: list
+    t: List each category
+    d: Along rows and columns.
+  - icon: shuffle
+    t: Combine every cell
+    d: Describe the idea in each cell.
+  - icon: star
+    t: Highlight the interesting cells
+    d: Surprising combinations.
+  - icon: messages-square
+    t: Discuss the best ideas
+    d: Which will we test?
+faq:
+  - q: How many cells?
+    a: Any number; a small matrix works.
+gets:
+  - New ideas from combining existing concepts
+  - A simple, repeatable method
+when:
+  - You want to build a new product or solution
+  - Ideas have become repetitive
+prep:
+  - A large matrix on paper
+  - Two lists of attributes
+mistakes:
+  - t: Very similar categories
+    d: Choose two different ones.
+  - t: Rejecting odd pairings
+    d: The most unexpected ones are valuable.
+wrap: Pick three combined ideas to test.
+room:
+  inperson: Paper, markers and a printed matrix.
+  online: A shared table with editable cells.

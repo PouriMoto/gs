@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (funnel) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: funnel
+n: 5
+fa:
+  title: مأموریت غیرممکن
+  hint: یک اصل بنیادی را «ناممکن» کنید و راه‌حل تازه بیابید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: پرسش ناممکن را بسازید
+  z2: بی‌صدا ایده بنویسید
+  z3: ایده‌ها را به اشتراک بگذارید
+  z4: الگوهای تازه را دسته‌بندی کنید
+  z5: یک ایده را انتخاب کنید
+en:
+  title: Mission Impossible
+  hint: Make one foundation "impossible" to find a new solution
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Build the impossible question
+  z2: Write ideas silently
+  z3: Share the ideas
+  z4: Cluster the new patterns
+  z5: Pick one idea

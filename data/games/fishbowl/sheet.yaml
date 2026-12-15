@@ -1,0 +1,15 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 2
+fa:
+  title: ماهی‌گیر و تنگ
+  hint: "موضوع: ...... "
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: نکته‌های گفت‌وگو
+  z2: شواهد و مثال‌ها
+en:
+  title: Fishbowl
+  hint: "Topic: ...... "
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Discussion points
+  z2: Evidence and examples

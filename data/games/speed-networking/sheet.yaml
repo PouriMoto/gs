@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cards) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cards
+n: 5
+fa:
+  title: شبکه‌سازی سریع بدون برنامه
+  hint: همه ایستاده با چند نفر درباره موضوع حرف بزنند
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: همه از صندلی بلند شوند
+  z2: موضوع یا پرسش را بگویید
+  z3: جفت‌ها یا گروه‌ها بسازید
+  z4: هر نفر چند دقیقه حرف بزند
+  z5: بچرخید و گروه تازه بسازید
+en:
+  title: Impromptu Speed Networking
+  hint: Everyone stands and talks with several people about the topic
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Everyone leaves their seat
+  z2: State the topic or question
+  z3: Make pairs or groups
+  z4: Each person talks a few minutes
+  z5: Rotate and form new groups

@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm4.static.flickr.com/3260/2368206466_0d7164c009.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/2368206466/
+    w: 500
+    h: 374
+    alt: Geneva workshop
+steps:
+  - src: step1.svg
+    alt: گروه‌ها و نقش سرمایه‌گذار را تقسیم کنید
+  - src: step2.svg
+    alt: محصول یا خدمت را تعریف کنید
+  - src: step3.svg
+    alt: ده دقیقه پیچ را بسازید
+  - src: step4.svg
+    alt: پیچ را ارائه کنید
+  - src: step5.svg
+    alt: سرمایه‌گذاران تصمیم بگیرند

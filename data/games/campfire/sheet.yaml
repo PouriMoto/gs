@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cycle) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cycle
+n: 5
+fa:
+  title: آتش‌گاه
+  hint: داستان‌های کاری را دور آتش تعریف کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: فضای آتش‌گاه بسازید
+  z2: موضوع داستان را اعلام کنید
+  z3: هر نفر داستانی بگوید
+  z4: شنونده‌ها درس‌ها را بنویسند
+  z5: درس‌های مشترک را جمع کنید
+en:
+  title: Campfire
+  hint: Tell work stories around the fire
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Create the campfire setting
+  z2: Announce the story theme
+  z3: Each person tells a story
+  z4: Listeners write lessons
+  z5: Collect the shared lessons

@@ -1,0 +1,28 @@
+order: 48
+stage: understand
+mode: diverge
+icon: image
+minutes:
+  - 30
+  - 45
+people:
+  - 5
+  - 10
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/knowledge-game-value-tease/
+art:
+  - question
+  - fill
+  - talk
+  - zones
+  - review
+hero: fill
+status: ready

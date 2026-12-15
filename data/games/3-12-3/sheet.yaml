@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (flow) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: flow
+n: 3
+fa:
+  title: طوفان فکری ۳-۱۲-۳
+  hint: "موضوع: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: مشاهده (۳)
+  z2: مفهوم (۱۲)
+  z3: ارائه (۳)
+en:
+  title: 3-12-3 Brainstorm
+  hint: "Topic: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Observations (3)
+  z2: Concepts (12)
+  z3: Present (3)

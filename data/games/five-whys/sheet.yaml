@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (ladder) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: ladder
+n: 5
+fa:
+  title: پنج چرا
+  hint: از سطح مشکل عبور کنید و به ریشه‌اش برسید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: چرا؟ ۱
+  z2: چرا؟ ۲
+  z3: چرا؟ ۳
+  z4: چرا؟ ۴
+  z5: چرا؟ ۵ (ریشه)
+en:
+  title: The 5 Whys
+  hint: Get past the surface of a problem to its root
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Why? 1
+  z2: Why? 2
+  z3: Why? 3
+  z4: Why? 4
+  z5: Why? 5 (root)

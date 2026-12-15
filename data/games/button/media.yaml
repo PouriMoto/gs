@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: یک شیء یا دکمه انتخاب کنید
+  - src: step2.svg
+    alt: پرسش را بگویید
+  - src: step3.svg
+    alt: فرد دکمه‌دار حرف بزند
+  - src: step4.svg
+    alt: دکمه را به دیگری بدهد
+  - src: step5.svg
+    alt: بعد از دور کامل، آزاد شوید

@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 3
+fa:
+  title: نقشه شباهت
+  hint: ایده‌ها را در ستون‌های هم‌خانواده بچینید و بالای هر ستون نام بنویسید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: "دسته ۱: ......"
+  z2: "دسته ۲: ......"
+  z3: پارکینگ ایده‌ها
+en:
+  title: Affinity Map
+  hint: Place related ideas in the same column and name each column at the top.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: "Group 1: ......"
+  z2: "Group 2: ......"
+  z3: Parking lot

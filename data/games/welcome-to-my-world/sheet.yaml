@@ -1,0 +1,22 @@
+# کاربرگ این بازی: قالب (persona) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: persona
+fa:
+  title: به دنیای من خوش آمدید
+  hint: دنیای کاری خودتان را بکشید تا دیگران ببینند
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: می‌بیند
+  z2: می‌شنود
+  z3: می‌گوید و انجام می‌دهد
+  z4: فکر و احساس
+  z5: دردها
+  z6: سودها
+en:
+  title: Welcome to My World
+  hint: Draw your work world so others can see it
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Sees
+  z2: Hears
+  z3: Says & does
+  z4: Thinks & feels
+  z5: Pains
+  z6: Gains

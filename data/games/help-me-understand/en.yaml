@@ -1,0 +1,37 @@
+title: Help Me Understand
+subtitle: Pull out employees' real questions
+answer: Employees arrive with widely different questions about a change, and leaders cannot anticipate them all. In this game each person writes their questions, similar ones are grouped, and leadership answers them.
+steps:
+  - icon: help-circle
+    t: Introduce the change topic
+    d: Short and clear.
+  - icon: sticky-note
+    t: Everyone writes questions
+    d: One question per note.
+  - icon: layout-grid
+    t: Cluster similar questions
+    d: See the repeats.
+  - icon: mic
+    t: Leadership answers
+    d: The most repeated questions.
+  - icon: check-check
+    t: Log unanswered questions
+    d: For follow-up.
+gets:
+  - Hearing employees' real questions
+  - A sense of how often concerns repeat
+when:
+  - An organizational change is coming
+  - You want to reduce uncertainty
+prep:
+  - Sticky notes and a wall
+  - A manager or leader present
+mistakes:
+  - t: Defensive answers
+    d: Listen first.
+  - t: Skipping hard questions
+    d: Log all of them.
+wrap: Write unanswered questions with an owner and time.
+room:
+  inperson: Sticky notes, a wall and markers.
+  online: A shared board with anonymous questions.

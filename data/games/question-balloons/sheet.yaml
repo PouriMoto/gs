@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cards) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cards
+n: 5
+fa:
+  title: بادکنک پرسش
+  hint: پرسش‌ها را در طول جلسه شناور کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: برای هر نفر ماژیک و بادکنک بدهید
+  z2: پرسش‌ها را بنویسند
+  z3: پرسش‌ها را شناور کنید
+  z4: در لحظهٔ مناسب پاسخ دهید
+  z5: پرسش‌های باقی‌مانده را مرور کنید
+en:
+  title: Question Balloons
+  hint: Float questions throughout the meeting
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Give each person a marker and balloon
+  z2: They write the questions
+  z3: Float the questions
+  z4: Answer at the right moment
+  z5: Review the remaining questions

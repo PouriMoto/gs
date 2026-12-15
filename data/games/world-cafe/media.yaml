@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: «پرسش‌های مهم» را پیدا کنید
+  - src: step2.svg
+    alt: محیط دعوت‌کننده بسازید
+  - src: step3.svg
+    alt: دور اول بیست دقیقه
+  - src: step4.svg
+    alt: میزبان بماند، سفیرها بروند
+  - src: step5.svg
+    alt: دور سوم و جمع‌بندی گروهی

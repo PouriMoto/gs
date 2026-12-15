@@ -1,0 +1,47 @@
+title: Do, Redo & Undo
+subtitle: Think about how something must be reversed or changed
+answer: When creating something we usually think only of doing, yet undoing and altering matter too. This game makes the group think about dismantling, changing and reversing in software and business processes, so flexibility stays in the design from the start.
+steps:
+  - icon: help-circle
+    t: Specify the system or process
+    d: What are you building?
+  - icon: columns-3
+    t: Draw three columns
+    d: Do, redo, undo.
+  - icon: sticky-note
+    t: Write for each column
+    d: What actions are possible?
+  - icon: alert-triangle
+    t: Mark the hard cases
+    d: What is hard to reverse?
+  - icon: check-check
+    t: Pick solutions
+    d: For the important reversals.
+faq:
+  - q: An example of undo?
+    a: Cancelling an order, deleting an account, changing settings.
+gets:
+  - Designs that allow change and cancellation
+  - Fewer dead ends later
+when:
+  - You are designing software or a process
+  - You want flexibility ensured
+prep:
+  - Three-column sheets
+  - Sticky notes
+mistakes:
+  - t: Focusing only on doing
+    d: Reversal matters too.
+  - t: Oversimplifying
+    d: Write the cost of reversing.
+wrap: Pick three vital items for reversal.
+room:
+  inperson: Three-column sheets, sticky notes and markers.
+  online: A shared three-column table.
+print:
+  hint: "System: ......"
+  z1: Do
+  z2: Redo
+  z3: Undo
+  title: Do, Redo & Undo
+  footer: Collab Games Lab · inspired by gamestorming.com

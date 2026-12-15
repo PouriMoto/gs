@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/Virtuous-cycle1.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/virtuous-cycle/
+    w: 300
+    h: 169
+steps:
+  - src: step1.svg
+    alt: فرایند فعلی را بکشید
+  - src: step2.svg
+    alt: از دید مشتری ببینید
+  - src: step3.svg
+    alt: پایان را به آغاز وصل کنید
+  - src: step4.svg
+    alt: فرصت‌های رشد را بنویسید
+  - src: step5.svg
+    alt: چرخهٔ تازه را انتخاب کنید

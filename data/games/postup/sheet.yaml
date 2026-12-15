@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (grid) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: grid
+n: 1
+fa:
+  title: پست‌آپ
+  hint: "پرسش: ...... ؛ هر ایده روی یک برگه."
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: ایده‌های ما
+en:
+  title: Post-Up
+  hint: "Question: ...... ; one idea per note."
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Our ideas

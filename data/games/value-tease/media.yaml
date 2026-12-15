@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2009/11/Value-Tease_BW2.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/knowledge-game-value-tease/
+    w: 442
+    h: 359
+    alt: Value-Tease_BW2
+steps:
+  - src: step1.svg
+    alt: موضوع را روی سطح بنویسید
+  - src: step2.svg
+    alt: هر نفر تصویر ببُرد
+  - src: step3.svg
+    alt: هر نفر تصویر و داستانش را بگوید
+  - src: step4.svg
+    alt: تصویرها را دسته‌بندی کنید
+  - src: step5.svg
+    alt: دربارهٔ الگوها گفت‌وگو کنید

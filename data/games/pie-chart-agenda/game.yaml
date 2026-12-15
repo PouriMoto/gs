@@ -1,0 +1,28 @@
+order: 74
+stage: plan
+mode: converge
+icon: chart-pie
+minutes:
+  - 1
+  - 5
+people:
+  - 2
+  - 12
+inputs:
+  - question
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/pie-chart-agenda/
+art:
+  - question
+  - fill
+  - rank
+  - talk
+  - review
+hero: rank
+status: ready

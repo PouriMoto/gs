@@ -1,0 +1,19 @@
+# کاربرگ این بازی: قالب (hub) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: hub
+n: 3
+fa:
+  title: دوست یا دشمن؟
+  hint: ذینفعان را بنویسید و بر اساس نگرششان بچینید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: پروژه ما
+  z2: موافق
+  z3: بی‌طرف
+  z4: مخالف
+en:
+  title: Friend or Foe?
+  hint: Write stakeholders and place them by their stance.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Our project
+  z2: Supporters
+  z3: Neutral
+  z4: Opponents

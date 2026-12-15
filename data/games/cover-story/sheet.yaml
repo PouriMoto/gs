@@ -1,0 +1,19 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 4
+fa:
+  title: داستان روی جلد
+  hint: "مجله: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: جلد
+  z2: تیترها
+  z3: حاشیه‌ها
+  z4: نقل‌قول‌ها
+en:
+  title: Cover Story
+  hint: "Magazine: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Cover
+  z2: Headlines
+  z3: Sidebars
+  z4: Quotes

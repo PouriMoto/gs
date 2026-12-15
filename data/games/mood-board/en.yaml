@@ -1,0 +1,49 @@
+title: Mood Board
+subtitle: Build the overall feel of an idea with a collage
+answer: A mood board is a poster or collage capturing the overall feel of an idea, from magazine photos, objects or color swatches. You need no design training. Any group at the beginning of a project can use it as a frame of reference and inspiration.
+steps:
+  - icon: scissors
+    t: Gather raw material
+    d: Magazines, web images or decks; scissors, tape and paper.
+  - icon: target
+    t: Choose the theme
+    d: For example, Our culture
+    Next year: or "The new product".
+  - icon: image
+    t: Everyone contributes elements
+    d: Everyone gets a chance to add to the board.
+  - icon: layout-dashboard
+    t: Arrange the board
+    d: A small team makes one; a large group makes several and shares.
+  - icon: messages-square
+    t: Talk about its feel
+    d: What does each element convey?
+faq:
+  - q: Do I need design skills?
+    a: No; raw material and an idea to interpret are enough.
+gets:
+  - A shared feel for an idea
+  - A visual reference through the project
+  - A conversation deeper than words
+when:
+  - A project is just starting
+  - Abstract concepts need interpreting
+  - You want to explore culture or identity
+prep:
+  - Magazines and colorful images
+  - Scissors, tape and flip charts
+  - A clear theme
+mistakes:
+  - t: Not giving everyone a turn
+    d: Each person should be able to add an element.
+  - t: Skipping the discussion
+    d: Talk about the meaning of each element.
+wrap: Photograph the board and write three words that express its feel.
+room:
+  inperson: Magazines, scissors and tape on a big table; the free-form sheet for records.
+  online: A shared board for placing images and colors.
+print:
+  title: Mood Board
+  hint: "Theme: ...... ; paste images and colors."
+  z1: Our board
+  footer: Collab Games Lab · inspired by gamestorming.com

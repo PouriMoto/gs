@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (funnel) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: funnel
+n: 5
+fa:
+  title: هرس آینده
+  hint: آینده را برگ‌به‌برگ شکل دهید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: درخت بزرگ را بکشید
+  z2: برگ‌ها را آماده کنید
+  z3: ایده‌ها را روی برگ بنویسید
+  z4: شاخه‌ها را هرس کنید
+  z5: برگ‌های ماندنی را انتخاب کنید
+en:
+  title: Prune the Future
+  hint: Shape the future one leaf at a time
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Draw the big tree
+  z2: Prepare the leaves
+  z3: Write ideas on leaves
+  z4: Prune the branches
+  z5: Select the leaves to keep

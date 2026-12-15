@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/brynnevans.com/blog/wp-content/uploads/2010/08/photo-1.png
+    by: brynnevans.com
+    by_url: https://gamestorming.com/party-invitations/
+    via: gamestorming.com
+    w: 342
+    h: 279
+steps:
+  - src: step1.svg
+    alt: محصول را مهمانی فرض کنید
+  - src: step2.svg
+    alt: دعوت‌نامه را واقع‌گرایانه بنویسید
+  - src: step3.svg
+    alt: دعوت‌نامه را چند بار بهتر کنید
+  - src: step4.svg
+    alt: عناصر را بلند بخوانید
+  - src: step5.svg
+    alt: تجربهٔ شروع را بازطراحی کنید

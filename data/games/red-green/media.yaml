@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: دو کارت به هر نفر بدهید
+  - src: step2.svg
+    alt: سؤال مشخص بپرسید
+  - src: step3.svg
+    alt: همه همزمان کارت بالا ببرند
+  - src: step4.svg
+    alt: نبض جمع را بخوانید
+  - src: step5.svg
+    alt: در صورت لزوم بحث کنید

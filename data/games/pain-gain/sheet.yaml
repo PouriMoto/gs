@@ -1,0 +1,15 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 2
+fa:
+  title: نقشه درد و سود
+  hint: "نام فرد: ...... "
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: دردها
+  z2: سودها
+en:
+  title: Pain-Gain Map
+  hint: "Person's name: ...... "
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Pains
+  z2: Gains

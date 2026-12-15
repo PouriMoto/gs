@@ -1,0 +1,19 @@
+# کاربرگ این بازی: قالب (table) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: table
+n: 4
+fa:
+  title: ماتریس ریسی
+  hint: مشخص کنید چه کسی مسئول، پاسخ‌گو، مشاور و مطلع است
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: مسئول اجرا (R)
+  z2: پاسخگو (A)
+  z3: مشورت‌شونده (C)
+  z4: مطلع (I)
+en:
+  title: RACI Matrix
+  hint: Define who is responsible, accountable, consulted and informed
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Responsible (R)
+  z2: Accountable (A)
+  z3: Consulted (C)
+  z4: Informed (I)

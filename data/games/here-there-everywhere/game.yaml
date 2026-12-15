@@ -1,0 +1,31 @@
+order: 126
+stage: review
+mode: converge
+icon: map-pin
+minutes:
+  - 10
+  - 30
+people:
+  - 3
+  - 100
+inputs:
+  - insights
+outputs:
+  - feedback
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+source: https://gamestorming.com/here-there-everywhere/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 3
+status: ready

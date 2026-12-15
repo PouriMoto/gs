@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (list) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: list
+n: 5
+fa:
+  title: منشور رفتار
+  hint: فرهنگ و اعتماد گروه را از ابتدا بسازید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: دو کلمه را وسط تخته بنویسید
+en:
+  title: Code of Conduct
+  hint: Build group culture and trust from the start
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Write the two words in the middle

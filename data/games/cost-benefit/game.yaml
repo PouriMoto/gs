@@ -1,0 +1,31 @@
+order: 24
+stage: decide
+mode: converge
+icon: coins
+minutes:
+  - 30
+  - 60
+people:
+  - 3
+  - 12
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/cost-benefit/
+art:
+  - wall
+  - zones
+  - rank
+  - vote
+  - review
+hero: rank
+sheet:
+  tpl: matrix
+status: ready

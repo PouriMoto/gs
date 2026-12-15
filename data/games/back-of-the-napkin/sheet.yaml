@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (frames) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: frames
+n: 5
+fa:
+  title: پشت دستمال‌کاغذی
+  hint: به پرسشی تحریک‌کننده روی یک دستمال جواب بدهید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: پرسش تحریک‌کننده بدهید
+  z2: گروه‌های سه‌نفره بسازید
+  z3: پاسخ را روی دستمال بنویسید
+  z4: دستمال‌ها را در معرض دید بگذارید
+  z5: پاسخ‌های برتر را انتخاب کنید
+en:
+  title: Back of the Napkin
+  hint: Answer a provocative question on a napkin
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Give a provocative question
+  z2: Form teams of three
+  z3: Write the answer on the napkin
+  z4: Display the napkins
+  z5: Choose the top answers

@@ -1,0 +1,40 @@
+title: Pie Chart Agenda
+subtitle: Show in a minute how the meeting time will be spent
+answer: Many meetings run without a formal agenda. You draw a circle and divide it into slices sized by the time for each topic. In under a minute the order and importance of topics become clear, much faster than a simple list.
+steps:
+  - icon: clock
+    t: State the total time
+    d: For example we have thirty minutes.
+  - icon: list
+    t: Name the topics
+    d: Everyone says what they need.
+  - icon: chart-pie
+    t: Divide the circle into slices
+    d: Each slice a topic with its time.
+  - icon: arrow-down-up
+    t: Set the slice order
+    d: The most important topic first.
+  - icon: check-check
+    t: Confirm the chart
+    d: Everyone agrees with the timing.
+faq:
+  - q: When does it suit?
+    a: Meetings without a formal plan.
+gets:
+  - A clear view of topic order and importance
+  - Focus on the time limit
+when:
+  - An urgent meeting with no agenda
+  - Time is short
+prep:
+  - A board or paper and a marker
+  - The total meeting time
+mistakes:
+  - t: Too many slices
+    d: More than five gets crowded.
+  - t: Ignoring time
+    d: Respect each slice's time.
+wrap: Before starting, read each slice with its time aloud.
+room:
+  inperson: A board or paper and a marker.
+  online: Draw the circle on the shared board.

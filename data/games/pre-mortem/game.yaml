@@ -1,0 +1,31 @@
+order: 17
+stage: plan
+mode: diverge
+icon: triangle-alert
+minutes:
+  - 20
+  - 60
+people:
+  - 3
+  - 12
+inputs: []
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/pre-mortem/
+art:
+  - question
+  - fill
+  - wall
+  - vote
+  - review
+hero: question
+sheet:
+  tpl: cols
+  n: 3
+status: ready

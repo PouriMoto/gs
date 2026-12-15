@@ -1,0 +1,32 @@
+order: 101
+stage: decide
+mode: converge
+icon: scale
+minutes:
+  - 10
+  - 60
+people:
+  - 1
+  - 10
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/ethos-logos-pathos/
+art:
+  - question
+  - zones
+  - fill
+  - rank
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 3
+status: ready

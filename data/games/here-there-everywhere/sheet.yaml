@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 3
+fa:
+  title: اینجا، آنجا، همه‌جا
+  hint: "درس: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: اینجا
+  z2: آنجا
+  z3: همه‌جا
+en:
+  title: Here, There, Everywhere
+  hint: "Lesson: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Here
+  z2: There
+  z3: Everywhere

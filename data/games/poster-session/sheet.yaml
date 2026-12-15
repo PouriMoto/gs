@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cards) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cards
+n: 5
+fa:
+  title: نمایشگاه پوستر
+  hint: هر نفر ایده‌اش را در یک پوستر تصویری خلاصه کند
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: موضوع پوستر را اعلام کنید
+  z2: بیست دقیقه پوستر بسازید
+  z3: پوسترها را به دیوار بزنید
+  z4: همه بگردند و ببینند
+  z5: ایده‌های مرتبط را دسته‌بندی کنید
+en:
+  title: Poster Session
+  hint: Everyone sums up an idea in one visual poster
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Announce the poster topic
+  z2: Make posters for twenty minutes
+  z3: Hang the posters on the wall
+  z4: Everyone walks and looks
+  z5: Cluster related ideas

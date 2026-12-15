@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/02/blind-side.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/the-blind-side/
+    w: 300
+    h: 235
+steps:
+  - src: step1.svg
+    alt: نیم‌رخ بکشید و چهار فلش بگذارید
+  - src: step2.svg
+    alt: با «می‌دانیم که می‌دانیم» شروع کنید
+  - src: step3.svg
+    alt: «می‌دانیم که نمی‌دانیم»
+  - src: step4.svg
+    alt: «نمی‌دانیم که می‌دانیم»
+  - src: step5.svg
+    alt: «نمی‌دانیم که نمی‌دانیم»

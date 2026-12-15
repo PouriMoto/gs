@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (frames) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: frames
+n: 5
+fa:
+  title: مشکل را بکش
+  hint: مشکل را قبل از حل‌کردن شفاف و جذاب تعریف کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: دربارهٔ مشکل فکر کنند
+  z2: هر نفر مشکل را بکشد
+  z3: تصویرها را معرفی کنند
+  z4: مشابه‌ها را کنار هم بگذارید
+  z5: تعریف مشترک را بنویسید
+en:
+  title: Draw the Problem
+  hint: Define a problem clearly and compellingly before solving it
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Think about the problem
+  z2: Each person draws the problem
+  z3: Present the drawings
+  z4: Group similar ones
+  z5: Write the shared definition

@@ -1,0 +1,12 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { LANGS, href, L, ui, site, products, checkout, API } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.map(lang => ({ params: { lang } }));
+const { lang } = Astro.params, u = ui(lang), s = site(), C = checkout(), T = C[lang];
+---
+<Base lang={lang} title={T.account} alt="account/" noindex={true}>
+  <div class="w"><h1 style="margin:20px 0">{T.account}</h1>
+    {API === null ? <p class="empty">{T.demo}</p> : <div id="od" data-mode="account" data-api={API} data-lang={lang} data-cur={L(s.currency, lang)} data-t={JSON.stringify(T)} data-account={href(`${lang}/account/`)}></div>}
+  </div>
+</Base>
+{API !== null && <script>import '../../../scripts/orders.js';</script>}

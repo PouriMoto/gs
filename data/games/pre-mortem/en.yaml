@@ -1,0 +1,55 @@
+title: Pre-Mortem
+subtitle: Imagine the failures before you begin
+answer: Learning usually happens after failure. In a pre-mortem, the group asks at the start of a project "what will go wrong?" and draws risks out of its own experience and intuition. The risks are then ranked and the group decides what actions are needed.
+steps:
+  - icon: flag
+    t: Review the goal and plan
+    d: Ideally all key members are present and the plan is clear.
+  - icon: help-circle
+    t: Ask "what will go wrong?"
+    d: Or "how will this end in disaster?"
+  - icon: sticky-note
+    t: Write down the risks
+    d: Each person notes their concerns on sticky notes.
+    tip: In a small team, plain discussion may be enough.
+  - icon: vote
+    t: Rank or vote
+    d: Separate the more serious risks.
+  - icon: shield-check
+    t: Decide the actions
+    d: Write a preventive action for each major risk.
+faq:
+  - q: How does it differ from a formal risk analysis?
+    a: It taps directly into members' experience and intuition, at the moment it helps most.
+  - q: How long does it take?
+    a: Depends on scope; allow up to five minutes per participant.
+gets:
+  - A list of serious project risks
+  - A preventive action plan
+  - A chance to voice unspoken concerns
+when:
+  - A project is just beginning
+  - You feel a risk is being overlooked
+  - Before big decisions
+prep:
+  - Summarize the project plan
+  - Sticky notes and markers
+  - A safe space for honest talk
+mistakes:
+  - t: Running it after the project starts
+    d: The kickoff meeting is the best moment.
+  - t: Generic risks
+    d: "Be specific: what breaks, how and why."
+  - t: Stopping at the list
+    d: Without actions, a list is just worry.
+wrap: Choose the top three risks and write one action and one owner for each.
+room:
+  inperson: A board and sticky notes; the three-column sheet for risks and actions.
+  online: A shared board; collect risk notes anonymously so everyone writes freely.
+print:
+  title: Pre-Mortem
+  hint: Imagine the project has failed; why?
+  z1: What will go wrong?
+  z2: Top risks
+  z3: Preventive action
+  footer: Collab Games Lab · inspired by gamestorming.com

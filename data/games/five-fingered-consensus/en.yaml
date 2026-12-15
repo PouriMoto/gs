@@ -1,0 +1,40 @@
+title: Five-Fingered Consensus
+subtitle: Gauge agreement by counting fingers
+answer: "The facilitator asks the group to show agreement on a topic from zero to five fingers: five means total agreement and a fist means completely different views. This quick method gives a feedback loop between facilitator and group and helps with breakout groups."
+steps:
+  - icon: help-circle
+    t: State the topic
+    d: A decision or proposal.
+  - icon: hand
+    t: Everyone raises fingers
+    d: At once; five fingers to a fist.
+  - icon: eye
+    t: Read the numbers
+    d: How many disagree?
+  - icon: message-circle
+    t: Opponents explain
+    d: Briefly, no long debate.
+  - icon: repeat
+    t: Gauge again
+    d: Until agreement is enough.
+faq:
+  - q: When is it enough?
+    a: Usually three or more to proceed.
+gets:
+  - A quick reading of agreement
+  - Avoids long debates
+when:
+  - A large or multi-part group
+  - You need to gauge progress fast
+prep:
+  - No tools needed
+  - A clear topic
+mistakes:
+  - t: Hidden counting
+    d: Everyone shows at once.
+  - t: Debate without opponents
+    d: Hear the opponents first.
+wrap: If agreement is enough, announce the next step.
+room:
+  inperson: Just hands and the group present.
+  online: A simultaneous hand reaction or numeric vote.

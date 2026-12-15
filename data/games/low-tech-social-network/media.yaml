@@ -1,0 +1,24 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm6.static.flickr.com/5258/5404840919_32661e3651.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/5404840919/
+    w: 500
+    h: 448
+    alt: Meshforum 2006
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/01/Low-Tech-Social-Network.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/low-tech-social-network/
+    w: 300
+    h: 237
+steps:
+  - src: step1.svg
+    alt: هر نفر یک کارت بگیرد
+  - src: step2.svg
+    alt: آواتار و نام را بکشند
+  - src: step3.svg
+    alt: کارت را به دیوار بچسبانند
+  - src: step4.svg
+    alt: با خط به آشنایان وصل کنند
+  - src: step5.svg
+    alt: شبکه را تماشا و تکمیل کنند

@@ -1,0 +1,12 @@
+status: draft
+order: 99
+stage: ideate
+mode: diverge
+icon: star
+minutes: [15, 30]
+people: [3, 10]
+inputs: []
+outputs: []
+formats: [online, inperson]
+materials: []
+source: ""

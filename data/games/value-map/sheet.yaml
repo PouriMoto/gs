@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (venn) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: venn
+n: 2
+fa:
+  title: نقشهٔ ارزش
+  hint: ببینید شرکت‌کنندگان کدام ویژگی‌ها را باارزش می‌دانند
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: نیازهای مشتری
+  z2: پیشنهاد ما
+  z3: هم‌پوشانی (تناسب)
+en:
+  title: Value Map
+  hint: See which features participants value most
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Customer needs
+  z2: Our offer
+  z3: Overlap (fit)

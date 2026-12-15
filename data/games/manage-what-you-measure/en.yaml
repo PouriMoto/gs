@@ -1,0 +1,37 @@
+title: Manage What You Measure
+subtitle: See how customer behavior affects company goals
+answer: "Success measures differ across an organization: executives look at revenue, cost and satisfaction, while teams track customer behavior such as downloads or cart items. This game shows how those behaviors affect the larger goals and which have the most effect."
+steps:
+  - icon: target
+    t: Write the company-wide goals
+    d: Revenue, cost, satisfaction.
+  - icon: activity
+    t: Write customer-behavior measures
+    d: Such as downloads or purchases.
+  - icon: git-branch
+    t: Link each measure to a goal
+    d: What is the relation?
+  - icon: star
+    t: Mark the most effective ones
+    d: The greatest effect.
+  - icon: check-check
+    t: Choose measures to monitor
+    d: Few and important.
+gets:
+  - A map linking measures to goals
+  - Focus on what truly has effect
+when:
+  - Measures are many and unconnected
+  - Goals and customer behavior are seen apart
+prep:
+  - Company goals and a list of measures
+  - A large sheet
+mistakes:
+  - t: Too many measures
+    d: Focus on a few important ones.
+  - t: An assumed relation
+    d: Test it with data.
+wrap: Pick three measures to monitor.
+room:
+  inperson: A large sheet, sticky notes and markers.
+  online: A shared board with relationship lines.

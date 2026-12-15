@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (grid) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: grid
+n: 1
+fa:
+  title: داشبورد خودت را بیاور
+  hint: "هدف: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: داشبورد
+en:
+  title: Bring Your Own Dashboard
+  hint: "Goal: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Dashboard

@@ -1,0 +1,51 @@
+title: Context Map
+subtitle: See the outside forces and trends around an organization
+answer: "The Context Map shows external forces, trends and factors around an organization. Six large sheets go up on a wall: political factors, economic climate, trends, technology, customer needs and uncertainties; a systemic view makes proactive responses easier."
+steps:
+  - icon: layout-grid
+    t: Arrange six sheets on the wall
+    d: Two rows, three columns.
+  - icon: building
+    t: Draw the organization in the middle
+    d: A simple picture and label.
+  - icon: sticky-note
+    t: Fill each area with notes
+    d: Politics, economy, trends, technology.
+  - icon: users
+    t: Add customer needs and uncertainty
+    d: What is unknown?
+  - icon: messages-square
+    t: Examine how factors connect
+    d: What threat or opportunity appears?
+faq:
+  - q: What are the factors?
+    a: Any outside thing that affects the organization.
+gets:
+  - A systemic view of the outside environment
+  - Readiness for proactive responses
+when:
+  - You are discussing strategy or planning
+  - You want to understand the outside context
+prep:
+  - Six large sheets and markers
+  - Sticky notes
+mistakes:
+  - t: Focusing only inside
+    d: The view is outward.
+  - t: Unconnected lists
+    d: See how factors affect each other.
+wrap: Each person picks the most important outside factor.
+room:
+  inperson: Six large sheets, markers and sticky notes.
+  online: A shared board with six areas.
+print:
+  hint: "Organization: ......"
+  z1: Organization
+  z2: Political factors
+  z3: Economic climate
+  z4: Trends
+  z5: Technology
+  z6: Customer needs
+  z7: Uncertainties
+  title: Context Map
+  footer: Collab Games Lab · inspired by gamestorming.com

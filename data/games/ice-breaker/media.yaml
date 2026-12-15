@@ -1,0 +1,16 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm1.static.flickr.com/214/488231987_10a5f5ad42.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/488231987/
+steps:
+  - src: step1.svg
+    alt: کارت و ماژیک بدهید
+  - src: step2.svg
+    alt: نام و ماسک را روی روی کارت بکشند
+  - src: step3.svg
+    alt: پشت کارت ابرنام و ابرقدرت بنویسند
+  - src: step4.svg
+    alt: هر نفر کارتش را معرفی کند
+  - src: step5.svg
+    alt: به نکتهٔ مشترک اشاره کنید

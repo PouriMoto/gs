@@ -1,0 +1,27 @@
+order: 79
+stage: open
+mode: neutral
+icon: circle-dot
+minutes:
+  - 10
+  - 30
+people:
+  - 5
+  - 20
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials: []
+source: https://gamestorming.com/button/
+art:
+  - person
+  - talk
+  - talk
+  - question
+  - review
+hero: person
+status: ready

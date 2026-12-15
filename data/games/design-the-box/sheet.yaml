@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (grid) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: grid
+n: 1
+fa:
+  title: جعبه را طراحی کن
+  hint: "محصول: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: روی جعبه
+en:
+  title: Design the Box
+  hint: "Product: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: On the box

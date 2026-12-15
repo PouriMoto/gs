@@ -1,0 +1,10 @@
+icon: rotate-ccw
+goal: review
+order: 7
+people: [3, 15]
+fa: { title: "جمع‌بندی پروژه", summary: "در ۷۰ دقیقه یاد بگیرید چه کار کرد، چه نکرد و چه چیزی را از فردا شروع کنید." }
+en: { title: "Project closure", summary: "Learn what worked, what did not and what to start tomorrow in 70 minutes." }
+steps:
+  - { game: start-stop-continue, min: 30 }
+  - { game: red-green, min: 10 }
+  - { game: actions-for-retrospectives, min: 30, note: { fa: "برای هر اقدام مسئول و تاریخ بگذارید.", en: "Give each action an owner and a date." } }

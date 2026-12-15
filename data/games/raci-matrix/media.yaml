@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/RACI.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/raci-matrix/
+    w: 300
+    h: 240
+steps:
+  - src: step1.svg
+    alt: فهرست کارها را بنویسید
+  - src: step2.svg
+    alt: فهرست افراد را بنویسید
+  - src: step3.svg
+    alt: ماتریس را بکشید
+  - src: step4.svg
+    alt: هر خانه را با R, A, C, I پر کنید
+  - src: step5.svg
+    alt: اختلاف‌ها را رفع کنید

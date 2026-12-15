@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: موضوع را اعلام کنید
+  - src: step2.svg
+    alt: همه انگشت بالا ببرند
+  - src: step3.svg
+    alt: عددها را ببینید
+  - src: step4.svg
+    alt: مخالفان توضیح دهند
+  - src: step5.svg
+    alt: دوباره بسنجید

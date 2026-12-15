@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: سیستم یا فرایند را مشخص کنید
+  - src: step2.svg
+    alt: سه ستون بسازید
+  - src: step3.svg
+    alt: برای هر ستون بنویسید
+  - src: step4.svg
+    alt: موارد دشوار را علامت بزنید
+  - src: step5.svg
+    alt: راه‌حل‌ها را انتخاب کنید

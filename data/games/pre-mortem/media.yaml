@@ -1,0 +1,24 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm4.static.flickr.com/3363/3657740151_46e77c78f7.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/3657740151/
+    w: 500
+    h: 400
+    alt: Spooky!
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/01/Pre-Mortem.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/pre-mortem/
+    w: 300
+    h: 241
+steps:
+  - src: step1.svg
+    alt: هدف و طرح را مرور کنید
+  - src: step2.svg
+    alt: بپرسید «چه چیزی خراب می‌شود؟»
+  - src: step3.svg
+    alt: ریسک‌ها را بنویسند
+  - src: step4.svg
+    alt: رتبه‌بندی یا رأی‌گیری کنید
+  - src: step5.svg
+    alt: اقدام‌ها را تعیین کنید

@@ -1,0 +1,37 @@
+title: Choose Your Words Wisely
+subtitle: Map the language, rules and hidden power in a workplace
+answer: "Humans live in language yet seldom notice its effect. The Semantic Environment Canvas by Jorge Arango makes everyday language visible: the words, rules and power dynamics that make people's work possible or hard. Seeing them lets you choose more consciously."
+steps:
+  - icon: help-circle
+    t: Define the context
+    d: For whom and what purpose?
+  - icon: message-square
+    t: List the common words
+    d: Terms and labels.
+  - icon: scale
+    t: Write the rules and power
+    d: Who defines?
+  - icon: eye
+    t: See the effect of language
+    d: What does it make easy or hard?
+  - icon: check-check
+    t: Choose word changes
+    d: For users.
+gets:
+  - Awareness of language at work
+  - Changing words that get in the way
+when:
+  - Users are confused by your language
+  - Power and rules are hidden in the language
+prep:
+  - A large sheet
+  - Samples of real words from the setting
+mistakes:
+  - t: Looking only at words
+    d: Rules and power matter too.
+  - t: General changes
+    d: Change specific words.
+wrap: Pick three words or rules to change.
+room:
+  inperson: A large sheet, sticky notes and markers.
+  online: A shared board with language sections.

@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (ladder) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: ladder
+n: 5
+fa:
+  title: پینوکیوی محصول
+  hint: محصول را زنده تصور کنید تا ویژگی‌هایش بهتر شود
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: محصول را زنده کنید
+  z2: چهره و ویژگی‌هایش را بکشید
+  z3: درباره رابطه با مشتری بنویسید
+  z4: داستان محصول را بگویید
+  z5: ویژگی‌های تازه را انتخاب کنید
+en:
+  title: Product Pinocchio
+  hint: Imagine the product alive to improve its features
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Bring the product to life
+  z2: Draw its face and traits
+  z3: Write about its customer relationship
+  z4: Tell the product's story
+  z5: Choose new features

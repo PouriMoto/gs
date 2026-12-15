@@ -1,0 +1,36 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/06/Screen-Shot-2018-06-07-at-2.22.03-PM.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/fof/
+    w: 619
+    h: 316
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/06/mapping-matrixed-orgs.gif
+    by: gamestorming.com
+    by_url: https://gamestorming.com/fof/
+    w: 400
+    h: 225
+    alt: use dotted lines to identify matrixed teams
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/06/mapping-orgs-2.gif
+    by: gamestorming.com
+    by_url: https://gamestorming.com/fof/
+    w: 400
+    h: 225
+    alt: use colors to cleanly delineate multiple org dimensions
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/06/mapping-orgs-3.gif
+    by: gamestorming.com
+    by_url: https://gamestorming.com/fof/
+    w: 400
+    h: 225
+    alt: use tokens and text to label different dimensions of stakeholder dynamics
+steps:
+  - src: step1.svg
+    alt: ذینفعان را ببرید روی برگه
+  - src: step2.svg
+    alt: روی دیوار بچینید
+  - src: step3.svg
+    alt: نقشه را روی تخته بکشید
+  - src: step4.svg
+    alt: نگرش هر نفر را بررسی کنید
+  - src: step5.svg
+    alt: نفوذ و ارتباط‌ها را ثبت کنید

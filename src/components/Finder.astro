@@ -1,0 +1,17 @@
+---
+import Icon from './Icon.astro';
+import { href, L, ui, stages } from '../lib/data.mjs';
+const { lang, mode = 'live' } = Astro.props, u = ui(lang), A = (k, v) => mode === 'go' ? { 'data-fk': k, 'data-v': v } : { 'data-k': k, 'data-v': v };
+const sizes = [['sm', u.f_small], ['md', u.f_mid], ['lg', u.f_large]];
+---
+<section class="finder" id="finder" data-go={href(`${lang}/games/`)}><h2>{u.f_title}</h2>
+  <fieldset><legend>۱. {u.f_q1}</legend><div class="cs">{stages().map(s => <button type="button" class="chip" style={`--c:${s.c}`} {...A('s', s.id)}><i><Icon name={s.icon} size={18} /></i>{L(s, lang)}</button>)}</div></fieldset>
+  <fieldset><legend>۲. {u.f_q2}</legend><div class="cs">{sizes.map(([v, l]) => <button type="button" class="chip" {...A('p', v)}><Icon name="users" size={16} />{l}</button>)}</div></fieldset>
+  <fieldset><legend>۳. {u.f_q3}</legend><div class="cs"><button type="button" class="chip" {...A('f', 'inperson')}><Icon name="printer" size={16} />{u.inperson}</button><button type="button" class="chip" {...A('f', 'online')}><Icon name="monitor" size={16} />{u.online}</button></div></fieldset>
+  {mode === 'go' && <button type="button" class="btn" id="fgo"><Icon name="search" />{u.f_go}</button>}
+</section>
+{mode === 'go' && <script>
+  const f = document.getElementById('finder'), st = {};
+  f.addEventListener('click', e => { const b = e.target.closest('[data-fk]'); if (!b) return; const k = b.dataset.fk; st[k] = st[k] === b.dataset.v ? '' : b.dataset.v; f.querySelectorAll(`[data-fk="${k}"]`).forEach(x => x.classList.toggle('on', x.dataset.v === st[k])); });
+  document.getElementById('fgo').addEventListener('click', () => { const q = new URLSearchParams(); if (st.s) q.set('stage', st.s); if (st.p) q.set('p', st.p); if (st.f) q.set('fmt', st.f); location.href = f.dataset.go + (q.size ? '?' + q : ''); });
+</script>}

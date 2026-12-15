@@ -1,0 +1,42 @@
+title: Visual Glossary
+subtitle: Define hard terms visually to build shared language
+answer: Admitting ignorance is not easy, and many pretend to understand a term. This game leads the group to define hard terms visually so a shared language is built and work moves faster and more precisely.
+steps:
+  - icon: help-circle
+    t: List the hard terms
+    d: Each person adds unclear terms.
+  - icon: pencil
+    t: Draw each term
+    d: A simple picture per meaning.
+  - icon: mic
+    t: State the definitions
+    d: Short and precise.
+  - icon: layout-grid
+    t: Place definitions side by side
+    d: See the differences.
+  - icon: check-check
+    t: Agree on the final definition
+    d: On one picture.
+gets:
+  - A shared team language
+  - Fewer misunderstandings
+when:
+  - Technical terms are unclear
+  - You have a new or cross-discipline team
+prep:
+  - Paper and markers
+  - A list of terms
+mistakes:
+  - t: Pretending to understand
+    d: Make not knowing normal.
+  - t: A long definition
+    d: A picture and one short sentence.
+wrap: Send the glossary to everyone.
+room:
+  inperson: Paper, markers and a wall.
+  online: A shared board with term pictures.
+print:
+  hint: "Term group: ......"
+  z1: Terms and pictures
+  title: Visual Glossary
+  footer: Collab Games Lab · inspired by gamestorming.com

@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (rows) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: rows
+n: 5
+fa:
+  title: اولویت‌بندی ۳۵
+  hint: مقایسهٔ زوجی سریع برای اولویت‌بندی بدون تأثیر دیگران
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: موارد را تولید کنید
+  z2: موارد را وسط بگذارید
+  z3: دوبه‌دو مقایسه کنید
+  z4: انتخاب‌ها را بشمارید
+  z5: فهرست نهایی را اعلام کنید
+en:
+  title: Prioritize 35
+  hint: Quick pairwise comparison to prioritize without influence
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Generate the items
+  z2: Place the items in the middle
+  z3: Compare in pairs
+  z4: Count the choices
+  z5: Announce the final list

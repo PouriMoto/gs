@@ -1,0 +1,8 @@
+---
+import Icon from './Icon.astro';
+import { L, ui, affUrl, affiliates } from '../lib/data.mjs';
+const { p, lang } = Astro.props, u = ui(lang), ok = p.stock > 0, a = affUrl(p, lang), an = p.aff ? L(affiliates()[p.aff.id], lang) : '';
+---
+{ok ? <div class="buy"><div class="qty"><button type="button" data-d="-1" aria-label="−"><Icon name="minus" size={16} /></button><input type="number" min="1" max={p.stock} value="1" inputmode="numeric" aria-label={u.qty} /><button type="button" data-d="1" aria-label="+"><Icon name="plus" size={16} /></button></div>
+  <button class="btn sm" type="button" data-add data-id={p.id}><Icon name="shopping-cart" size={18} />{u.add_cart}</button></div>
+: <div class="buy"><span class="badge">{u.out_stock}</span>{a && <a class="btn sm o" href={a} rel="sponsored nofollow noopener" target="_blank"><Icon name="external-link" size={18} />{u.buy_aff.replace('{x}', an)}</a>}</div>}

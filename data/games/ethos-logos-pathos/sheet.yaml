@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 3
+fa:
+  title: اتوس، لوگوس، پاتوس
+  hint: "پیام: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: اتوس (اعتبار)
+  z2: لوگوس (منطق)
+  z3: پاتوس (احساس)
+en:
+  title: Ethos, Logos, Pathos
+  hint: "Message: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Ethos (credibility)
+  z2: Logos (logic)
+  z3: Pathos (emotion)

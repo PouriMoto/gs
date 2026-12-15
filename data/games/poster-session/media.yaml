@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm1.static.flickr.com/55/144587581_23ab47e131.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/144587581/
+    w: 500
+    h: 321
+    alt: Meshforum 2006
+steps:
+  - src: step1.svg
+    alt: موضوع پوستر را اعلام کنید
+  - src: step2.svg
+    alt: بیست دقیقه پوستر بسازید
+  - src: step3.svg
+    alt: پوسترها را به دیوار بزنید
+  - src: step4.svg
+    alt: همه بگردند و ببینند
+  - src: step5.svg
+    alt: ایده‌های مرتبط را دسته‌بندی کنید

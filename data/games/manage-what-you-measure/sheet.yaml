@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (table) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: table
+n: 3
+fa:
+  title: آنچه می‌سنجی را مدیریت کن
+  hint: بفهمید رفتار مشتری چطور به اهداف شرکت اثر می‌گذارد
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: اهداف کلان را بنویسید
+  z2: شاخص‌های رفتار مشتری را بنویسید
+  z3: هر شاخص را به هدف وصل کنید
+en:
+  title: Manage What You Measure
+  hint: See how customer behavior affects company goals
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Write the company-wide goals
+  z2: Write customer-behavior measures
+  z3: Link each measure to a goal

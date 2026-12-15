@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2013/02/Gamestorming-Training-3396.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/caroussel/
+    w: 300
+    h: 201
+    alt: Gamestorming Training - 3396
+steps:
+  - src: step1.svg
+    alt: برگه‌ها را نصب کنید
+  - src: step2.svg
+    alt: پرسش‌ها را غیرشخصی بنویسید
+  - src: step3.svg
+    alt: گروه‌ها بچرخند
+  - src: step4.svg
+    alt: روی هر برگه اضافه کنند
+  - src: step5.svg
+    alt: نتایج را مرور و دسته‌بندی کنید

@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: برای هر نفر ماژیک و بادکنک بدهید
+  - src: step2.svg
+    alt: پرسش‌ها را بنویسند
+  - src: step3.svg
+    alt: پرسش‌ها را شناور کنید
+  - src: step4.svg
+    alt: در لحظهٔ مناسب پاسخ دهید
+  - src: step5.svg
+    alt: پرسش‌های باقی‌مانده را مرور کنید

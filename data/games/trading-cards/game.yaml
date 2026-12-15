@@ -1,0 +1,27 @@
+order: 75
+stage: open
+mode: neutral
+icon: id-card
+minutes:
+  - 10
+  - 15
+people:
+  - 5
+  - 100
+inputs: []
+outputs:
+  - feedback
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/trading-cards/
+art:
+  - person
+  - fill
+  - talk
+  - zones
+  - review
+hero: person
+status: ready

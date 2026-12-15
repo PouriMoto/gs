@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (list) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: list
+n: 6
+fa:
+  title: ورودی‌های تصادفی
+  hint: "موضوع: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: ایده‌ها
+en:
+  title: Random Inputs
+  hint: "Topic: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Ideas

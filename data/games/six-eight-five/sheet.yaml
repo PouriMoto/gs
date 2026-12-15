@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (table) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: table
+n: 3
+fa:
+  title: شش‌هشت‌پنج
+  hint: ایده‌های زیاد در پنج دقیقه، سپس تکمیل بهترین‌ها
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: ایده ۱
+  z2: ایده ۲
+  z3: ایده ۳
+en:
+  title: 6-8-5
+  hint: Many ideas in five minutes, then refine the best
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Idea 1
+  z2: Idea 2
+  z3: Idea 3

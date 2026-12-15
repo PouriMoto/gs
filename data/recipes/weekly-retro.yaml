@@ -1,0 +1,9 @@
+icon: rotate-ccw
+goal: review
+order: 2
+people: [3, 12]
+fa: { title: مرور هفتگی تیم, summary: "در ۳۵ دقیقه یاد بگیرید چه چیزی را نگه دارید و چه چیزی را عوض کنید." }
+en: { title: Weekly team review, summary: "Learn in 35 minutes what to keep and what to change." }
+steps:
+  - { game: pd,         min: 20 }
+  - { game: dot-voting, min: 15, note: { fa: "فقط روی بخش «تغییر».", en: "Only on the 'Delta' column." } }

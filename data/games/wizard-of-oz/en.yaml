@@ -1,0 +1,37 @@
+title: Wizard of Oz
+subtitle: Test a human-machine interaction through role play
+answer: "Two people prototype a machine-human interaction: the user talks to someone behind a curtain playing the machine. With a script or improv, they test breaking points of a current design or a brand-new idea. Observers write feedback."
+steps:
+  - icon: file-text
+    t: Prepare a script for the current design
+    d: The machine's replies and actions.
+  - icon: users
+    t: Split the roles
+    d: User, wizard behind the curtain, observers.
+  - icon: message-circle
+    t: Run the interaction
+    d: The wizard reacts only by the script.
+  - icon: eye
+    t: Observers take notes
+    d: Where did it get stuck?
+  - icon: check-check
+    t: Collect the feedback
+    d: What will we change?
+gets:
+  - Breaking points of the design
+  - Quick feedback before building
+when:
+  - You want to test a machine or interface
+  - You have a new idea not yet built
+prep:
+  - An interaction script
+  - A curtain or visual barrier
+mistakes:
+  - t: Going off script
+    d: React only by the script.
+  - t: No observers
+    d: Observers are needed.
+wrap: Ask observers to name three major problems.
+room:
+  inperson: A curtain or wall, a ready script and observers.
+  online: A video call with the wizard's camera off.

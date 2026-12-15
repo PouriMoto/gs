@@ -1,0 +1,31 @@
+order: 29
+stage: open
+mode: neutral
+icon: fish
+minutes:
+  - 40
+  - 45
+people:
+  - 10
+  - 40
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - inperson
+  - online
+materials:
+  - marker
+source: https://gamestorming.com/fishbowl/
+art:
+  - question
+  - inperson
+  - talk
+  - review
+  - review
+hero: talk
+sheet:
+  tpl: cols
+  n: 2
+status: ready

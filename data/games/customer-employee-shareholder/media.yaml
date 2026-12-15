@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/customer-employee-shareholder.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/customer-employee-shareholder/
+    w: 300
+    h: 258
+steps:
+  - src: step1.svg
+    alt: سه نقش را تقسیم کنید
+  - src: step2.svg
+    alt: پنج سال بعد را تصور کنید
+  - src: step3.svg
+    alt: آینده را بکشید
+  - src: step4.svg
+    alt: تصویرها را معرفی کنید
+  - src: step5.svg
+    alt: مضمون‌ها را پیدا کنید

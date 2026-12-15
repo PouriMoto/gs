@@ -1,0 +1,49 @@
+# توضیحات صفحهٔ قیمت‌ها. ستون‌های جدول = شناسهٔ پلن‌ها در plans.yaml؛ مقدار true/false یا متن {fa,en}.
+# قیمت‌ها و سقف‌ها نمونه‌اند؛ پرداخت پلن همراه اتاق آنلاین (نشست ۸) فعال می‌شود.
+fa:
+  lead: "همهٔ راهنماها، کاربرگ‌ها و دستورهای جلسه برای همه رایگان است. فقط اتاق آنلاین (برگزاری همزمان با تیم از راه دور) پلن دارد."
+  how_t: "چطور کار می‌کند؟"
+  how:
+    - { t: "بازی را انتخاب کنید", d: "از آرشیو بازی یا دستور جلسه، مناسب هدف و تعداد افراد." }
+    - { t: "اتاق بسازید", d: "یک لینک بگیرید و برای تیم بفرستید؛ شرکت‌کننده‌ها نیازی به ثبت‌نام ندارند." }
+    - { t: "اجرا و ذخیره", d: "گام‌ها و تایمر همگام جلو می‌رود و نتیجه برای مرور بعدی ذخیره می‌شود." }
+  cmp_t: "مقایسهٔ پلن‌ها"
+  feat: "امکانات"
+  faq_t: "سؤال‌های متداول"
+  note_t: "اگر فقط حضوری کار می‌کنید"
+  note: "راهنمای کامل و کاربرگ A4/A3 همیشه رایگان است؛ برای جلسهٔ حضوری به هیچ پلنی نیاز ندارید."
+  cta_free: "شروع رایگان"
+  cta_paid: "ورود و انتخاب"
+en:
+  lead: "All guides, worksheets and meeting agendas are free. Only the online room (running a session live with a remote team) has plans."
+  how_t: "How it works"
+  how:
+    - { t: "Pick a game", d: "From the game archive or an agenda, matching your goal and group size." }
+    - { t: "Create a room", d: "Get a link and send it to your team; participants do not need an account." }
+    - { t: "Run and save", d: "Steps and a synced timer move on, and the result is saved for later review." }
+  cmp_t: "Compare plans"
+  feat: "Features"
+  faq_t: "Frequently asked questions"
+  note_t: "If you only work in person"
+  note: "Full guides and A4/A3 worksheets are always free; you need no plan for in-person sessions."
+  cta_free: "Start free"
+  cta_paid: "Sign in and choose"
+rows:
+  - { fa: "همهٔ راهنماها و دستورهای جلسه", en: "All guides and agendas", free: true, session: true, monthly: true }
+  - { fa: "کاربرگ A4 و A3 برای چاپ", en: "A4 and A3 printable worksheets", free: true, session: true, monthly: true }
+  - { fa: "تعداد جلسهٔ آنلاین", en: "Online sessions", free: { fa: "۱ در ماه", en: "1 per month" }, session: { fa: "هر جلسه جداگانه", en: "Per session" }, monthly: { fa: "نامحدود", en: "Unlimited" } }
+  - { fa: "شرکت‌کننده بدون ثبت‌نام", en: "Guests without sign-up", free: true, session: true, monthly: true }
+  - { fa: "ذخیرهٔ نتیجهٔ جلسه", en: "Saved session results", free: false, session: true, monthly: true }
+  - { fa: "تاریخچه و پروفایل", en: "History and profile", free: false, session: false, monthly: true }
+  - { fa: "پشتیبانی با اولویت", en: "Priority support", free: false, session: false, monthly: true }
+faq:
+  - fa: { q: "آیا برای جلسهٔ حضوری باید پرداخت کنم؟", a: "نه. راهنمای بازی‌ها، کاربرگ‌ها و دستورهای جلسه رایگان‌اند؛ فقط اتاق آنلاین پلن دارد." }
+    en: { q: "Do I pay for in-person sessions?", a: "No. Guides, worksheets and agendas are free; only the online room has plans." }
+  - fa: { q: "شرکت‌کننده‌ها هم باید پرداخت کنند؟", a: "خیر. فقط میزبان پلن می‌گیرد؛ شرکت‌کننده‌ها با لینک اتاق و بدون ثبت‌نام وارد می‌شوند." }
+    en: { q: "Do participants pay too?", a: "No. Only the host needs a plan; participants join with the room link and no account." }
+  - fa: { q: "فرق تک‌جلسه و اشتراک ماهانه چیست؟", a: "تک‌جلسه برای وقتی است که گاهی جلسهٔ آنلاین دارید. اگر ماهی چند جلسه دارید، اشتراک ماهانه ارزان‌تر تمام می‌شود." }
+    en: { q: "Pay per session or monthly?", a: "Per session suits occasional online meetings. With several sessions a month, the monthly plan costs less." }
+  - fa: { q: "پرداخت چگونه است؟", a: "پرداخت آنلاین از درگاه بانکی (زرین‌پال) انجام می‌شود و پس از آن پلن به حساب شما اضافه می‌شود." }
+    en: { q: "How do I pay?", a: "Online through the bank gateway (Zarinpal); the plan is added to your account afterwards." }
+  - fa: { q: "اتاق آنلاین کی فعال می‌شود؟", a: "اتاق آنلاین و پرداخت پلن‌ها در نسخهٔ کامل (سرور) فعال می‌شود؛ تا آن زمان همهٔ محتوای راهنما در سایت رایگان است." }
+    en: { q: "When does the online room open?", a: "The online room and plan payment are enabled in the full (server) version; until then all guide content is free." }

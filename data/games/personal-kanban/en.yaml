@@ -1,0 +1,45 @@
+title: Personal Kanban
+subtitle: Organize your work in four columns
+answer: "Personal Kanban is a tool for organizing work and being more productive. You split a board into four columns: backlog, ready, doing and done. Tasks on sticky notes move from left to right, keeping focus on a few important tasks."
+steps:
+  - icon: columns-4
+    t: Build four columns
+    d: Backlog, ready, doing, done.
+  - icon: sticky-note
+    t: Write all tasks in the first column
+    d: One task per note.
+  - icon: arrow-up
+    t: Move the most important to "Ready"
+    d: From most to least important.
+  - icon: play
+    t: Start one to three tasks
+    d: In "Doing".
+  - icon: check-check
+    t: Move finished tasks
+    d: To "Done".
+gets:
+  - A clear view of your tasks
+  - Focus on a few important tasks
+when:
+  - Your tasks are many and scattered
+  - You want to raise personal productivity
+prep:
+  - A board or paper and sticky notes
+  - Ten to fifteen minutes
+mistakes:
+  - t: Too many tasks in progress
+    d: No more than three.
+  - t: No review
+    d: Look at the board daily.
+wrap: Set the top three tasks for tomorrow.
+room:
+  inperson: A board, sticky notes and markers.
+  online: A shared kanban board.
+print:
+  hint: "Name: ......"
+  z1: Backlog
+  z2: Ready
+  z3: Doing
+  z4: Done
+  title: Personal Kanban
+  footer: Collab Games Lab · inspired by gamestorming.com

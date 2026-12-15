@@ -1,0 +1,23 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/06/WholeProductPic1.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/whole-product-game/
+    w: 282
+    h: 263
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/06/WholeProductPicExample2.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/whole-product-game/
+    w: 300
+    h: 244
+steps:
+  - src: step1.svg
+    alt: محصول اصلی را بنویسید
+  - src: step2.svg
+    alt: چهار لایه بسازید
+  - src: step3.svg
+    alt: برای هر لایه ایده بنویسید
+  - src: step4.svg
+    alt: فرصت‌های تمایز را علامت بزنید
+  - src: step5.svg
+    alt: اولویت‌ها را انتخاب کنید

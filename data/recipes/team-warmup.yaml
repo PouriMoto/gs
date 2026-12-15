@@ -1,0 +1,10 @@
+icon: door-open
+goal: open
+order: 3
+people: [4, 20]
+fa: { title: "گرم‌کردن تیم تازه", summary: "در ۵۵ دقیقه آشنا شوید و قواعد کار مشترک را بنویسید." }
+en: { title: "Warm up a new team", summary: "Meet each other and write shared working rules in 55 minutes." }
+steps:
+  - { game: ice-breaker, min: 10 }
+  - { game: fof, min: 20 }
+  - { game: code-of-conduct, min: 25, note: { fa: "قواعد را روی دیوار بنویسید و همه امضا کنند.", en: "Write the rules on the wall; everyone signs." } }

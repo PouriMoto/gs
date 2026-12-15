@@ -1,0 +1,40 @@
+title: Visual Agenda
+subtitle: Draw the meeting agenda on one large visible sheet
+answer: A typed agenda on paper usually gets two seconds of attention. A visual agenda with pictures and color shows time and order on the wall, and people linger over it. It suits important, cross-discipline meetings.
+steps:
+  - icon: help-circle
+    t: Write the meeting goal
+    d: One sentence at the top.
+  - icon: map
+    t: Draw the meeting path
+    d: The steps and their order.
+  - icon: clock
+    t: Write each step's time
+    d: Beside each step's picture.
+  - icon: palette
+    t: Add color and icons
+    d: One color per step.
+  - icon: presentation
+    t: Introduce the agenda
+    d: Read it to participants.
+faq:
+  - q: How long to allow?
+    a: About ten to twenty minutes to build.
+gets:
+  - Quicker grasp of the meeting plan
+  - Shared alignment across teams
+when:
+  - An important or multi-part meeting
+  - Participants come from different units
+prep:
+  - A large sheet and colored markers
+  - The meeting goal and steps
+mistakes:
+  - t: Turning it into text
+    d: Use images and few words.
+  - t: Forgotten timing
+    d: Write each step's time.
+wrap: Before starting, each person restates the goal in one sentence.
+room:
+  inperson: A large sheet, colored markers and a wall.
+  online: A shared board with colored steps.

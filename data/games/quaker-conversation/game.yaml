@@ -1,0 +1,27 @@
+order: 49
+stage: open
+mode: neutral
+icon: message-circle
+minutes:
+  - 20
+  - 45
+people:
+  - 5
+  - 20
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials: []
+source: https://gamestorming.com/knowledge-game-quaker-conversation/
+art:
+  - question
+  - talk
+  - person
+  - talk
+  - review
+hero: person
+status: ready

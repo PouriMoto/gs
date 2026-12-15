@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (timeline) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: timeline
+n: 5
+fa:
+  title: نقشه تاریخچه
+  hint: لحظه‌ها و معیارهایی که سازمان را ساخته‌اند ببینید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: یک خط زمانی بلند بکشید
+  z2: بازه‌ها را انتخاب کنید
+  z3: رویدادها را بنویسند
+  z4: روی خط زمانی بچسبانند
+  z5: گفت‌وگو کنید
+en:
+  title: History Map
+  hint: See the moments and metrics that shaped your organization
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Draw a long timeline
+  z2: Choose the windows
+  z3: Write the events
+  z4: Post them on the timeline
+  z5: Discuss

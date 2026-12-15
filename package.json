@@ -1,0 +1,47 @@
+{
+  "name": "gs-fa",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "check": "node scripts/check-data.mjs",
+    "build": "astro build",
+    "preview": "astro preview",
+    "inbox": "node --no-warnings scripts/inbox.mjs",
+    "build:gh": "cross-env BASE_PATH=/https://github.com/PouriMoto/gs/ SITE_URL=http://localhost:4321 astro build",
+    "preview:gh": "astro preview",
+    "build:demo": "cross-env PUBLIC_MODE=demo astro build",
+    "build:vps": "npm run vps:catalog && cross-env PUBLIC_MODE=full astro build",
+    "crawl": "node scripts/crawl-gamestorming.mjs",
+    "db": "node scripts/build-db.mjs",
+    "check:img": "node --no-warnings scripts/check-img.mjs",
+    "sheets": "node --no-warnings scripts/gen-sheets.mjs",
+    "faq": "node --no-warnings scripts/gen-faq.mjs",
+    "steps": "node --no-warnings scripts/gen-steps.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "test": "npm run check && npm run build:demo && npm run check:links",
+    "check:copy": "node --no-warnings scripts/check-copy.mjs",
+    "bundle": "node scripts/import-bundle.mjs",
+    "a1": "node scripts/gen-a1-products.mjs",
+    "mini": "node scripts/mini.mjs",
+    "img": "node --no-warnings scripts/build-images.mjs",
+    "rank": "node --no-warnings scripts/rank-games.mjs",
+    "vps:catalog": "node --no-warnings scripts/vps-catalog.mjs",
+    "audit": "node --no-warnings scripts/audit.mjs",
+    "migrate:media": "node --no-warnings scripts/migrate-media.mjs"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource/vazirmatn": "^5.3.0",
+    "astro": "^7.4.14",
+    "lucide-static": "^1.87.0",
+    "marked": "^18.4.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0",
+    "cross-env": "^10.1.0"
+  }
+}

@@ -1,0 +1,27 @@
+# سؤال‌های رایج (۴ تا ۶). آزادانه ویرایش کن؛ دوباره بازنویسی نمی‌شود.
+fa:
+  - q: متغیرها را می‌شود عوض کرد؟
+    a: بله؛ بسته به شرایط می‌توان متغیر اضافه یا تغییر داد.
+  - q: چقدر عمیق؟
+    a: سی دقیقه تا یک ساعت، بسته به عمق تحلیل.
+  - q: این بازی را آنلاین هم می‌شود اجرا کرد؟
+    a: بله. بوم مشترک با ماتریس و برگه‌های جابه‌جاشدنی. گام‌ها همان گام‌های حضوری‌اند؛ فقط به‌جای دیوار و استیکی‌نوت از بوم مشترک استفاده می‌کنید. برای تیم‌های پراکنده، دوربین‌ها را روشن و یک نفر را مسئول زمان‌سنج کنید.
+  - q: چند نفر برای این بازی مناسب‌اند؟
+    a: معمولاً ۳ تا ۱۲ نفر مناسب است. اگر گروه بزرگ‌تر است، آن را به زیرگروه‌های کوچک‌تر تقسیم کنید و نتیجهٔ هر گروه را در پایان با بقیه به اشتراک بگذارید. اگر کمتر از ۳ نفرید، بازی هنوز قابل اجراست، اما تنوع نظرها کمتر می‌شود.
+  - q: این بازی چقدر طول می‌کشد؟
+    a: حدود ۳۰ تا ۶۰ دقیقه. زمان واقعی به تعداد نفرات و عمق بحث بستگی دارد. برای اولین اجرا زمان بیشتری در نظر بگیرید و برای هر گام یک زمان‌سنج بگذارید تا بحث کش نیاید.
+  - q: چه لوازمی لازم دارم؟
+    a: استیکی‌نوت، ماژیک. کاربرگ چاپی A4 و A3 این بازی را می‌توانید رایگان از همین سایت بگیرید؛ برای دیوار بزرگ، نسخهٔ A1 چاپ‌شده در فروشگاه هست. ماتریس روی دیوار و استیکی‌نوت؛ کاربرگ ماتریس.
+en:
+  - q: Can the variables be changed?
+    a: Yes; depending on circumstances you may add or change variables.
+  - q: How deep should it go?
+    a: Thirty minutes to an hour, depending on the depth of analysis.
+  - q: Can this game be run online?
+    a: Yes. A shared board with the matrix and movable notes. The steps are the same as in person; you simply use a shared board instead of a wall and sticky notes. For distributed teams, keep cameras on and give one person the timer.
+  - q: How many people is it for?
+    a: Usually 3 to 12 people. For a larger group, split into smaller subgroups and share each subgroup's result at the end. With fewer than 3 people it still works, but you get less variety of views.
+  - q: How long does it take?
+    a: About 30 to 60 minutes. The real time depends on group size and how deep the discussion goes. Allow extra time for a first run and put a timer on each step so it does not drag.
+  - q: What supplies do I need?
+    a: Sticky notes, Markers. You can get the A4 and A3 worksheet for free on this site; a printed A1 version is available in the shop for a big wall. A matrix on the wall and sticky notes; the matrix sheet.

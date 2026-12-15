@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2017/08/Heros-Journey-Agenda-PNG.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/heros-journey-agenda/
+    w: 980
+    h: 606
+steps:
+  - src: step1.svg
+    alt: داستانی آشنا انتخاب کنید
+  - src: step2.svg
+    alt: دایرهٔ بزرگی بکشید
+  - src: step3.svg
+    alt: مراحل جلسه را روی دایره بگذارید
+  - src: step4.svg
+    alt: داستان را روایت کنید
+  - src: step5.svg
+    alt: از گروه تأیید بگیرید

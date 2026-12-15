@@ -1,0 +1,53 @@
+title: Post-Up
+subtitle: Generate ideas silently on sticky notes
+answer: "Post-Up is the simplest way to generate ideas: write a question on the board and everyone silently writes ideas on separate notes. Silence lets each person think without interruption, and separate notes can be moved and sorted later."
+steps:
+  - icon: help-circle
+    t: Write the question on the board
+    d: For example, What could this product be used for?
+  - icon: pencil
+    t: Write silently
+    d: One idea per note; set a time limit.
+    tip: One idea per note means everything can be rearranged later.
+  - icon: layout-dashboard
+    t: Post the notes
+    d: Each person sticks their notes on the board.
+  - icon: megaphone
+    t: Present them quickly
+    d: Each person reads their ideas briefly.
+  - icon: sticky-note
+    t: Add sparked ideas
+    d: After everyone presents, new notes may go up too.
+faq:
+  - q: What is FOG?
+    a: Mark each note F (fact), O (opinion) or G (guess) to make decisions clearer.
+  - q: What comes next?
+    a: Cluster the ideas with an Affinity Map or prioritize with Forced Ranking.
+gets:
+  - Many ideas in little time
+  - Participation from everyone, even quiet people
+  - Raw material for sorting and prioritizing
+when:
+  - You must start a discussion with varied ideas
+  - The group is large
+  - You do not want a few voices to dominate
+prep:
+  - Write a clear, open question
+  - Sticky notes and markers for everyone
+  - Enough board or wall space
+mistakes:
+  - t: Several ideas on one note
+    d: One idea per note, or moving them gets hard.
+  - t: Talking while writing
+    d: Keep silence until time is up.
+  - t: A closed question
+    d: Ask something that invites varied answers.
+wrap: Photograph the board and decide whether the next step is clustering or ranking.
+room:
+  inperson: A board or wall, sticky notes and markers; the free-form sheet suits small groups.
+  online: A shared board where each person writes ideas on separate notes everyone can see.
+print:
+  title: Post-Up
+  hint: "Question: ...... ; one idea per note."
+  z1: Our ideas
+  footer: Collab Games Lab · inspired by gamestorming.com

@@ -1,0 +1,33 @@
+order: 102
+stage: plan
+mode: converge
+icon: map
+minutes:
+  - 30
+  - 120
+people:
+  - 1
+  - 10
+inputs:
+  - concept
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/graphic-gameplan/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: flow
+  n: 5
+status: ready

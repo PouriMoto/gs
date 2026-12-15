@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/12/argument-map-co2-cut-out-590.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/argument-map/
+    w: 590
+    h: 385
+steps:
+  - src: step1.svg
+    alt: پرسش اصلی را وسط بنویسید
+  - src: step2.svg
+    alt: موضع‌ها را اضافه کنید
+  - src: step3.svg
+    alt: دلایل را زیر هر موضع بنویسید
+  - src: step4.svg
+    alt: ایراد‌ها و پاسخ‌ها را وصل کنید
+  - src: step5.svg
+    alt: نقشه را مرور کنید

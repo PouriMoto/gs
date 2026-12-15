@@ -1,0 +1,45 @@
+title: Understanding Chain
+subtitle: Shift from "tell everything" to audience focus
+answer: "With a lot to say, we are tempted to explain everything at once and fail. In this game the group shifts from content to audience and draws a linear structure for communication. It needs two things: a breakdown of audiences and a set of their questions."
+steps:
+  - icon: users
+    t: Break down the audiences
+    d: Meaningful groups.
+  - icon: help-circle
+    t: Write each audience's questions
+    d: What do they want to know?
+  - icon: arrow-right
+    t: Chain the questions in order
+    d: Each link connects to the next.
+  - icon: pencil
+    t: Write each link's message
+    d: Short and clear.
+  - icon: check-check
+    t: Review the structure
+    d: Is the line of understanding complete?
+gets:
+  - A clear structure for communication
+  - Messages that follow the audience
+when:
+  - You must reach several audiences
+  - Your message is heavy and scattered
+prep:
+  - A list of audiences
+  - Sticky notes
+mistakes:
+  - t: Starting from content
+    d: Start from the audience.
+  - t: A missing link
+    d: Review the order again.
+wrap: Read the chain once with a sample audience member.
+room:
+  inperson: Sticky notes, a wall and markers.
+  online: A board with consecutive links.
+print:
+  hint: "Audience: ......"
+  z1: First question
+  z2: Second question
+  z3: Third question
+  z4: Final message
+  title: Understanding Chain
+  footer: Collab Games Lab · inspired by gamestorming.com

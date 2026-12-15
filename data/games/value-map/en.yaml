@@ -1,0 +1,40 @@
+title: Value Map
+subtitle: See which features participants value most
+answer: Value Map builds a visual matrix showing which features of a product, service or site people value. Participants choose a limited number of features from a larger set, and the choices are plotted on a matrix; features picked more often light up brighter.
+steps:
+  - icon: layout-grid
+    t: Write and group the features
+    d: One feature per card.
+  - icon: eye
+    t: Show the cards to participants
+    d: Briefly explain each one.
+  - icon: mouse-pointer-click
+    t: Each person picks a third
+    d: A one-to-three ratio forces choices.
+  - icon: grid-3x3
+    t: Plot the choices on the matrix
+    d: Often-picked ones glow brighter.
+  - icon: messages-square
+    t: Interpret the patterns
+    d: Which features are rarely picked?
+faq:
+  - q: How many features to choose?
+    a: About a third of all cards.
+gets:
+  - A clear map of audience priorities
+  - A basis for deciding on features
+when:
+  - You want to prioritize product features
+  - You need user or customer opinion
+prep:
+  - Feature cards and a table of groups
+  - Dots or markers for choosing
+mistakes:
+  - t: Biased explanations
+    d: Introduce each feature neutrally.
+  - t: Too many cards
+    d: Keep the list short.
+wrap: Write the three most chosen features as priorities.
+room:
+  inperson: Cards, a large table and dots.
+  online: Selectable cards and an automatic matrix.

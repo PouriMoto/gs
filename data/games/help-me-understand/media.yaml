@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/Help-Me-Understand.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/help-me-understand/
+    w: 300
+    h: 237
+steps:
+  - src: step1.svg
+    alt: موضوع تغییر را معرفی کنید
+  - src: step2.svg
+    alt: هر نفر پرسش بنویسد
+  - src: step3.svg
+    alt: پرسش‌های مشابه را دسته کنید
+  - src: step4.svg
+    alt: رهبری پاسخ دهد
+  - src: step5.svg
+    alt: پرسش‌های بی‌پاسخ را ثبت کنید

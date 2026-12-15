@@ -1,0 +1,60 @@
+title: Empathy Map
+subtitle: See through your customer's eyes
+answer: "An empathy map helps a team understand one specific person (a customer, user or partner) in one situation. The team draws a profile and fills six areas: what the person sees, hears, says and does, thinks and feels, plus pains and gains. Empty areas show what you do not know yet."
+steps:
+  - icon: user-round
+    t: Draw a profile
+    d: Sketch a head; write a name and a role.
+    tip: Keep one real person in mind.
+  - icon: search
+    t: Pick a question
+    d: "For example: why should I buy this?"
+  - icon: layout-grid
+    t: Make six areas
+    d: "Sees, hears, says and does, thinks and feels; below: pains and gains."
+  - icon: pen-line
+    t: Step into their shoes
+    d: Write concrete experiences, not vague guesses.
+    tip: Write sentences the way the person would say them.
+  - icon: users
+    t: Review with others
+    d: Empty areas mean you need questions or research.
+faq:
+  - q: How long does it take?
+    a: With a good understanding of the person, a rough map takes about 20 minutes.
+  - q: What if we barely know the person?
+    a: "It still helps: empty areas reveal what you do not know."
+gets:
+  - A concrete understanding of one specific person
+  - A list of what you do not know and must ask
+  - A shared team language about the customer
+when:
+  - You want to start design from the user's view
+  - The team has different guesses about the customer
+  - Before building something new
+prep:
+  - Choose a real person or a sample persona
+  - Write one specific question or situation
+  - Print the worksheet or draw the board
+mistakes:
+  - t: Writing generalities
+    d: '"They want quality" is weak; write what they would actually say.'
+  - t: Filling everything with guesses
+    d: Leave gaps empty; they are your next research map.
+  - t: Several people in one map
+    d: Make a separate map for each person.
+wrap: List the empty areas and write one question for each; those questions are your next research steps.
+room:
+  inperson: A big wall or table, sticky notes and markers. The printed worksheet has the profile and areas ready.
+  online: A shared board with six areas; each person adds notes to them.
+print:
+  title: Empathy Map
+  hint: See the world through this person's eyes.
+  center: Who is this person?
+  z_think: Thinks and feels
+  z_see: Sees
+  z_hear: Hears
+  z_say: Says and does
+  z_pain: Pains and fears
+  z_gain: Wants and gains
+  footer: Collab Games Lab · inspired by gamestorming.com

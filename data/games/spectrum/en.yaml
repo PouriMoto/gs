@@ -1,0 +1,52 @@
+title: Spectrum Mapping
+subtitle: See the diversity of views on one spectrum
+answer: Spectrum mapping reveals the diversity of perspectives and options on a topic and lays them out along a spectrum. People can offer views without having to state or own them aloud. It surfaces information that shapes attitudes and behavior but is otherwise invisible.
+steps:
+  - icon: list
+    t: Write the topics on notes
+    d: One topic per sticky note.
+  - icon: layout-dashboard
+    t: Post a topic mid-wall
+    d: Others' columns follow later.
+  - icon: sticky-note
+    t: Write views silently
+    d: Each person may write any number of options or preferences.
+  - icon: move-horizontal
+    t: Post notes in a horizontal line
+    d: Relationships do not matter yet.
+  - icon: sliders-horizontal
+    t: Sort them together along the spectrum
+    d: Similar ones side by side; outliers stand alone and define the ends.
+faq:
+  - q: What if a view is missing?
+    a: Add it and re-sort.
+  - q: What do we get?
+    a: We learn how many hold each view and which way the group leans.
+gets:
+  - A map of the group's views
+  - The group's overall tendency
+  - Hidden information about preferences
+when:
+  - You want to know the group's views
+  - People hesitate to speak openly
+  - A multi-sided debate
+prep:
+  - A list of topics on sticky notes
+  - A big wall
+  - Markers
+mistakes:
+  - t: Attributing notes to people
+    d: Anonymity raises freedom of expression.
+  - t: Forgetting minority views
+    d: Outliers often mark the boundaries.
+wrap: Describe the group's lean aloud and ask whether they are comfortable with it.
+room:
+  inperson: A big wall and sticky notes; the spectrum sheet for small groups.
+  online: A shared board with a horizontal line and anonymous notes.
+print:
+  title: Spectrum Mapping
+  hint: "Topic: ...... ; lay views along the line."
+  z1: One end
+  z2: Other end
+  z3: Views
+  footer: Collab Games Lab · inspired by gamestorming.com

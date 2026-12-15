@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm6.static.flickr.com/5163/5246602147_431b940cdb.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/5246602147/
+    w: 500
+    h: 380
+    alt: NapkinBack
+steps:
+  - src: step1.svg
+    alt: پرسش تحریک‌کننده بدهید
+  - src: step2.svg
+    alt: گروه‌های سه‌نفره بسازید
+  - src: step3.svg
+    alt: پاسخ را روی دستمال بنویسید
+  - src: step4.svg
+    alt: دستمال‌ها را در معرض دید بگذارید
+  - src: step5.svg
+    alt: پاسخ‌های برتر را انتخاب کنید

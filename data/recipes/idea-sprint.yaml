@@ -1,0 +1,10 @@
+icon: lightbulb
+goal: ideate
+order: 3
+people: [4, 10]
+fa: { title: اسپرینت ایده, summary: "ایده‌های غیرمعمول بسازید، دسته‌بندی کنید و یکی را برای ادامه انتخاب کنید." }
+en: { title: Idea sprint, summary: "Create unusual ideas, group them and pick one to continue." }
+steps:
+  - { game: bodystorm,  min: 20 }
+  - { game: affinity,   min: 25 }
+  - { game: dot-voting, min: 15 }

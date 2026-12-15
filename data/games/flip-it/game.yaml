@@ -1,0 +1,33 @@
+order: 86
+stage: ideate
+mode: diverge
+icon: refresh-cw
+minutes:
+  - 30
+  - 60
+people:
+  - 5
+  - 20
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/flip-it/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 2
+status: ready

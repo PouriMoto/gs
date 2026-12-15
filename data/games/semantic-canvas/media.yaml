@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/10/Example-Semantic-Environment-1024x997.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/choose-your-words-wisely/
+    w: 980
+    h: 954
+    alt: A completed Semantic Environment Canvas
+steps:
+  - src: step1.svg
+    alt: زمینهٔ کار را مشخص کنید
+  - src: step2.svg
+    alt: واژه‌های رایج را فهرست کنید
+  - src: step3.svg
+    alt: قواعد و قدرت را بنویسید
+  - src: step4.svg
+    alt: اثر زبان را ببینید
+  - src: step5.svg
+    alt: تغییر واژه‌ها را انتخاب کنید

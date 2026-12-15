@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/post-the-path.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/post-the-path/
+    w: 300
+    h: 239
+steps:
+  - src: step1.svg
+    alt: فرایند را معرفی کنید
+  - src: step2.svg
+    alt: هر نفر گام‌ها را بنویسد
+  - src: step3.svg
+    alt: گام‌ها را به ترتیب بچسبانید
+  - src: step4.svg
+    alt: اختلاف‌ها را علامت بزنید
+  - src: step5.svg
+    alt: درباره نقاط ابهام گفت‌وگو کنید

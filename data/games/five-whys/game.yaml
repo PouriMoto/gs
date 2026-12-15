@@ -1,0 +1,32 @@
+order: 21
+stage: understand
+mode: diverge
+icon: help-circle
+minutes:
+  - 20
+  - 40
+people:
+  - 5
+  - 10
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/the-5-whys/
+art:
+  - question
+  - fill
+  - talk
+  - wall
+  - review
+hero: question
+sheet:
+  tpl: flow
+  n: 5
+status: ready

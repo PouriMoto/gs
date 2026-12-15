@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (frames) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: frames
+n: 5
+fa:
+  title: پرنده‌های خط‌خطی
+  hint: نشان دهید برای تصویر کردن، کم‌ترین نقاشی کافی است
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: هر نفر چند خط‌خط بکشد
+  z2: به هر خط‌خط چشم و منقار بدهید
+  z3: نتیجه را به دیگران نشان دهید
+  z4: دربارهٔ آنچه دیدید حرف بزنید
+  z5: ایده را به کارتان وصل کنید
+en:
+  title: Squiggle Birds
+  hint: Show how little drawing is needed to picture something
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Everyone makes a few squiggles
+  z2: Add eyes and a beak to each
+  z3: Show the results to others
+  z4: Talk about what you saw
+  z5: Link the idea to your work

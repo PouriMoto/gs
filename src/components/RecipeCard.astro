@@ -1,0 +1,10 @@
+---
+import Icon from './Icon.astro';
+import { href, L, ui, stages, recipeMin } from '../lib/data.mjs';
+const { r, lang } = Astro.props, u = ui(lang), t = L(r, lang), s = stages().find(x => x.id === r.goal);
+const q = [r.fa.title, r.en.title, r.fa.summary, r.en.summary].join(' ').toLowerCase();
+---
+<a class="card" style={`--c:${s.c}`} href={href(`${lang}/recipes/${r.id}/`)} data-s={r.goal} data-q={q}>
+  <div class="pic"><Icon name={r.icon} size={44} /></div><h3>{t.title}</h3><p>{t.summary}</p>
+  <small><Icon name="clock" size={14} /> {recipeMin(r)} {u.min} · <Icon name="gamepad-2" size={14} /> {r.steps.length} {u.steps_n}</small>
+</a>

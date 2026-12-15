@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 3
+fa:
+  title: پیش‌کالبدشکافی
+  hint: تصور کنید پروژه شکست خورده؛ چرا؟
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: چه چیزی خراب می‌شود؟
+  z2: مهم‌ترین خطرها
+  z3: اقدام پیشگیرانه
+en:
+  title: Pre-Mortem
+  hint: Imagine the project has failed; why?
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: What will go wrong?
+  z2: Top risks
+  z3: Preventive action

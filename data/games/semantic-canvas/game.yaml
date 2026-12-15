@@ -1,0 +1,30 @@
+order: 123
+stage: understand
+mode: diverge
+icon: languages
+minutes:
+  - 60
+  - 90
+people:
+  - 4
+  - 15
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/choose-your-words-wisely/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

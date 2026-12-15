@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: موضوع را روشن کنید
+  - src: step2.svg
+    alt: سه ستون بکشید
+  - src: step3.svg
+    alt: هر نفر جداگانه بنویسد
+  - src: step4.svg
+    alt: توقف و ادامه را هم بنویسد
+  - src: step5.svg
+    alt: نتایج را به اشتراک بگذارید

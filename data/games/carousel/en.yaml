@@ -1,0 +1,37 @@
+title: Carousel
+subtitle: Gather facts and opinions across several sheets
+answer: To gather facts and opinions on different aspects of an issue, five to ten sheets go up on the wall, each with a powerful, impersonal question. Groups rotate and write on every sheet so everyone contributes from every angle.
+steps:
+  - icon: clipboard-list
+    t: Post the sheets
+    d: One question per sheet.
+  - icon: help-circle
+    t: Write impersonal questions
+    d: What, when and how.
+  - icon: rotate-cw
+    t: Groups rotate
+    d: A few minutes per sheet.
+  - icon: pencil
+    t: Add to each sheet
+    d: Read earlier ideas first.
+  - icon: layout-grid
+    t: Review and cluster results
+    d: One theme per sheet.
+gets:
+  - An all-round view of the issue
+  - Everyone shares in the conversation
+when:
+  - The group is large and the topic multi-sided
+  - You want everyone to contribute
+prep:
+  - Large sheets and markers
+  - Prepared questions
+mistakes:
+  - t: Personal questions
+    d: Keep questions impersonal.
+  - t: Large groups on one sheet
+    d: Keep groups small.
+wrap: Read the key theme from each sheet.
+room:
+  inperson: Large sheets on the wall and markers.
+  online: A shared board with several areas and rotating groups.

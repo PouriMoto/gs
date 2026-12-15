@@ -1,0 +1,24 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_606.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/350/
+    w: 430
+    h: 444
+  - src: https://i0.wp.com/farm4.static.flickr.com/3035/2368163332_ca0a49c64f.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/2368163332/
+    w: 500
+    h: 349
+    alt: Geneva workshop
+steps:
+  - src: step1.svg
+    alt: فهرست رتبه‌بندی‌نشده را بنویسید
+  - src: step2.svg
+    alt: معیار را روشن کنید
+  - src: step3.svg
+    alt: جدول گزینه و معیار بسازید
+  - src: step4.svg
+    alt: هر نفر عدد بدهد
+  - src: step5.svg
+    alt: جمع بزنید و بحث کنید

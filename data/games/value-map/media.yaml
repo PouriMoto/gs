@@ -1,0 +1,34 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm1.static.flickr.com/80/275703547_a47d4874fe.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/275703547/
+    w: 500
+    h: 375
+    alt: Index cards
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/06/Screen-shot-2010-06-20-at-14.14.58.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/value-map/
+    w: 444
+    h: 384
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/06/Screen-shot-2010-06-20-at-14.14.13.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/value-map/
+    w: 445
+    h: 370
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/06/Screen-shot-2010-06-20-at-14.14.45.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/value-map/
+    w: 442
+    h: 365
+steps:
+  - src: step1.svg
+    alt: ویژگی‌ها را بنویسید و گروه کنید
+  - src: step2.svg
+    alt: کارت‌ها را به افراد نشان دهید
+  - src: step3.svg
+    alt: هر نفر یک‌سوم را انتخاب کند
+  - src: step4.svg
+    alt: انتخاب‌ها را روی ماتریس بنشانید
+  - src: step5.svg
+    alt: الگوها را تفسیر کنید

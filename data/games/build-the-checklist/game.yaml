@@ -1,0 +1,32 @@
+order: 78
+stage: plan
+mode: converge
+icon: list-checks
+minutes:
+  - 30
+  - 60
+people:
+  - 3
+  - 12
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/build-the-checklist/
+art:
+  - question
+  - fill
+  - rank
+  - talk
+  - review
+hero: rank
+sheet:
+  tpl: list
+  n: 8
+status: ready

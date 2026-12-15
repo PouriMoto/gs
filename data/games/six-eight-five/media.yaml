@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/05/6-8-5s-edited.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/6-8-5s/
+    w: 500
+    h: 514
+steps:
+  - src: step1.svg
+    alt: برگه‌ها را شبکه‌بندی کنید
+  - src: step2.svg
+    alt: برگه‌ها را بدهید
+  - src: step3.svg
+    alt: هدف جلسه را یادآوری کنید
+  - src: step4.svg
+    alt: پنج دقیقه ایده بکشید
+  - src: step5.svg
+    alt: نتایج را مرور و دور بعد را تکرار کنید

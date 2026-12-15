@@ -1,0 +1,30 @@
+order: 120
+stage: understand
+mode: converge
+icon: gauge
+minutes:
+  - 60
+  - 90
+people:
+  - 4
+  - 12
+inputs:
+  - insights
+outputs:
+  - clusters
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/manage-what-you-measure/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+status: ready

@@ -1,0 +1,16 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm5.static.flickr.com/4127/5172059225_58ee2783e5.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/5172059225/
+steps:
+  - src: step1.svg
+    alt: هدف را به پرسش تبدیل کنید
+  - src: step2.svg
+    alt: هر نفر جداگانه ایده بنویسد
+  - src: step3.svg
+    alt: ماتریس را بکشید
+  - src: step4.svg
+    alt: ایده‌ها را روی ماتریس بچسبانید
+  - src: step5.svg
+    alt: گفت‌وگو کنید و انتخاب کنید

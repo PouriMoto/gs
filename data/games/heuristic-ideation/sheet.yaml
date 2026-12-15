@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (funnel) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: funnel
+n: 5
+fa:
+  title: تکنیک ابتکاری ایده‌پردازی
+  hint: با ماتریس دو ویژگی، ایده‌های ترکیبی بسازید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: دو دستهٔ ویژگی را انتخاب کنید
+  z2: فهرست هر دسته را بنویسید
+  z3: هر خانه را ترکیب کنید
+  z4: خانه‌های جالب را برجسته کنید
+  z5: ایده‌های برتر را بحث کنید
+en:
+  title: Heuristic Ideation Technique
+  hint: Build combined ideas with a two-attribute matrix
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Pick two attribute categories
+  z2: List each category
+  z3: Combine every cell
+  z4: Highlight the interesting cells
+  z5: Discuss the best ideas

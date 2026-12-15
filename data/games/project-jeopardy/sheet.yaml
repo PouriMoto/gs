@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (grid) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: grid
+n: 1
+fa:
+  title: ژوپاردی پروژه
+  hint: "دسته‌ها: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: تابلو
+en:
+  title: Project Jeopardy
+  hint: "Categories: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Board

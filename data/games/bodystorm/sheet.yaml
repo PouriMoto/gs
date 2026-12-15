@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (flow) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: flow
+n: 3
+fa:
+  title: بدن‌طوفانی
+  hint: در هر مرحله یافته‌های مهم را بنویسید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: ۱. مشاهده
+  z2: ۲. امتحان کردن
+  z3: ۳. بازبینی
+en:
+  title: Bodystorming
+  hint: Write the important findings at each stage.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: 1. Observe
+  z2: 2. Try it out
+  z3: 3. Reflect

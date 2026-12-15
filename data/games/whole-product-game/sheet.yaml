@@ -1,0 +1,19 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 4
+fa:
+  title: بازی محصول کامل
+  hint: "محصول: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: اصلی
+  z2: مورد انتظار
+  z3: افزوده
+  z4: بالقوه
+en:
+  title: Whole Product Game
+  hint: "Product: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Core
+  z2: Expected
+  z3: Augmented
+  z4: Potential

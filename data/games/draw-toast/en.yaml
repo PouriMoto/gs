@@ -1,0 +1,49 @@
+title: Draw Toast
+subtitle: A short warm-up for visual thinking
+answer: You ask everyone to draw "how to make toast" on paper. A few minutes later they compare drawings. The exercise introduces visual thinking, working memory and mental models, and warms up the group while keeping it fun.
+steps:
+  - icon: pencil
+    t: Draw on paper or cards
+    d:
+      Topic: how to make toast
+  - icon: timer
+    t: Allow a few minutes
+    d: Everyone draws silently on their own.
+  - icon: users
+    t: Share the drawings
+    d: Look at similarities and differences.
+  - icon: messages-square
+    t: Share observations
+    d: Simple or complex? People in it? Technical?
+  - icon: lightbulb
+    t: Wrap up
+    d: All drawings are right; only their form differs.
+faq:
+  - q: What is it useful for?
+    a: To introduce visual thinking, working memory, mental models and systems thinking, and to warm up a group.
+gets:
+  - A lively, fun start
+  - A sense of how mental models differ
+  - Proof that every drawing is right
+when:
+  - You want to introduce visual thinking
+  - The group needs warming up
+  - Before a design workshop
+prep:
+  - Paper or cards
+  - Markers
+  - A few minutes
+mistakes:
+  - t: Judging the drawings
+    d: All are right; differences are valuable.
+  - t: Skipping discussion time
+    d: Talking about differences is the heart of the game.
+wrap: "Point out that drawings differ but share structure: usually three to seven elements joined by lines or arrows."
+room:
+  inperson: Paper and markers for everyone; the free-form sheet.
+  online: A shared board or paper on camera; show drawings in the room.
+print:
+  title: Draw Toast
+  hint: How do you make toast? Draw it.
+  z1: My drawing
+  footer: Collab Games Lab · inspired by gamestorming.com

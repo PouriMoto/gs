@@ -1,0 +1,6 @@
+---
+import { L, social } from '../lib/data.mjs';
+import { brands } from '../lib/brands.mjs';
+const { lang, labels = false } = Astro.props, list = social().filter(x => x.enabled && x.url);
+---
+{list.length > 0 && <ul class="soc">{list.map(x => <li><a href={x.url} rel="noopener me" target="_blank" aria-label={L(x, lang)}><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" set:html={brands[x.id] || '<circle cx="12" cy="12" r="9"/>'} />{labels && <span>{L(x, lang)}</span>}</a></li>)}</ul>}

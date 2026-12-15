@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/understanding-chain.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/understanding-chain/
+    w: 300
+    h: 252
+steps:
+  - src: step1.svg
+    alt: مخاطبان را دسته‌بندی کنید
+  - src: step2.svg
+    alt: پرسش‌های هر مخاطب را بنویسید
+  - src: step3.svg
+    alt: پرسش‌ها را به‌ترتیب زنجیر کنید
+  - src: step4.svg
+    alt: پیام هر حلقه را بنویسید
+  - src: step5.svg
+    alt: ساختار را مرور کنید

@@ -1,0 +1,42 @@
+title: Bring Your Own Dashboard
+subtitle: Co-create strategic metrics in a workshop
+answer: In the age of AI, every team must know whether it uses AI in its product or in its process, and which metrics show success. In a workshop the group co-creates its strategic metrics dashboard to guide AI capability.
+steps:
+  - icon: target
+    t: Write the strategic goal
+    d: What is AI for?
+  - icon: list
+    t: List possible metrics
+    d: One metric per note.
+  - icon: layout-dashboard
+    t: Design the dashboard
+    d: Each metric its place.
+  - icon: star
+    t: Choose the main metrics
+    d: Few and important.
+  - icon: check-check
+    t: Review the dashboard
+    d: Does it guide decisions?
+gets:
+  - A shared dashboard of strategic metrics
+  - Team alignment with the goal
+when:
+  - The team must build AI capability
+  - Strategic metrics are unclear
+prep:
+  - A large sheet and sticky notes
+  - A clear strategic goal
+mistakes:
+  - t: General metrics
+    d: Metrics must be measurable.
+  - t: A crowded dashboard
+    d: Keep to a few metrics.
+wrap: Write the three main metrics with owners.
+room:
+  inperson: A large sheet, sticky notes and markers.
+  online: A shared board with the dashboard layout.
+print:
+  hint: "Goal: ......"
+  z1: Dashboard
+  title: Bring Your Own Dashboard
+  footer: Collab Games Lab · inspired by gamestorming.com

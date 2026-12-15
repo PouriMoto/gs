@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (rows) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: rows
+n: 5
+fa:
+  title: ماستر‌مایند هواپیماکاغذی
+  hint: مشکل‌هایتان را روی هواپیماکاغذی بفرستید و راه‌حل بگیرید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: مشکلتان را بنویسید
+  z2: هواپیما بسازید و تزئین کنید
+  z3: همه هواپیماها را پرواز دهند
+  z4: هواپیمای دیگری را باز کنید
+  z5: چند دور هواپیما را رد کنید
+en:
+  title: Air Time Mastermind
+  hint: Send your problems flying on paper planes and collect solutions
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Write your problem
+  z2: Fold and decorate the plane
+  z3: Everyone launches the planes
+  z4: Open someone else's plane
+  z5: Pass planes for several rounds

@@ -1,0 +1,16 @@
+# کاربرگ این بازی: قالب (boat) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: boat
+fa:
+  title: قایق تندرو
+  hint: موانع را کنار لنگرها بنویسید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: سرعت‌دهنده‌ها (اختیاری)
+  z2: "نام محصول یا هدف: ......"
+  z3: "لنگرها: چه چیزی کندمان می‌کند؟"
+en:
+  title: Speedboat
+  hint: Write obstacles beside the anchors.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Speed boosters (optional)
+  z2: "Product or goal name: ......"
+  z3: "Anchors: what slows us down?"

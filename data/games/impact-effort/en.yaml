@@ -1,0 +1,60 @@
+title: Impact & Effort Matrix
+subtitle: Place ideas by payoff and cost of doing them
+answer: "Ideas are placed on a two-by-two matrix: impact (potential payoff) on one axis and effort (cost of doing it) on the other. This makes the group weigh suggestions before committing. The high-impact, low-effort quadrant usually holds the ideas the group agrees on most."
+steps:
+  - icon: help-circle
+    t: Frame the goal as a question
+    d: For example, What do we need to reach our goal?
+  - icon: sticky-note
+    t: Each person writes ideas alone
+    d: One idea per note.
+  - icon: grid-2x2
+    t: Draw the matrix
+    d: Impact on one axis, effort on the other.
+  - icon: layout-dashboard
+    t: Place ideas on the matrix
+    d: Each person presents an idea and places it.
+    tip: Positions may shift as the group discusses.
+  - icon: arrow-up-narrow-wide
+    t: Discuss and choose
+    d: Look first at high impact, low effort.
+faq:
+  - q: What about costly but high-impact ideas?
+    a: Some costly ideas pay off more in the long run; do not discard them, plan them.
+  - q: Does it work for large groups?
+    a: Yes; it is based on small groups but scales to any size.
+gets:
+  - Prioritized ideas
+  - A view of payoff versus cost
+  - Group agreement on quick wins
+when:
+  - You have many ideas to act on
+  - Resources are limited
+  - You want a criteria-based decision
+prep:
+  - A two-by-two matrix on a board
+  - Sticky notes and markers
+  - Write the goal question
+mistakes:
+  - t: Fuzzy impact and effort
+    d: Agree beforehand what each one means.
+  - t: Ignoring the other quadrants
+    d: Record high-impact, high-effort ideas for later.
+  - t: Leaving it ownerless
+    d: Assign owners to top-quadrant ideas.
+wrap: Review the high-impact, low-effort quadrant and write the top three with an owner and a start date.
+room:
+  inperson: A matrix on a board or wall with sticky notes; the printed matrix sheet.
+  online: A shared two-by-two board with draggable ideas; an external online sample game also exists.
+print:
+  title: Impact & Effort Matrix
+  hint: Place ideas by impact and effort.
+  z1: High impact · Low effort
+  z2: High impact · High effort
+  z3: Low impact · Low effort
+  z4: Low impact · High effort
+  x1: Low effort
+  x2: High effort
+  y1: Low impact
+  y2: High impact
+  footer: Collab Games Lab · inspired by gamestorming.com

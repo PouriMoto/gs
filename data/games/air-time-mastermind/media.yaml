@@ -1,0 +1,17 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/08/20100730_yanik_skydive_042-Flickr-Photo-Sharing.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/air-time-mastermind/
+    alt: Air Time Mastermind with Maverick Business Adventures members
+steps:
+  - src: step1.svg
+    alt: مشکلتان را بنویسید
+  - src: step2.svg
+    alt: هواپیما بسازید و تزئین کنید
+  - src: step3.svg
+    alt: همه هواپیماها را پرواز دهند
+  - src: step4.svg
+    alt: هواپیمای دیگری را باز کنید
+  - src: step5.svg
+    alt: چند دور هواپیما را رد کنید
