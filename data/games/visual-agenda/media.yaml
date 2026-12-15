@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/01/visual-agenda-1.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/visual-agenda/
+    w: 269
+    h: 300
+steps:
+  - src: step1.svg
+    alt: هدف جلسه را بنویسید
+  - src: step2.svg
+    alt: مسیر جلسه را بکشید
+  - src: step3.svg
+    alt: زمان هر مرحله را بنویسید
+  - src: step4.svg
+    alt: رنگ و آیکن بدهید
+  - src: step5.svg
+    alt: دستور را معرفی کنید

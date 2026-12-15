@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (timeline) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: timeline
+n: 5
+fa:
+  title: دستور جلسهٔ تصویری
+  hint: دستور جلسه را روی یک برگهٔ بزرگ و دیدنی بکشید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: هدف جلسه را بنویسید
+  z2: مسیر جلسه را بکشید
+  z3: زمان هر مرحله را بنویسید
+  z4: رنگ و آیکن بدهید
+  z5: دستور را معرفی کنید
+en:
+  title: Visual Agenda
+  hint: Draw the meeting agenda on one large visible sheet
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Write the meeting goal
+  z2: Draw the meeting path
+  z3: Write each step's time
+  z4: Add color and icons
+  z5: Introduce the agenda

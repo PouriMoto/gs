@@ -1,0 +1,16 @@
+# کاربرگ این بازی: قالب (balance) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: balance
+fa:
+  title: تحلیل میدان نیرو
+  hint: نیروهای طرفدار و مخالف یک تغییر را بسنجید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: نیروهای پیش‌برنده
+  z2: نیروهای بازدارنده
+  z3: تغییر موردنظر
+en:
+  title: Force Field Analysis
+  hint: Weigh the forces for and against a change
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Driving forces
+  z2: Restraining forces
+  z3: Desired change

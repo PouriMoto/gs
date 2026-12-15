@@ -1,0 +1,10 @@
+icon: door-open
+goal: open
+order: 4
+people: [5, 20]
+fa: { title: شروع پروژه, summary: "تیم را گرم کنید، مسئله را روی دیوار بیاورید و درباره‌اش گفت‌وگو کنید." }
+en: { title: Project kickoff, summary: "Warm up the team, put the problem on the wall and talk it through." }
+steps:
+  - { game: fof,    min: 15 }
+  - { game: postup, min: 25 }
+  - { game: story,  min: 30 }

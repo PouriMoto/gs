@@ -1,0 +1,16 @@
+# کاربرگ این بازی: قالب (balance) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: balance
+fa:
+  title: هزینه و فایده
+  hint: ساده‌ترین تحلیل مشارکتی هزینه و فایده
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: هزینه‌ها
+  z2: فایده‌ها
+  z3: تصمیم
+en:
+  title: Cost-Benefit
+  hint: The simplest collaborative cost-benefit analysis
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Costs
+  z2: Benefits
+  z3: Decision

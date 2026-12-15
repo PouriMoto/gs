@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (list) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: list
+n: 8
+fa:
+  title: رتبه‌بندی اجباری
+  hint: "معیار: ...... ؛ هر گزینه رتبه‌ای یکتا بگیرد."
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: گزینه‌ها به ترتیب اولویت
+en:
+  title: Forced Ranking
+  hint: "Criterion: ...... ; every item gets a unique rank."
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Items in priority order

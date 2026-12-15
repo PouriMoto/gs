@@ -1,0 +1,23 @@
+# کاربرگ این بازی: قالب (spokes) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: spokes
+n: 5
+fa:
+  title: شبکهٔ اجتماعی کم‌فناوری
+  hint: شبکهٔ ارتباط شرکت‌کنندگان را روی دیوار بکشید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: شبکهٔ اجتماعی کم‌فناوری
+  z2: هر نفر یک کارت بگیرد
+  z3: آواتار و نام را بکشند
+  z4: کارت را به دیوار بچسبانند
+  z5: با خط به آشنایان وصل کنند
+  z6: شبکه را تماشا و تکمیل کنند
+en:
+  title: Low-Tech Social Network
+  hint: Draw participants' connections on a wall
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Low-Tech Social Network
+  z2: Each person takes a card
+  z3: Draw an avatar and name
+  z4: Stick the card on the wall
+  z5: Connect lines to people they know
+  z6: Watch and extend the network

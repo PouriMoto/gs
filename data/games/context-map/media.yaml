@@ -1,0 +1,27 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm5.static.flickr.com/4033/5120520837_26e8693304.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/5120520837/
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_6192.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/context-map-2/
+    w: 500
+    h: 300
+  - src: https://i0.wp.com/farm4.static.flickr.com/3192/2496193672_32d6fb3593.jpg
+    by: Flickr · 24462152@N03
+    by_url: http://www.flickr.com/photos/24462152@N03/2496193672/
+    w: 500
+    h: 254
+    alt: CAD Environmental Scan
+steps:
+  - src: step1.svg
+    alt: شش برگه را روی دیوار بچینید
+  - src: step2.svg
+    alt: سازمان را وسط بکشید
+  - src: step3.svg
+    alt: هر ناحیه را با برگه پر کنید
+  - src: step4.svg
+    alt: نیاز مشتری و عدم‌قطعیت را اضافه کنید
+  - src: step5.svg
+    alt: ارتباط عوامل را بررسی کنید

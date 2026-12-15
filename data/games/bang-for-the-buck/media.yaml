@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/07/Prioritization.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/bang-for-the-buck/
+    w: 300
+    h: 255
+steps:
+  - src: step1.svg
+    alt: نمودار هزینه و ارزش بکشید
+  - src: step2.svg
+    alt: کارها را روی برگه بنویسید
+  - src: step3.svg
+    alt: هر کار را روی نمودار بگذارید
+  - src: step4.svg
+    alt: کارهای کم‌هزینه و پرارزش را برجسته کنید
+  - src: step5.svg
+    alt: ترتیب اجرا را بنویسید

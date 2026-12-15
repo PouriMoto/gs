@@ -1,0 +1,30 @@
+order: 122
+stage: plan
+mode: diverge
+icon: compass
+minutes:
+  - 60
+  - 120
+people:
+  - 3
+  - 10
+inputs:
+  - concept
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/navigate-your-market-opportunities/
+art:
+  - question
+  - fill
+  - zones
+  - rank
+  - review
+hero: zones
+status: ready

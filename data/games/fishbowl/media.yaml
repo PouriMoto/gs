@@ -1,0 +1,29 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm6.static.flickr.com/5179/5405971518_50bc34e535.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/5405971518/
+    w: 500
+    h: 248
+    alt: Fishies
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/01/Fishbowl2.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/fishbowl/
+    w: 297
+    h: 300
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/01/fishbowl.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/fishbowl/
+    w: 300
+    h: 240
+steps:
+  - src: step1.svg
+    alt: موضوع و پرسش‌ها را آماده کنید
+  - src: step2.svg
+    alt: صندلی‌ها را دو دایره بچینید
+  - src: step3.svg
+    alt: نقش‌ها را مشخص کنید
+  - src: step4.svg
+    alt: پانزده دقیقه گفت‌وگو کنید
+  - src: step5.svg
+    alt: جا و نقش را عوض کنید

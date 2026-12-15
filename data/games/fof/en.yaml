@@ -1,0 +1,56 @@
+title: Friend or Foe?
+subtitle: Map your stakeholders and how they feel about the work
+answer: This game maps the people and groups who can affect your work's success, then examines each one's attitude, influence and relationships. The result shows where support exists, where resistance sits, and who to talk to first.
+steps:
+  - icon: users
+    t: Brainstorm stakeholders
+    d: Five minutes; each person writes one stakeholder per note.
+  - icon: layout-dashboard
+    t: Place them on the wall
+    d: Form a rough, approximate org structure.
+  - icon: pen-tool
+    t: Draw the map on a board
+    d: Draw people as simple circles with shoulders, not boxes.
+    tip: Skip the official org chart; draw live with the group.
+  - icon: thumbs-up
+    t: Discuss each person's stance
+    d: For, neutral or against? How strongly and why?
+  - icon: network
+    t: Record influence and links
+    d: Who influences whom, and how much?
+faq:
+  - q: What if we cannot agree on someone?
+    a: Skip them, move on, and return once you have more context.
+  - q: Which colors work best?
+    a: At least three; for example green for supporters, red for opponents and black for structure.
+gets:
+  - A visual map of stakeholders
+  - A view of supporters, opponents and neutrals
+  - Priorities for who to talk to
+when:
+  - A new project or change is starting
+  - You face resistance or organizational obstacles
+  - You do not know whose support to seek
+prep:
+  - Prepare a large whiteboard or flip chart
+  - Bring markers in three colors and sticky notes
+  - Invite a mix of people inside and outside the project
+mistakes:
+  - t: Using the official org chart
+    d: Draw the real influence map live with the group.
+  - t: Listing only insiders
+    d: Include external stakeholders too.
+  - t: Ignoring opponents
+    d: Ask why they oppose, not just label them.
+wrap: Pick the three most important stakeholders and decide who will talk to each, and by when. Photograph the map.
+room:
+  inperson: A big whiteboard, sticky notes and three-color markers; the printed sheet is for the first draft.
+  online: A shared board where each person adds stakeholders and the group marks stance and influence with colors.
+print:
+  title: Friend or Foe?
+  hint: Write stakeholders and place them by their stance.
+  z1: Our project
+  z2: Supporters
+  z3: Neutral
+  z4: Opponents
+  footer: Collab Games Lab · inspired by gamestorming.com

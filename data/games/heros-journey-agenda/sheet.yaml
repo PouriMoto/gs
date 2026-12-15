@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (road) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: road
+n: 5
+fa:
+  title: دستور جلسهٔ سفر قهرمان
+  hint: دستور جلسه را مثل ماجراجویی روایت کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: داستانی آشنا انتخاب کنید
+  z2: دایرهٔ بزرگی بکشید
+  z3: مراحل جلسه را روی دایره بگذارید
+  z4: داستان را روایت کنید
+  z5: از گروه تأیید بگیرید
+en:
+  title: Hero's Journey Agenda
+  hint: Narrate the agenda like an adventure
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Choose a familiar story
+  z2: Draw a big circle
+  z3: Place the meeting stages on the circle
+  z4: Narrate the story
+  z5: Get the group's confirmation

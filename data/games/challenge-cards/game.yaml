@@ -1,0 +1,32 @@
+order: 81
+stage: decide
+mode: converge
+icon: swords
+minutes:
+  - 30
+  - 60
+people:
+  - 5
+  - 10
+inputs:
+  - items
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/challenge-cards/
+art:
+  - question
+  - fill
+  - talk
+  - zones
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 2
+status: ready

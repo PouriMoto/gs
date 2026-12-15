@@ -1,0 +1,29 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2020/05/Screen-Shot-2020-05-26-at-4.31.46-PM.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/journeyfolio/
+    w: 1024
+    h: 577
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2020/05/Screen-Shot-2020-05-26-at-4.52.30-PM.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/journeyfolio/
+    w: 1024
+    h: 577
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2020/05/journalfolio.jpeg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/journeyfolio/
+    w: 1024
+    h: 576
+    alt: a quadrant of different template types color coded to match the timeline homepage
+steps:
+  - src: step1.svg
+    alt: هدف خود را بنویسید
+  - src: step2.svg
+    alt: پروژه‌ها را فهرست کنید
+  - src: step3.svg
+    alt: مهارت‌ها و جزئیات را اضافه کنید
+  - src: step4.svg
+    alt: روایت خود را بنویسید
+  - src: step5.svg
+    alt: نسخهٔ نهایی را مرور کنید

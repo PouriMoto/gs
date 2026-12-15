@@ -1,0 +1,47 @@
+title: 3-12-3 Brainstorm
+subtitle: Three minutes of observations, twelve for concepts, three to present
+answer: "3-12-3 compresses an ideation session into thirty minutes: three minutes to generate observations, twelve to combine them into rough concepts, and three to present. Strict timekeeping prevents overthinking and forces quick decisions."
+steps:
+  - icon: timer
+    t: Write observations for three minutes
+    d: As many as each person can.
+  - icon: shuffle
+    t: Combine for twelve minutes
+    d: Turn observations into rough concepts.
+  - icon: presentation
+    t: Present for three minutes
+    d: Each group states its concept.
+  - icon: sticky-note
+    t: Write short feedback
+    d: On separate notes.
+  - icon: check-check
+    t: Pick the best
+    d: What deserves to continue?
+faq:
+  - q: What if time runs out?
+    a: Carry on without extending; time pressure is part of the method.
+gets:
+  - Rough concepts within thirty minutes
+  - High energy to start a meeting
+when:
+  - The team over-thinks
+  - You have a short or zero-prep meeting
+prep:
+  - Sticky notes and markers
+  - A strict timer
+mistakes:
+  - t: Extending time
+    d: The pressure is the point.
+  - t: Long presentations
+    d: Three minutes at most.
+wrap: Each group picks one concept to continue.
+room:
+  inperson: Sticky notes, markers and a timer.
+  online: A shared board with a visible timer for everyone.
+print:
+  hint: "Topic: ......"
+  z1: Observations (3)
+  z2: Concepts (12)
+  z3: Present (3)
+  title: 3-12-3 Brainstorm
+  footer: Collab Games Lab · inspired by gamestorming.com

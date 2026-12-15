@@ -1,0 +1,32 @@
+status: ready
+order: 4
+stage: ideate
+mode: diverge
+icon: pin
+minutes:
+  - 15
+  - 30
+people:
+  - 3
+  - 12
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/post-up/
+art:
+  - question
+  - fill
+  - wall
+  - talk
+  - review
+hero: wall
+sheet:
+  tpl: grid
+  n: 1

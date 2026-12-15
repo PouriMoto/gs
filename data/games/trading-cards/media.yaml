@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm3.static.flickr.com/2649/3769337752_f6806d6b11.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/3769337752/
+    w: 313
+    h: 500
+    alt: Overlapper trading card
+steps:
+  - src: step1.svg
+    alt: کارت بزرگ و ماژیک بدهید
+  - src: step2.svg
+    alt: خودنگاره و چند ویژگی بنویسید
+  - src: step3.svg
+    alt: کارت‌ها را عوض کنید
+  - src: step4.svg
+    alt: کارت‌هایی که گرفتید را ببینید
+  - src: step5.svg
+    alt: چند نفر کارت جالب را معرفی کنند

@@ -1,0 +1,17 @@
+---
+import Base from '../../../layouts/Base.astro'; import Plans from '../../../components/Plans.astro'; import Icon from '../../../components/Icon.astro';
+import { LANGS, L, ui, plans, pricing, href } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.map(lang => ({ params: { lang } }));
+const { lang } = Astro.params, u = ui(lang), P = pricing(), T = P[lang], cell = v => v === true ? '✓' : v === false ? '—' : L(v, lang);
+const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: P.faq.map(f => ({ '@type': 'Question', name: L(f, lang).q, acceptedAnswer: { '@type': 'Answer', text: L(f, lang).a } })) };
+---
+<Base lang={lang} title={u.pricing} desc={T.lead} alt="pricing/" ld={ld} crumbs={[[u.pricing, `${lang}/pricing/`]]}>
+  <div class="w"><h1 style="margin:20px 0">{u.pricing}</h1><p class="lead">{T.lead}</p>
+    <Plans lang={lang} />
+    <h2>{T.how_t}</h2><div class="pst">{T.how.map((s, i) => <div class="card"><h3>{i + 1}. {s.t}</h3><p>{s.d}</p></div>)}</div>
+    <h2>{T.cmp_t}</h2><div class="pwrap"><table class="pcmp"><thead><tr><th>{T.feat}</th>{plans().map(p => <th>{L(p, lang).t}</th>)}</tr></thead>
+      <tbody>{P.rows.map(r => <tr><td>{L(r, lang)}</td>{plans().map(p => <td>{cell(r[p.id])}</td>)}</tr>)}</tbody></table></div>
+    <div class="box"><h3>{T.note_t}</h3><p>{T.note}</p><a class="btn o" href={href(`${lang}/games/`)}>{T.cta_free}</a></div>
+    <h2 id="faq">{T.faq_t}</h2><div class="faq">{P.faq.map(f => <details><summary>{L(f, lang).q}</summary><p>{L(f, lang).a}</p></details>)}</div>
+  </div>
+</Base>

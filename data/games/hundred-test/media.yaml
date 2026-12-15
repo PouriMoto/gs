@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: فهرست گزینه‌ها را بنویسید
+  - src: step2.svg
+    alt: چالش را توضیح دهید
+  - src: step3.svg
+    alt: مبلغ‌ها را بین گزینه‌ها پخش کنید
+  - src: step4.svg
+    alt: دلیل کوتاه بنویسید
+  - src: step5.svg
+    alt: نتیجه را مرور کنید

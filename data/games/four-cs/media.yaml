@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/01/4Cs.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/4cs/
+    w: 300
+    h: 238
+steps:
+  - src: step1.svg
+    alt: ماتریس دو در دو بکشید
+  - src: step2.svg
+    alt: چهار «سی» را بنویسید
+  - src: step3.svg
+    alt: چهار تیم بسازید
+  - src: step4.svg
+    alt: سه دقیقه طرح، پنج دقیقه جمع‌آوری
+  - src: step5.svg
+    alt: سه دقیقه تحلیل کنید

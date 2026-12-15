@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cycle) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cycle
+n: 5
+fa:
+  title: دستور جلسهٔ دایره‌ای
+  hint: در یک دقیقه نشان دهید زمان جلسه چطور خرج می‌شود
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: زمان کل را اعلام کنید
+  z2: موضوع‌ها را بگویید
+  z3: دایره را به قطعه تقسیم کنید
+  z4: ترتیب قطعه‌ها را معین کنید
+  z5: دایره را تأیید کنید
+en:
+  title: Pie Chart Agenda
+  hint: Show in a minute how the meeting time will be spent
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: State the total time
+  z2: Name the topics
+  z3: Divide the circle into slices
+  z4: Set the slice order
+  z5: Confirm the chart

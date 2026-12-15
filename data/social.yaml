@@ -1,0 +1,10 @@
+# شبکه‌های اجتماعی فوتر و صفحه تماس: url را پر کنید و enabled را true بگذارید. (آیکن‌ها: src/lib/brands.mjs)
+- { id: telegram,  fa: تلگرام,   en: Telegram,  url: "", enabled: false }
+- { id: instagram, fa: اینستاگرام, en: Instagram, url: "", enabled: false }
+- { id: whatsapp,  fa: واتساپ,   en: WhatsApp,  url: "", enabled: false }
+- { id: eitaa,     fa: ایتا,     en: Eitaa,     url: "", enabled: false }
+- { id: linkedin,  fa: لینکدین,  en: LinkedIn,  url: "", enabled: false }
+- { id: youtube,   fa: یوتیوب,   en: YouTube,   url: "", enabled: false }
+- { id: aparat,    fa: آپارات,   en: Aparat,    url: "", enabled: false }
+- { id: github,    fa: گیت‌هاب,  en: GitHub,    url: "", enabled: false }
+- { id: x,         fa: ایکس,     en: X,         url: "", enabled: false }

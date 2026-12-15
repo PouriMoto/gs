@@ -1,0 +1,16 @@
+# کاربرگ این بازی: قالب (spectrum) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: spectrum
+fa:
+  title: نقشه طیف
+  hint: "موضوع: ...... ؛ دیدگاه‌ها را روی خط بچینید."
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: یک سر طیف
+  z2: سر دیگر طیف
+  z3: دیدگاه‌ها
+en:
+  title: Spectrum Mapping
+  hint: "Topic: ...... ; lay views along the line."
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: One end
+  z2: Other end
+  z3: Views

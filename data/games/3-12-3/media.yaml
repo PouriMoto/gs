@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm1.static.flickr.com/57/153846297_55d1cefa8a.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/153846297/
+    w: 500
+    h: 328
+    alt: Enrique writing
+steps:
+  - src: step1.svg
+    alt: سه دقیقه مشاهده بنویسید
+  - src: step2.svg
+    alt: دوازده دقیقه ترکیب کنید
+  - src: step3.svg
+    alt: سه دقیقه ارائه دهید
+  - src: step4.svg
+    alt: بازخورد کوتاه بنویسید
+  - src: step5.svg
+    alt: بهترین‌ها را برگزینید

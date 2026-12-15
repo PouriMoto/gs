@@ -1,0 +1,23 @@
+# کاربرگ این بازی: قالب (mindmap) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: mindmap
+n: 5
+fa:
+  title: کلمه‌هایت را هوشمندانه انتخاب کن
+  hint: زبان، قواعد و قدرت پنهان در محیط کار را نقشه کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: کلمه‌هایت را هوشمندانه انتخاب کن
+  z2: زمینهٔ کار را مشخص کنید
+  z3: واژه‌های رایج را فهرست کنید
+  z4: قواعد و قدرت را بنویسید
+  z5: اثر زبان را ببینید
+  z6: تغییر واژه‌ها را انتخاب کنید
+en:
+  title: Choose Your Words Wisely
+  hint: Map the language, rules and hidden power in a workplace
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Choose Your Words Wisely
+  z2: Define the context
+  z3: List the common words
+  z4: Write the rules and power
+  z5: See the effect of language
+  z6: Choose word changes

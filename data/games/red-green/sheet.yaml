@@ -1,0 +1,15 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 2
+fa:
+  title: کارت قرمز و سبز
+  hint: این صفحه را ببُرید و بسازید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: "سبز: بله"
+  z2: "قرمز: نه"
+en:
+  title: Red:Green Cards
+  hint: Cut out this page to make your cards.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: "Green: yes"
+  z2: "Red: no"

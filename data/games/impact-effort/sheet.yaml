@@ -1,0 +1,22 @@
+# کاربرگ این بازی: قالب (plot) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: plot
+fa:
+  title: ماتریس اثر و تلاش
+  hint: ایده‌ها را بر اساس سود و هزینه اجرا بچینید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: برد سریع
+  z2: پروژهٔ بزرگ
+  z3: کارهای کوچک
+  z4: وقت‌تلف‌کن
+  x1: تلاش
+  y1: اثر
+en:
+  title: Impact & Effort Matrix
+  hint: Place ideas by payoff and cost of doing them
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Quick wins
+  z2: Big bets
+  z3: Fill-ins
+  z4: Time sinks
+  x1: Effort
+  y1: Impact

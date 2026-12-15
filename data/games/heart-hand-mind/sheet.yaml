@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 3
+fa:
+  title: قلب، دست، ذهن
+  hint: "موضوع: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: قلب (احساس)
+  z2: دست (عمل)
+  z3: ذهن (منطق)
+en:
+  title: Heart, Hand, Mind
+  hint: "Topic: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Heart (feeling)
+  z2: Hand (practice)
+  z3: Mind (logic)

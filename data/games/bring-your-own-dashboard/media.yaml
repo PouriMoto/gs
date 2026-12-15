@@ -1,0 +1,23 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/start-stop-continue.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/bring-your-own-dashboard/
+    w: 443
+    h: 217
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2020/01/Triangle-e1580342627931-1024x816.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/bring-your-own-dashboard/
+    w: 278
+    h: 221
+steps:
+  - src: step1.svg
+    alt: هدف راهبردی را بنویسید
+  - src: step2.svg
+    alt: شاخص‌های ممکن را فهرست کنید
+  - src: step3.svg
+    alt: داشبورد را طراحی کنید
+  - src: step4.svg
+    alt: شاخص‌های اصلی را انتخاب کنید
+  - src: step5.svg
+    alt: داشبورد را مرور کنید

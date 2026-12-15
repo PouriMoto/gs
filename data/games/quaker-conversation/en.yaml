@@ -1,0 +1,40 @@
+title: Quaker Conversation
+subtitle: Everyone speaks once without interruption, then open talk begins
+answer: Quaker Conversation is a simple rule for hearing every voice. The group hears a question and each person answers fully in turn without being cut off. Open discussion only starts after the first round, so quieter voices are not lost.
+steps:
+  - icon: help-circle
+    t: Pose the question
+    d: An open question that allows several views.
+  - icon: users
+    t: "Round one: answer in turn"
+    d: No interrupting; people may defer their turn.
+  - icon: ear
+    t: Everyone only listens
+    d: No debate or questions until the round ends.
+  - icon: repeat
+    t: "Round two: add a point"
+    d: Each person responds to what they heard.
+  - icon: messages-square
+    t: Open the discussion
+    d: Now all ideas are on the table.
+faq:
+  - q: What if someone has nothing to say?
+    a: They may pass or take their turn last.
+gets:
+  - Every voice gets heard
+  - Prevents early groupthink
+when:
+  - The group is diverse or divided
+  - A few people always lead the talk
+prep:
+  - One ready open question
+  - A timer
+mistakes:
+  - t: Very short answers
+    d: Let people finish fully.
+  - t: Interrupting
+    d: Take the no-interruption rule seriously.
+wrap: Each person says one thing that listening changed for them.
+room:
+  inperson: A circle of chairs and an object to pass.
+  online: A shared turn list and an unmute order.

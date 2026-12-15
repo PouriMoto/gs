@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: هدف چک‌لیست را بگویید
+  - src: step2.svg
+    alt: همه کارها را بنویسند
+  - src: step3.svg
+    alt: ترتیب و اهمیت را معین کنید
+  - src: step4.svg
+    alt: موارد اضافه را حذف کنید
+  - src: step5.svg
+    alt: چک‌لیست نهایی را بخوانید

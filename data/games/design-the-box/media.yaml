@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/design-the-box.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/design-the-box/
+    w: 300
+    h: 195
+steps:
+  - src: step1.svg
+    alt: ایده یا محصول را اعلام کنید
+  - src: step2.svg
+    alt: جعبه را بسازید
+  - src: step3.svg
+    alt: روی جعبه ویژگی‌ها را بنویسید
+  - src: step4.svg
+    alt: جعبه را بفروشید
+  - src: step5.svg
+    alt: ویژگی‌های مشترک را جمع کنید

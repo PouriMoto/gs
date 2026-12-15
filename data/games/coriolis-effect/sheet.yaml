@@ -1,0 +1,23 @@
+# کاربرگ این بازی: قالب (spokes) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: spokes
+n: 5
+fa:
+  title: اثر کوریولیس
+  hint: با یک چالش فیزیکی، سبک‌های کار تیمی را کشف کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: اثر کوریولیس
+  z2: گروه‌های چهار تا شش‌نفره بسازید
+  z3: برگهٔ دستور را به گروه بدهید
+  z4: سی دقیقه تلاش کنند
+  z5: پرسش‌های فرایند را پاسخ دهند
+  z6: دربارهٔ سبک‌ها حرف بزنید
+en:
+  title: Coriolis Effect
+  hint: A physical challenge that reveals team working styles
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Coriolis Effect
+  z2: Form groups of four to six
+  z3: Hand each group the instruction sheet
+  z4: Give them thirty minutes
+  z5: They answer process questions
+  z6: Discuss working styles

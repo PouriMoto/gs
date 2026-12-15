@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: کارها را جمع کنید
+  - src: step2.svg
+    alt: بی‌صدا دسته‌بندی کنید
+  - src: step3.svg
+    alt: بر پایه هزینه مرتب کنید
+  - src: step4.svg
+    alt: روی مقیاس بگذارید
+  - src: step5.svg
+    alt: همین را برای فایده تکرار کنید

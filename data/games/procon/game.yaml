@@ -1,0 +1,32 @@
+order: 23
+stage: decide
+mode: converge
+icon: columns-2
+minutes:
+  - 10
+  - 30
+people:
+  - 1
+  - 10
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/procon-list/
+art:
+  - question
+  - fill
+  - zones
+  - rank
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 2
+status: ready

@@ -1,0 +1,32 @@
+order: 106
+stage: review
+mode: diverge
+icon: rotate-ccw
+minutes:
+  - 45
+  - 90
+people:
+  - 4
+  - 15
+inputs:
+  - insights
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/actions-for-retrospectives/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 3
+status: ready

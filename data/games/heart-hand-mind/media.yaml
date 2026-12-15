@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/Heart-Hand-Mind.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/heart-hand-mind/
+    w: 300
+    h: 244
+steps:
+  - src: step1.svg
+    alt: موضوع را انتخاب کنید
+  - src: step2.svg
+    alt: سه عدسی را بنویسید
+  - src: step3.svg
+    alt: ویژگی‌های هر عدسی را بنویسید
+  - src: step4.svg
+    alt: هر عدسی را از ۱ تا ۱۰ امتیاز دهید
+  - src: step5.svg
+    alt: ضعیف‌ترین عدسی را تقویت کنید

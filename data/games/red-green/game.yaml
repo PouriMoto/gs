@@ -1,0 +1,29 @@
+order: 44
+stage: review
+mode: neutral
+icon: circle-check
+minutes:
+  - 1
+  - 10
+people:
+  - 5
+  - 200
+inputs: []
+outputs:
+  - feedback
+formats:
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/redgreen-cards/
+art:
+  - question
+  - vote
+  - talk
+  - review
+  - review
+hero: vote
+sheet:
+  tpl: cols
+  n: 2
+status: ready

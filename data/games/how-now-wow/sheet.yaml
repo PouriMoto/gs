@@ -1,0 +1,26 @@
+# کاربرگ این بازی: قالب (matrix) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: matrix
+fa:
+  title: ماتریس چطور · الان · وای
+  hint: ایده‌ها را بر اساس اصالت و سهولت اجرا بچینید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: "الان: معمولی و آسان"
+  z2: "وای: اصیل و آسان"
+  z3: "کم‌اولویت: معمولی و سخت"
+  z4: "چطور: اصیل و سخت"
+  x1: ایده معمولی
+  x2: ایده اصیل
+  y1: اجرای سخت
+  y2: اجرای آسان
+en:
+  title: How-Now-Wow Matrix
+  hint: Place ideas by originality and ease of implementation.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: "Now: normal and easy"
+  z2: "Wow: original and easy"
+  z3: "Low priority: normal and hard"
+  z4: "How: original and hard"
+  x1: Normal idea
+  x2: Original idea
+  y1: Hard to implement
+  y2: Easy to implement

@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/NUF.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/nuf-test/
+    w: 300
+    h: 238
+steps:
+  - src: step1.svg
+    alt: ماتریس ایده در برابر معیار بکشید
+  - src: step2.svg
+    alt: «تازه» را توضیح دهید
+  - src: step3.svg
+    alt: «مفید» را توضیح دهید
+  - src: step4.svg
+    alt: «شدنی» را توضیح دهید
+  - src: step5.svg
+    alt: از ۱ تا ۱۰ امتیاز دهید و جمع بزنید

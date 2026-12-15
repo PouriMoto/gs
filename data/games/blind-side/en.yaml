@@ -1,0 +1,52 @@
+title: The Blind Side
+subtitle: Reveal what we do not know we do not know
+answer: "Every person and every company has blind spots, and what we do not know can hurt us. The group picks a topic and sorts knowledge into four groups: know/know, know/don't know, don't know/know, don't know/don't know."
+steps:
+  - icon: user
+    t: Draw a profile with four arrows
+    d: Label the arrows with the four knowledge categories.
+  - icon: check-check
+    t: Start with know/know
+    d: Quickly and in volume; one fact per note.
+  - icon: help-circle
+    t: Know/don't know
+    d: Questions we cannot yet answer.
+  - icon: lightbulb
+    t: Don't know/know
+    d: Forgotten skills and resources.
+  - icon: eye-off
+    t: Don't know/don't know
+    d: Discover with provocative questions.
+    tip: Realizing you have blind spots is itself a valuable discovery.
+faq:
+  - q: Why is the last category hard?
+    a: Because we know nothing about it yet; this is where shared discovery begins.
+gets:
+  - Clear knowns and unknowns
+  - Forgotten resources
+  - Awareness of blind spots
+when:
+  - Before an important decision
+  - Planning or team review
+  - When you feel you are missing something
+prep:
+  - A specific topic
+  - A big profile drawing with four arrows
+  - Sticky notes and markers
+mistakes:
+  - t: Rushing the last category
+    d: Take time and ask provocative questions.
+  - t: Not recording action
+    d: Set an active step for each category.
+wrap: Ask the group what action they could begin for each category.
+room:
+  inperson: A profile drawing on the wall and sticky notes; the four-column sheet.
+  online: A shared board with four arrow areas.
+print:
+  title: The Blind Side
+  hint: "Topic: ......"
+  z1: Know / Know
+  z2: Know / Don't know
+  z3: Don't know / Know
+  z4: Don't know / Don't know
+  footer: Collab Games Lab · inspired by gamestorming.com

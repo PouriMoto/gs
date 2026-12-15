@@ -1,0 +1,32 @@
+order: 45
+stage: ideate
+mode: diverge
+icon: shuffle
+minutes:
+  - 15
+  - 60
+people:
+  - 1
+  - 10
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - inperson
+  - online
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/forced-analogy/
+art:
+  - question
+  - fill
+  - talk
+  - wall
+  - review
+hero: wall
+sheet:
+  tpl: cols
+  n: 3
+status: ready

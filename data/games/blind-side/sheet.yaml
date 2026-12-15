@@ -1,0 +1,19 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 4
+fa:
+  title: نقطه کور
+  hint: "موضوع: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: می‌دانیم که می‌دانیم
+  z2: می‌دانیم که نمی‌دانیم
+  z3: نمی‌دانیم که می‌دانیم
+  z4: نمی‌دانیم که نمی‌دانیم
+en:
+  title: The Blind Side
+  hint: "Topic: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Know / Know
+  z2: Know / Don't know
+  z3: Don't know / Know
+  z4: Don't know / Don't know

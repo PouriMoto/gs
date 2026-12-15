@@ -1,0 +1,31 @@
+order: 38
+stage: ideate
+mode: diverge
+icon: layout-grid
+minutes:
+  - 20
+  - 30
+people:
+  - 2
+  - 20
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - inperson
+  - online
+materials:
+  - marker
+source: https://gamestorming.com/6-8-5s/
+art:
+  - question
+  - fill
+  - fill
+  - wall
+  - review
+hero: wall
+sheet:
+  tpl: grid
+  n: 1
+status: ready

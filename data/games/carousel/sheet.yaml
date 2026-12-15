@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cycle) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cycle
+n: 5
+fa:
+  title: چرخ‌وفلک
+  hint: حقایق و نظرها را روی چند برگه جمع کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: برگه‌ها را نصب کنید
+  z2: پرسش‌ها را غیرشخصی بنویسید
+  z3: گروه‌ها بچرخند
+  z4: روی هر برگه اضافه کنند
+  z5: نتایج را مرور و دسته‌بندی کنید
+en:
+  title: Carousel
+  hint: Gather facts and opinions across several sheets
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Post the sheets
+  z2: Write impersonal questions
+  z3: Groups rotate
+  z4: Add to each sheet
+  z5: Review and cluster results

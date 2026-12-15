@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cards) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cards
+n: 5
+fa:
+  title: خودت را به چیزی منگنه کن
+  hint: یک شیء را در فرایند دنبال کنید تا مسیر کار دیده شود
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: یک شیء یا سفارش را انتخاب کنید
+  z2: مسیر آن را دنبال کنید
+  z3: هر ایستگاه را بکشید
+  z4: گلوگاه‌ها را علامت بزنید
+  z5: فرصت‌های بهبود را بنویسید
+en:
+  title: Staple Yourself to Something
+  hint: Follow an object through the process to see the work path
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Choose an object or order
+  z2: Follow its path
+  z3: Draw each station
+  z4: Mark the bottlenecks
+  z5: Write improvement opportunities

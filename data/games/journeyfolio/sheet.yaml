@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (road) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: road
+n: 5
+fa:
+  title: سفرنامه‌ٔ حرفه‌ای
+  hint: مسیر و نمونه‌کارتان را با روایت خودتان بچینید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: هدف خود را بنویسید
+  z2: پروژه‌ها را فهرست کنید
+  z3: مهارت‌ها و جزئیات را اضافه کنید
+  z4: روایت خود را بنویسید
+  z5: نسخهٔ نهایی را مرور کنید
+en:
+  title: JourneyFolio
+  hint: Arrange your path and portfolio with your own narrative
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Write your goal
+  z2: List your projects
+  z3: Add skills and details
+  z4: Write your narrative
+  z5: Review the final version

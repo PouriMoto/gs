@@ -1,0 +1,31 @@
+order: 16
+stage: decide
+mode: converge
+icon: grid-2x2
+minutes:
+  - 30
+  - 60
+people:
+  - 3
+  - 30
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/impact-effort-matrix-2/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: matrix
+status: ready

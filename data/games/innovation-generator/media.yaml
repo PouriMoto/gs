@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2020/08/innovation-generator-matrix.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/innovation-generator/
+    w: 437
+    h: 274
+steps:
+  - src: step1.svg
+    alt: نیازهای مشتری را بنویسید
+  - src: step2.svg
+    alt: اختراع‌ها یا فناوری‌ها را فهرست کنید
+  - src: step3.svg
+    alt: نیازها و اختراع‌ها را جفت کنید
+  - src: step4.svg
+    alt: جفت‌های جالب را برجسته کنید
+  - src: step5.svg
+    alt: ایده‌های برتر را انتخاب کنید

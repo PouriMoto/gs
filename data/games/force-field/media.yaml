@@ -1,0 +1,27 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/11/ForceField2-e1291145174960-768x1024.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/force-field-analysis/
+    alt: Force Field Analysis
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/11/ForceField2-e1291145174960.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/force-field-analysis/
+    alt: Force Field Analysis
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/11/ForceField.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/force-field-analysis/
+    w: 300
+    h: 237
+    alt: Force Field example
+steps:
+  - src: step1.svg
+    alt: تغییر را وسط برگه بکشید
+  - src: step2.svg
+    alt: دو سمت را بنویسید
+  - src: step3.svg
+    alt: بی‌صدا نیروها را بنویسند
+  - src: step4.svg
+    alt: وزن بدهند
+  - src: step5.svg
+    alt: دسته‌بندی کنید

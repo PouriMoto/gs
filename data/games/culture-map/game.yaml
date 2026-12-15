@@ -1,0 +1,30 @@
+order: 121
+stage: understand
+mode: diverge
+icon: users-round
+minutes:
+  - 60
+  - 120
+people:
+  - 6
+  - 30
+inputs:
+  - stakeholder
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/mapping-organizational-culture/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+status: ready

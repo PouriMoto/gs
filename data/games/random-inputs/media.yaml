@@ -1,0 +1,25 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2009/12/Random-Inputs.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/113/
+    w: 486
+    h: 392
+    alt: Random-Inputs
+  - src: https://i0.wp.com/farm3.static.flickr.com/2080/2193478026_066300faf9.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/2193478026/
+    w: 500
+    h: 374
+    alt: Node generation
+steps:
+  - src: step1.svg
+    alt: فهرست کلمه‌های تصادفی بسازید
+  - src: step2.svg
+    alt: موضوع را بنویسید
+  - src: step3.svg
+    alt: یک کلمه بکشید و بخوانید
+  - src: step4.svg
+    alt: هر نفر ایده‌ها را بنویسد
+  - src: step5.svg
+    alt: ایده‌های جذاب را انتخاب کنید

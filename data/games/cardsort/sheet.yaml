@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 3
+fa:
+  title: مرتب‌سازی کارت
+  hint: کارت‌ها را در گروه‌های هم‌خانواده بچینید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: "گروه ۱: ......"
+  z2: "گروه ۲: ......"
+  z3: "گروه ۳: ......"
+en:
+  title: Card Sort
+  hint: Place cards in groups that belong together.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: "Group 1: ......"
+  z2: "Group 2: ......"
+  z3: "Group 3: ......"

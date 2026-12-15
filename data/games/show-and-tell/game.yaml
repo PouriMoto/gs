@@ -1,0 +1,29 @@
+order: 46
+stage: understand
+mode: diverge
+icon: gift
+minutes:
+  - 30
+  - 60
+people:
+  - 5
+  - 15
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/knowledge-game-show-and-tell/
+art:
+  - question
+  - question
+  - talk
+  - zones
+  - review
+hero: talk
+status: ready

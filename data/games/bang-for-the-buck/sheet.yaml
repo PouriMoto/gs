@@ -1,0 +1,26 @@
+# کاربرگ این بازی: قالب (matrix) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: matrix
+fa:
+  title: بیشترین ارزش برای هزینه
+  hint: "پروژه: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: اول انجام دهید
+  z2: برنامه‌ریزی کنید
+  z3: اگر وقت شد
+  z4: کنار بگذارید
+  x1: کم‌هزینه
+  x2: پرهزینه
+  y1: کم‌ارزش
+  y2: پرارزش
+en:
+  title: Bang-for-the-Buck
+  hint: "Project: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Do first
+  z2: Plan
+  z3: If time allows
+  z4: Drop
+  x1: Low cost
+  x2: High cost
+  y1: Low value
+  y2: High value

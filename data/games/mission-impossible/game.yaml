@@ -1,0 +1,29 @@
+order: 72
+stage: ideate
+mode: diverge
+icon: lightbulb-off
+minutes:
+  - 45
+  - 60
+people:
+  - 4
+  - 12
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/mission-impossible/
+art:
+  - question
+  - fill
+  - talk
+  - zones
+  - review
+hero: fill
+status: ready

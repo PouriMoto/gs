@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 3
+fa:
+  title: شروع · توقف · ادامه
+  hint: برای هر ستون کارهای مشخص بنویسید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: شروع کنیم
+  z2: متوقف کنیم
+  z3: ادامه دهیم
+en:
+  title: Start · Stop · Continue
+  hint: Write specific actions in each column.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Start
+  z2: Stop
+  z3: Continue

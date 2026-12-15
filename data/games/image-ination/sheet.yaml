@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (frames) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: frames
+n: 5
+fa:
+  title: تصویرپردازی
+  hint: با تصویرهای بی‌کلمه، تفکر تازه دربارهٔ موضوع بسازید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: تصویرها را آماده کنید
+  z2: موضوع را وسط برگه بنویسید
+  z3: هر نفر تصویری انتخاب کند
+  z4: ایده‌ها را به اشتراک بگذارید
+  z5: ایده‌ها را دسته‌بندی کنید
+en:
+  title: Image-ination
+  hint: Use wordless images to open new thinking on a topic
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Prepare the images
+  z2: Write the topic in the center
+  z3: Each person picks an image
+  z4: Share the ideas
+  z5: Cluster the ideas

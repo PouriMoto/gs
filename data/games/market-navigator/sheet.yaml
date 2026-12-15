@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (target) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: target
+n: 3
+fa:
+  title: ناوبر فرصت‌های بازار
+  hint: فرصت‌های بازار برای یک نوآوری را نقشه کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: نوآوری یا فناوری را بنویسید
+  z2: مشتریان ممکن را فهرست کنید
+  z3: کاربردها را کنار هم بگذارید
+en:
+  title: Market Opportunity Navigator
+  hint: Map the market opportunities for an innovation
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Write the innovation or technology
+  z2: List possible customers
+  z3: Place applications side by side

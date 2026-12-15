@@ -1,0 +1,26 @@
+# کاربرگ این بازی: قالب (matrix) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: matrix
+fa:
+  title: تحلیل سوات
+  hint: "وضعیت مطلوب: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: توانایی‌ها
+  z2: ضعف‌ها
+  z3: فرصت‌ها
+  z4: تهدیدها
+  x1: مفید
+  x2: آسیب‌زا
+  y1: بیرونی
+  y2: درونی
+en:
+  title: SWOT Analysis
+  hint: "Desired end state: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Strengths
+  z2: Weaknesses
+  z3: Opportunities
+  z4: Threats
+  x1: Helpful
+  x2: Harmful
+  y1: External
+  y2: Internal

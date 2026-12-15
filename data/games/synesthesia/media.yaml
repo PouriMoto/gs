@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: موضوع را انتخاب کنید
+  - src: step2.svg
+    alt: یک حس به هر نفر بدهید
+  - src: step3.svg
+    alt: موضوع را از زاویهٔ آن حس توصیف کنید
+  - src: step4.svg
+    alt: ایده‌های حسی را بنویسید
+  - src: step5.svg
+    alt: بهترین ایده‌ها را انتخاب کنید

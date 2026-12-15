@@ -1,0 +1,4 @@
+# توضیح اصطلاح‌ها برای تولتیپ/تگ بازشونده
+diverge:  { fa: { t: واگرا, d: "هدف تولید گزینه‌های زیاد است. هنوز قضاوت نکنید." }, en: { t: Diverge, d: "Goal: many options. Do not judge yet." } }
+converge: { fa: { t: همگرا, d: "هدف محدود کردن و انتخاب است." }, en: { t: Converge, d: "Goal: narrow down and choose." } }
+neutral:  { fa: { t: خنثی, d: "نه تولید ایده، نه انتخاب؛ نظم دادن یا مرور." }, en: { t: Neutral, d: "Neither ideas nor choice: organizing or reviewing." } }

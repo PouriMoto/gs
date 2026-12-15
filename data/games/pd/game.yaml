@@ -1,0 +1,36 @@
+status: ready
+order: 10
+stage: review
+mode: neutral
+icon: thumbs-up
+minutes:
+  - 15
+  - 30
+people:
+  - 3
+  - 12
+inputs: []
+outputs:
+  - feedback
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/plusdelta/
+links:
+  - url: http://innovationgames.com/game_view/instant_play/RSUAAIW0NOHRQBGY5S1LHJ1VVBBJBHIU
+    label:
+      fa: بازی آنلاین (سایت بیرونی)
+      en: Play online (external)
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 2

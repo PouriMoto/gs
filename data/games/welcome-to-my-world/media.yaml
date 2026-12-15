@@ -1,0 +1,24 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm4.static.flickr.com/3140/2745211391_71e38713ee.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/2745211391/
+    w: 451
+    h: 500
+    alt: Overlap Toronto
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/01/welcome-to-my-word.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/welcome-to-my-world/
+    w: 300
+    h: 238
+steps:
+  - src: step1.svg
+    alt: برگه و ماژیک بدهید
+  - src: step2.svg
+    alt: دنیای کاری‌تان را بکشید
+  - src: step3.svg
+    alt: برای گروه توضیح دهید
+  - src: step4.svg
+    alt: برداشت‌های جدید را بنویسید
+  - src: step5.svg
+    alt: تفاوت‌ها را بررسی کنید

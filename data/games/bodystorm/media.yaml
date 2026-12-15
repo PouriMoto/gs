@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm3.static.flickr.com/2653/3763798434_99470b7723.jpg
+    by: Flickr · xian
+    by_url: http://www.flickr.com/photos/xian/3763798434/
+    w: 500
+    h: 375
+    alt: Bodystorming the future of news
+steps:
+  - src: step1.svg
+    alt: به محل واقعی بروید و مشاهده کنید
+  - src: step2.svg
+    alt: نقش‌های اصلی را پخش کنید
+  - src: step3.svg
+    alt: تجربه را بداهه بازی کنید
+  - src: step4.svg
+    alt: ثبت کنید
+  - src: step5.svg
+    alt: دربارهٔ آنچه رخ داد بحث کنید

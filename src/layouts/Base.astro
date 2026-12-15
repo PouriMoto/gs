@@ -1,0 +1,53 @@
+---
+import Icon from '../components/Icon.astro';
+import { href, L, nav, site, ui, SITE_URL, LANGS } from '../lib/data.mjs';
+import fs from 'node:fs'; import Footer from '../components/Footer.astro';
+import '@fontsource/vazirmatn/arabic-400.css'; import '@fontsource/vazirmatn/arabic-700.css'; import '@fontsource/vazirmatn/latin-400.css'; import '@fontsource/vazirmatn/latin-700.css';
+import '../styles/global.css';
+const { lang = 'fa', title, desc = '', alt = '', ld, noindex = false, crumbs = [], og = 'website', img: ogImg = null } = Astro.props;
+const u = ui(lang), other = lang === 'fa' ? 'en' : 'fa', s = site();
+const items = nav().filter(n => n.enabled), an = s.analytics || {};
+const abs = l => new URL(href(`${l}/${alt}`), SITE_URL).href;
+const full = `${title} | ${L(s.name, lang)}`, d = desc || L(s.tagline, lang);
+const img = ogImg || (fs.existsSync('public/img/og-default.webp') ? new URL(href('img/og-default.webp'), SITE_URL).href : null);
+const bc = crumbs.length ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[u.home, `${lang}/`], ...crumbs].map(([n, p], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: new URL(href(p), SITE_URL).href })) } : null;
+const lds = [...(Array.isArray(ld) ? ld : ld ? [ld] : []), ...(bc ? [bc] : [])];
+---
+<!doctype html>
+<html lang={lang} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
+<head>
+  <meta charset="utf-8" /><script is:inline>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script><link rel="icon" href={href('favicon.svg')} type="image/svg+xml" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{full}</title><meta name="description" content={d} />
+  <meta property="og:title" content={full} /><meta property="og:description" content={d} /><meta property="og:type" content={og} /><meta property="og:url" content={abs(lang)} /><meta property="og:site_name" content={L(s.name, lang)} /><meta property="og:locale" content={lang === 'fa' ? 'fa_IR' : 'en_US'} />
+  {img && <meta property="og:image" content={img} />}<meta name="twitter:card" content={img ? 'summary_large_image' : 'summary'} />
+  {noindex && <meta name="robots" content="noindex" />}
+  <link rel="canonical" href={abs(lang)} />
+  {LANGS.map(l => <link rel="alternate" hreflang={l} href={abs(l)} />)}<link rel="alternate" hreflang="x-default" href={abs('fa')} />
+  <link rel="alternate" type="text/plain" href={href('llms.txt')} title="llms.txt" />
+  <link rel="manifest" href={href('manifest.webmanifest')} /><meta name="theme-color" content="#B03A66" /><link rel="apple-touch-icon" href={href('img/icon-192.png')} />
+  {import.meta.env.PROD && an.provider === 'umami' && an.src && an.id && <script defer src={an.src} data-website-id={an.id}></script>}
+  {import.meta.env.PROD && an.provider === 'plausible' && an.src && an.id && <script defer src={an.src} data-domain={an.id}></script>}
+  {lds.map(x => <script type="application/ld+json" set:html={JSON.stringify(x)} />)}
+</head>
+<body data-added={u.added}>
+  <header class="top"><div class="w">
+    <a class="brand" href={href(`${lang}/`)}><img src={href('logo.svg')} alt="" width="34" height="34" /><span>{L(s.name, lang)}</span></a>
+    <nav class="m" id="nav" aria-label="main">{items.map(n => <a href={href(`${lang}/${n.path}`)}><Icon name={n.icon} size={18} />{L(n, lang)}</a>)}</nav>
+    <div class="acts">
+      <a class="lang" href={href(`${other}/${alt}`)} hreflang={other} lang={other}><Icon name="languages" size={18} />{u.lang}</a>
+      <a class="ib" href={href(`${lang}/search/`)} aria-label={u.gsearch}><Icon name="search" size={20} /></a>
+      <button class="ib" id="th" type="button" aria-label={u.theme}><span class="sun"><Icon name="sun" size={20} /></span><span class="moon"><Icon name="moon" size={20} /></span></button>
+      <a class="ib cart" href={href(`${lang}/cart/`)} aria-label={u.cart}><Icon name="shopping-cart" size={20} /><b data-cart-n hidden>0</b></a>
+      <button class="ib burger" id="bg" type="button" aria-expanded="false" aria-controls="nav" aria-label={u.menu}><Icon name="menu" size={22} /></button>
+    </div></div></header>
+  <main><slot /></main>
+  <Footer lang={lang} />
+  <div id="toast" role="status" hidden></div>
+</body><script>
+  import '../scripts/cart.js';
+  const r = document.documentElement, $ = id => document.getElementById(id);
+  if ('serviceWorker' in navigator && import.meta.env.PROD) navigator.serviceWorker.register(import.meta.env.BASE_URL.replace(/\/?$/, '/') + 'sw.js').catch(() => {});
+  $('th')?.addEventListener('click', () => { const t = r.dataset.theme === 'dark' ? 'light' : 'dark'; r.dataset.theme = t; try { localStorage.setItem('theme', t); } catch {} });
+  $('bg')?.addEventListener('click', e => { const o = $('nav').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', o); });
+  $('nav')?.addEventListener('click', e => { if (e.target.closest('a')) $('nav').classList.remove('open'); });
+</script></html>

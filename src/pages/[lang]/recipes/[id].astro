@@ -1,0 +1,17 @@
+---
+import Base from '../../../layouts/Base.astro'; import Icon from '../../../components/Icon.astro'; import GameCard from '../../../components/GameCard.astro';
+import { LANGS, href, L, ui, stages, games, recipes, recipeMin, SITE_URL } from '../../../lib/data.mjs';
+export const getStaticPaths = () => LANGS.flatMap(lang => recipes().map(r => ({ params: { lang, id: r.id }, props: { r } })));
+const { lang, id } = Astro.params, { r } = Astro.props, u = ui(lang), t = L(r, lang), s = stages().find(x => x.id === r.goal), G = games();
+const url = new URL(href(`${lang}/recipes/${id}/`), SITE_URL).href;
+const ld = { '@context': 'https://schema.org', '@type': 'HowTo', name: t.title, description: t.summary, totalTime: `PT${recipeMin(r)}M`, url,
+  step: r.steps.map((x, i) => ({ '@type': 'HowToStep', position: i + 1, name: G.find(g => g.id === x.game).tx[lang].title })) };
+---
+<Base lang={lang} title={t.title} desc={t.summary} alt={`recipes/${id}/`} ld={ld} crumbs={[[u.recipes, `${lang}/recipes/`], [t.title, `${lang}/recipes/${id}/`]]}>
+  <div class="w" style={`--c:${s.c}`}>
+    <a href={href(`${lang}/recipes/`)} class="chip"><Icon name="arrow-right" size={16} />{u.back}</a>
+    <div class="hd"><div class="big"><Icon name={r.icon} size={56} /></div><div><h1>{t.title}</h1><p style="margin:0;color:var(--mu)">{t.summary}</p></div></div>
+    <div class="meta"><span class="chip on"><Icon name={s.icon} size={16} />{L(s, lang)}</span><span class="chip"><Icon name="clock" size={16} />{u.total}: {recipeMin(r)} {u.min}</span><span class="chip"><Icon name="users" size={16} />{r.people[0]}–{r.people[1]} {u.ppl}</span></div>
+    <ol class="steps">{r.steps.map((x, i) => { const g = G.find(y => y.id === x.game); return <li class="step tl"><div><span class="n">{i + 1}</span><b>{x.min} {u.min}</b></div><div class="g"><GameCard g={g} lang={lang} />{x.note && <p>{L(x.note, lang)}</p>}</div></li>; })}</ol>
+  </div>
+</Base>

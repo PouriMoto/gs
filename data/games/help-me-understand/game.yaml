@@ -1,0 +1,29 @@
+order: 88
+stage: understand
+mode: diverge
+icon: help-circle
+minutes:
+  - 30
+  - 90
+people:
+  - 8
+  - 50
+inputs:
+  - question
+outputs:
+  - clusters
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/help-me-understand/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

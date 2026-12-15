@@ -1,0 +1,40 @@
+title: Pecha Kucha / Ignite
+subtitle: Fast talks with twenty slides and twenty seconds
+answer: In Pecha Kucha every speaker has twenty slides, each shown for only twenty seconds. The limit forces speakers to be concise and compelling, and the group hears many ideas quickly without fatigue.
+steps:
+  - icon: presentation
+    t: Announce the 20 by 20 rule
+    d: Twenty slides, twenty seconds.
+  - icon: image
+    t: Each speaker prepares slides
+    d: Images matter more than text.
+  - icon: timer
+    t: Slides advance automatically
+    d: The speaker talks along.
+  - icon: mic
+    t: Run the talks back to back
+    d: A short pause between speakers.
+  - icon: messages-square
+    t: Questions after all talks
+    d: Not in the middle.
+faq:
+  - q: Can I shorten it?
+    a: Yes; reduce slides or seconds.
+gets:
+  - Short, dense presentations
+  - Varied ideas in little time
+when:
+  - Several ideas need quick introduction
+  - Long presentations have become tiring
+prep:
+  - A display with auto-advance
+  - Twenty slides for each speaker
+mistakes:
+  - t: Text-heavy slides
+    d: Use images and few words.
+  - t: Breaking the timing
+    d: Ignoring the rule makes it fail.
+wrap: Each person picks one idea they heard and writes one sentence.
+room:
+  inperson: A projector, computer and timer.
+  online: Screen sharing with auto-advancing slides.

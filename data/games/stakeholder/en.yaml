@@ -1,0 +1,58 @@
+title: Stakeholder Analysis
+subtitle: Map stakeholders by power and interest
+answer: A stakeholder is anyone who can affect a decision or be affected by it. At the start of a project the team lists them and places them on a matrix of power and interest. Then it asks who needs to know what, when, and who is responsible for engaging them.
+steps:
+  - icon: users
+    t: List the stakeholders
+    d: Who is impacted, accountable, decides, supports or obstructs?
+  - icon: grid-2x2
+    t: Draw a power-interest matrix
+    d: Power is influence; interest is how affected they will be.
+  - icon: layout-dashboard
+    t: Place them on the matrix
+    d: Position the notes directly.
+    tip: "Common groups: customers, team, managers, sponsors and influencers."
+  - icon: route
+    t: Write an engagement strategy
+    d: Who needs to know or weigh in on what, and when?
+  - icon: user-check
+    t: Assign a contact owner
+    d: Each stakeholder gets an owner and a time.
+faq:
+  - q: Can the variables be changed?
+    a: Yes; depending on circumstances you may add or change variables.
+  - q: How deep should it go?
+    a: Thirty minutes to an hour, depending on the depth of analysis.
+gets:
+  - A list and map of stakeholders
+  - An engagement strategy per group
+  - An owner for each relationship
+when:
+  - A project is starting
+  - You want to know what to do with whom
+  - Stakeholders are many and scattered
+prep:
+  - A power-interest matrix
+  - Sticky notes and markers
+  - People who know the project well
+mistakes:
+  - t: Forgetting external stakeholders
+    d: List all groups, not just familiar ones.
+  - t: Ending without a strategy
+    d: A map without a conversation plan is not enough.
+wrap: Review the list and set a conversation and date for each key stakeholder.
+room:
+  inperson: A matrix on the wall and sticky notes; the matrix sheet.
+  online: A shared board with the matrix and movable notes.
+print:
+  title: Stakeholder Analysis
+  hint: Place stakeholders by power and interest.
+  z1: High power · Low interest
+  z2: High power · High interest
+  z3: Low power · Low interest
+  z4: Low power · High interest
+  x1: Low interest
+  x2: High interest
+  y1: Low power
+  y2: High power
+  footer: Collab Games Lab · inspired by gamestorming.com

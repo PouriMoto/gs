@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (list) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: list
+n: 5
+fa:
+  title: گفت‌وگوی کواکری
+  hint: همه یک بار بی‌وقفه حرف بزنند، بعد بحث آزاد شود
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: پرسش را مطرح کنید
+en:
+  title: Quaker Conversation
+  hint: Everyone speaks once without interruption, then open talk begins
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Pose the question

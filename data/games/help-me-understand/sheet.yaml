@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (rows) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: rows
+n: 5
+fa:
+  title: کمکم کن بفهمم
+  hint: پرسش‌های واقعی کارکنان را بیرون بکشید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: موضوع تغییر را معرفی کنید
+  z2: هر نفر پرسش بنویسد
+  z3: پرسش‌های مشابه را دسته کنید
+  z4: رهبری پاسخ دهد
+  z5: پرسش‌های بی‌پاسخ را ثبت کنید
+en:
+  title: Help Me Understand
+  hint: Pull out employees' real questions
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Introduce the change topic
+  z2: Everyone writes questions
+  z3: Cluster similar questions
+  z4: Leadership answers
+  z5: Log unanswered questions

@@ -1,0 +1,8 @@
+---
+import Icon from './Icon.astro';
+import { href, L, stages, ready } from '../lib/data.mjs';
+const { lang, lb } = Astro.props, G = ready();
+---
+<h2>{lb.stages}</h2><p class="sub">{lb.stages_s}</p>
+<div class="track stg">{stages().map(s => <a class="stc" style={`--c:${s.c}`} href={href(`${lang}/games/`) + `?stage=${s.id}`}><i><Icon name={s.icon} size={22} /></i><b>{L(s, lang)}</b><span>{L(s.d, lang)}</span><small>{G.filter(g => g.stage === s.id).length} {lb.n}</small></a>)}</div>
+<p><a class="chip" href={href(`${lang}/articles/session-stages/`)}>{lb.stages_more} ›</a></p>

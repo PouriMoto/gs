@@ -1,0 +1,55 @@
+title: Speedboat
+subtitle: Find out what is holding progress back
+answer: The group draws a boat with anchors; the boat is your product or goal and the anchors are obstacles slowing it down. Each person writes problems and obstacles on notes and sticks them by the anchors. Recurring themes show where the group agrees on what holds you back.
+steps:
+  - icon: ship
+    t: Draw the boat and anchors
+    d: Name the boat after the product or goal.
+  - icon: help-circle
+    t: Write the question beside the boat
+    d: For example, What stands in the way of progress?
+  - icon: sticky-note
+    t: Write for five to ten minutes
+    d: Note obstacles or disliked features on sticky notes.
+    tip: Optionally estimate how much faster the boat would go without each.
+  - icon: anchor
+    t: Stick notes around the anchors
+    d: Each note near the obstacle it belongs to.
+  - icon: messages-square
+    t: Discuss
+    d: Look for recurring themes and surprises.
+faq:
+  - q: What if everything gets called an obstacle?
+    a: Find the recurring themes; they show where the main consensus lies.
+  - q: Can we run it with customers?
+    a: Yes; ask which features they dislike and hear weak points in their own words.
+gets:
+  - A list of obstacles to progress
+  - A look at the team's blind spots
+  - Shared themes across opinions
+when:
+  - A product or project has slowed down
+  - You want customer or colleague views on weak points
+  - You need quick, short feedback
+prep:
+  - A visible white space to draw the boat
+  - Sticky notes and markers
+  - Write the main question in advance
+mistakes:
+  - t: A vague question
+    d: Ask precisely so answers cluster together.
+  - t: Discussing too early
+    d: Everyone writes first, then discuss.
+  - t: Dropping the findings
+    d: Give the top anchors an owner and an action.
+wrap: Choose three frequent anchors and write one small action for each for next week.
+room:
+  inperson: A board with a boat drawing, sticky notes and markers; the boat sheet for small groups.
+  online: A shared board with a boat picture where people place notes by the anchors; a later phase can animate speed.
+print:
+  title: Speedboat
+  hint: Write obstacles beside the anchors.
+  z1: Speed boosters (optional)
+  z2: "Product or goal name: ......"
+  z3: "Anchors: what slows us down?"
+  footer: Collab Games Lab · inspired by gamestorming.com

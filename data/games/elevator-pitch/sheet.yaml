@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 3
+fa:
+  title: سخنرانی آسانسوری
+  hint: "ایده: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: مشکل
+  z2: برای چه کسی
+  z3: مزیت اصلی
+en:
+  title: Elevator Pitch
+  hint: "Idea: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Problem
+  z2: For whom
+  z3: Main benefit

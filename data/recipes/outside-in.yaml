@@ -1,0 +1,10 @@
+icon: search
+goal: understand
+order: 6
+people: [4, 15]
+fa: { title: "نگاه از بیرون", summary: "در ۹۰ دقیقه ببینید چه کسانی اثر می‌گذارند و چه چیزی جلوی شما را می‌گیرد." }
+en: { title: "Outside-in view", summary: "See who influences you and what holds you back in 90 minutes." }
+steps:
+  - { game: stakeholder, min: 45 }
+  - { game: speedboat, min: 30 }
+  - { game: pain-gain, min: 15 }

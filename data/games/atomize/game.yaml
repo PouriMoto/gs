@@ -1,0 +1,32 @@
+order: 34
+stage: understand
+mode: diverge
+icon: atom
+minutes:
+  - 60
+  - 90
+people:
+  - 3
+  - 10
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/atomize/
+art:
+  - wall
+  - question
+  - fill
+  - zones
+  - review
+hero: zones
+sheet:
+  tpl: list
+  n: 5
+status: ready

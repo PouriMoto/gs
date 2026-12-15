@@ -1,0 +1,30 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2014/11/PC-Presentation-Full.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/building-partnerships/
+    w: 566
+    h: 405
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2014/11/IMG_3342.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/building-partnerships/
+    w: 527
+    h: 395
+    alt: Mirroring partnership perspectives
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2014/11/Screen-Shot-2014-10-17-at-22.32.46.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/building-partnerships/
+    w: 450
+    h: 312
+    alt: Interaction Partnership Canvas  Business Model Canvas
+steps:
+  - src: step1.svg
+    alt: اولویت همکاری خود را بنویسید
+  - src: step2.svg
+    alt: شریک احتمالی را معرفی کنید
+  - src: step3.svg
+    alt: ارزش هر طرف را بنویسید
+  - src: step4.svg
+    alt: با شریک همدلی کنید
+  - src: step5.svg
+    alt: تناسب را بسنجید

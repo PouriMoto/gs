@@ -1,0 +1,25 @@
+# کاربرگ این بازی: قالب (hub) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: hub
+n: 6
+fa:
+  title: نقشهٔ بافت
+  hint: "سازمان: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: سازمان
+  z2: عوامل سیاسی
+  z3: اقلیم اقتصادی
+  z4: روندها
+  z5: فناوری
+  z6: نیاز مشتری
+  z7: عدم‌قطعیت‌ها
+en:
+  title: Context Map
+  hint: "Organization: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Organization
+  z2: Political factors
+  z3: Economic climate
+  z4: Trends
+  z5: Technology
+  z6: Customer needs
+  z7: Uncertainties

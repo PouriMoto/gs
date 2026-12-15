@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 3
+fa:
+  title: قیاس اجباری
+  hint: "مسئله: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: چیز تصادفی و ویژگی‌هایش
+  z2: قیاس با مسئله
+  z3: ایده
+en:
+  title: Forced Analogy
+  hint: "Problem: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Random thing and its attributes
+  z2: Analogy to the problem
+  z3: Idea

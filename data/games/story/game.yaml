@@ -1,0 +1,32 @@
+status: ready
+order: 8
+stage: plan
+mode: diverge
+icon: clapperboard
+minutes:
+  - 15
+  - 30
+people:
+  - 3
+  - 12
+inputs:
+  - question
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/storyboard/
+art:
+  - question
+  - fill
+  - wall
+  - talk
+  - review
+hero: wall
+sheet:
+  tpl: flow
+  n: 4

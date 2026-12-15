@@ -1,0 +1,19 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 4
+fa:
+  title: چهار سی
+  hint: "موضوع: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: اجزا
+  z2: ویژگی‌ها
+  z3: شخصیت‌ها
+  z4: چالش‌ها
+en:
+  title: 4Cs
+  hint: "Topic: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Components
+  z2: Characteristics
+  z3: Characters
+  z4: Challenges

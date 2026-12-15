@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm8.staticflickr.com/7246/8161708687_6db110f5d8_z.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/8161708687/
+    w: 600
+    h: 200
+    alt: Gamestorming
+steps:
+  - src: step1.svg
+    alt: همه از صندلی بلند شوند
+  - src: step2.svg
+    alt: موضوع یا پرسش را بگویید
+  - src: step3.svg
+    alt: جفت‌ها یا گروه‌ها بسازید
+  - src: step4.svg
+    alt: هر نفر چند دقیقه حرف بزند
+  - src: step5.svg
+    alt: بچرخید و گروه تازه بسازید

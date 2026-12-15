@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/08/jeopardy-cards.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/project-jeopardy/
+    w: 300
+    h: 261
+    alt: image of sample cards for Project Jeopardy
+steps:
+  - src: step1.svg
+    alt: پاسخ‌ها و پرسش‌ها را آماده کنید
+  - src: step2.svg
+    alt: تابلو بسازید
+  - src: step3.svg
+    alt: بازیکنان را به تیم تقسیم کنید
+  - src: step4.svg
+    alt: پاسخ را بخوانید
+  - src: step5.svg
+    alt: امتیاز را جمع کنید

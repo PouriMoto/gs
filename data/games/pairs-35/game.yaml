@@ -1,0 +1,29 @@
+order: 114
+stage: decide
+mode: converge
+icon: arrow-left-right
+minutes:
+  - 15
+  - 45
+people:
+  - 4
+  - 50
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/35/
+art:
+  - question
+  - fill
+  - vote
+  - rank
+  - review
+hero: rank
+status: ready

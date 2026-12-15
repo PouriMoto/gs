@@ -1,0 +1,29 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm3.static.flickr.com/2200/5711364674_6827868252.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/5711364674/
+    w: 500
+    h: 374
+    alt: photo
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/graphic-gameplan.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/graphic-gameplan/
+    w: 300
+    h: 238
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/graphic-gameplan-2.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/graphic-gameplan/
+    w: 300
+    h: 238
+steps:
+  - src: step1.svg
+    alt: هدف نهایی را بکشید
+  - src: step2.svg
+    alt: مراحل مسیر را بچینید
+  - src: step3.svg
+    alt: موانع را علامت بزنید
+  - src: step4.svg
+    alt: مسئول هر گام را بنویسید
+  - src: step5.svg
+    alt: برنامه را مرور کنید

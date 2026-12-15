@@ -1,0 +1,46 @@
+title: Graphic Gameplan
+subtitle: Turn a big idea into a visual action plan
+answer: "Ideas do not bear fruit without a plan. The Graphic Gameplan shows how you will reach the goal of a project: you draw the goal, path, steps, obstacles and owner of each step on one big sheet so everyone sees and follows it."
+steps:
+  - icon: target
+    t: Draw the end goal
+    d: The destination on the right.
+  - icon: route
+    t: Lay out the path steps
+    d: Steps in order.
+  - icon: alert-triangle
+    t: Mark the obstacles
+    d: Each next to its step.
+  - icon: user
+    t: Write each step's owner
+    d: And the time.
+  - icon: check-check
+    t: Review the plan
+    d: Are all steps doable?
+gets:
+  - A visual, shared action plan
+  - Clear owners and timing
+when:
+  - You have an idea that must be executed
+  - The team wants to see progress
+prep:
+  - A large sheet and markers
+  - Sticky notes
+mistakes:
+  - t: General steps
+    d: Write small, doable steps.
+  - t: Orphan steps
+    d: Give each step an owner.
+wrap: Set the first step for this week.
+room:
+  inperson: A large sheet, markers and sticky notes.
+  online: A shared board with path and steps.
+print:
+  hint: "Goal: ......"
+  z1: Step one
+  z2: Step two
+  z3: Step three
+  z4: Step four
+  z5: Goal
+  title: Graphic Gameplan
+  footer: Collab Games Lab · inspired by gamestorming.com

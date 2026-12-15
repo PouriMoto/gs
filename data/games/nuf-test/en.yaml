@@ -1,0 +1,48 @@
+title: NUF Test
+subtitle: "Test an idea three ways: New, Useful, Feasible"
+answer: "While developing ideas, a quick reality check helps. In the NUF Test participants rate each idea on three criteria: how New, how Useful and how Feasible it is. Each criterion scores one to ten and results are tallied."
+steps:
+  - icon: table
+    t: Draw an ideas-by-criteria matrix
+    d: "Three columns: New, Useful, Feasible."
+  - icon: sparkles
+    t: Explain "New"
+    d: Has it been tried before? More different scores higher.
+  - icon: lightbulb
+    t: Explain "Useful"
+    d: Does it solve the problem without creating new ones?
+  - icon: wrench
+    t: Explain "Feasible"
+    d: Can it be done? Cheaper scores higher.
+  - icon: calculator
+    t: Score one to ten and total
+    d: People may write scores individually first, then compare.
+faq:
+  - q: How long does it take?
+    a: Fifteen to thirty minutes, depending on group size and discussion.
+gets:
+  - A reality check for ideas
+  - Comparable scores
+  - Focused conversation
+when:
+  - After brainstorming
+  - You have many ideas
+  - Before investing in an idea
+prep:
+  - A matrix on the board
+  - The list of ideas
+  - Markers
+mistakes:
+  - t: Judging on one criterion
+    d: Always rate all three criteria.
+  - t: Scores swayed by others
+    d: Write individually first, then compare.
+wrap: Read out the top-scoring ideas and decide which to test.
+room:
+  inperson: A matrix on a board; the list sheet.
+  online: A shared table with one-to-ten scoring.
+print:
+  title: NUF Test
+  hint: Score each idea one to ten for New, Useful and Feasible.
+  z1: Idea · New · Useful · Feasible · Total
+  footer: Collab Games Lab · inspired by gamestorming.com

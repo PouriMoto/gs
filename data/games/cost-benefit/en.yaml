@@ -1,0 +1,58 @@
+title: Cost-Benefit
+subtitle: The simplest collaborative cost-benefit analysis
+answer: "A group with expert knowledge about costs or benefits builds priorities like this: cluster the work items, sort them by cost from top to bottom and place them on a scale, then repeat with the customer for benefit. The two numbers put each item on a graph."
+steps:
+  - icon: sticky-note
+    t: Collect the work items
+    d: If there is no list, do ten minutes of silent Post-Up.
+  - icon: layout-grid
+    t: Cluster silently
+    d: Park disputed items; the goal is only priority.
+  - icon: arrow-down-wide-narrow
+    t: Sort by cost
+    d: Five minutes, top to bottom.
+  - icon: ruler
+    t: Place on a scale
+    d: Mark numbers like 1 to 20 and position items relatively.
+    tip: Write the percentage at the bottom of each note.
+  - icon: chart-scatter
+    t: Repeat for benefit
+    d: Ideally with the customer; then plot both numbers.
+faq:
+  - q: Must clusters be exact?
+    a: No; everyone just needs to know where an item sits. A majority is fine.
+  - q: When do we debate?
+    a: Only when clustering or sorting causes friction, since the aim is just priority.
+gets:
+  - A cost-benefit graph
+  - Low-hanging fruit and costly low-value items
+  - A shared priority with the customer
+when:
+  - You have many items and limited resources
+  - The customer must share in prioritizing
+  - You want a quick, simple decision
+prep:
+  - Sticky notes and markers
+  - A wall or large board
+  - The customer or a proxy
+mistakes:
+  - t: Long debates over details
+    d: The goal is priority, not mathematical precision.
+  - t: Guessing benefit without the customer
+    d: Estimate benefit with the customer or product owner.
+wrap: Pick the low-cost, high-benefit items to start and decide whether to drop the costly low-benefit ones.
+room:
+  inperson: A wall with two axes and sticky notes; the matrix sheet.
+  online: A shared board with two scales and a final chart.
+print:
+  title: Cost-Benefit
+  hint: Place items by cost and benefit.
+  z1: High benefit · Low cost
+  z2: High benefit · High cost
+  z3: Low benefit · Low cost
+  z4: Low benefit · High cost
+  x1: Low cost
+  x2: High cost
+  y1: Low benefit
+  y2: High benefit
+  footer: Collab Games Lab · inspired by gamestorming.com

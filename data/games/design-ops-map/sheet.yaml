@@ -1,0 +1,19 @@
+# کاربرگ این بازی: قالب (hub) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: hub
+n: 3
+fa:
+  title: نقشهٔ عملیات طراحی
+  hint: "سازمان: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: عملیات طراحی
+  z2: افراد
+  z3: ابزار
+  z4: فرایند
+en:
+  title: Design Ops Map
+  hint: "Organization: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Design Ops
+  z2: People
+  z3: Tools
+  z4: Process

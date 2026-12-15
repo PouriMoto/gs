@@ -1,0 +1,53 @@
+title: Forced Ranking
+subtitle: Build one prioritized list when you must choose
+answer: In forced ranking the group ranks every option against the others, and no two options may tie. This makes hard decisions explicit and suits prioritizing investments, product features and business goals.
+steps:
+  - icon: list
+    t: Write the unranked list
+    d: Ideally about ten items, on a board or flip chart.
+  - icon: target
+    t: Make the criterion clear
+    d: One clear criterion, such as "most impact next year".
+    tip: With several criteria, rank for each separately and combine.
+  - icon: table
+    t: Build an items-by-criterion table
+    d: Each person gets their own ranking column.
+  - icon: list-ordered
+    t: Each person assigns numbers
+    d: 1 is most important; no two items share a rank.
+  - icon: calculator
+    t: Total up and discuss
+    d: Review the final list and next steps.
+faq:
+  - q: Why are ties not allowed?
+    a: Being forced to choose reveals the real differences between options.
+  - q: How many items work best?
+    a: About ten for a small group; more is possible if the whole list stays visible.
+gets:
+  - One unique priority list
+  - Discussion about real differences between options
+  - Agreement grounded in a clear criterion
+when:
+  - You must choose among investments or features
+  - Simple voting does not separate the options
+  - You want a criteria-based decision
+prep:
+  - Prepare the list of options
+  - Write the criterion as one clear sentence
+  - Draw the ranking table on the board
+mistakes:
+  - t: Vague or multiple criteria
+    d: Use one criterion at a time; score others in separate rounds.
+  - t: A very long list
+    d: Start with around ten items.
+  - t: Accepting ties
+    d: Allowing ties defeats the point of the game.
+wrap: Read the final list aloud, discuss one placement nobody expected, and assign an owner to each of the top three.
+room:
+  inperson: A board with the ranking table and markers; a numbered-list sheet for each person.
+  online: A shared table where each person fills their ranking column and totals appear automatically.
+print:
+  title: Forced Ranking
+  hint: "Criterion: ...... ; every item gets a unique rank."
+  z1: Items in priority order
+  footer: Collab Games Lab · inspired by gamestorming.com

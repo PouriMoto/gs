@@ -1,0 +1,32 @@
+order: 53
+stage: decide
+mode: converge
+icon: rocket
+minutes:
+  - 30
+  - 90
+people:
+  - 4
+  - 12
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/the-pitch/
+art:
+  - question
+  - fill
+  - talk
+  - vote
+  - review
+hero: talk
+sheet:
+  tpl: flow
+  n: 4
+status: ready

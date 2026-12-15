@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (frames) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: frames
+n: 5
+fa:
+  title: پچاکوچا / ایگنایت
+  hint: سخنرانی سریع با بیست اسلاید و بیست ثانیه
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: قاعدهٔ ۲۰ در ۲۰ را اعلام کنید
+  z2: هر سخنران اسلایدها را آماده کند
+  z3: اسلایدها خودکار جلو بروند
+  z4: سخنرانی‌ها را پشت‌سرهم اجرا کنید
+  z5: پرسش و گفت‌وگو بعد از همه
+en:
+  title: Pecha Kucha / Ignite
+  hint: Fast talks with twenty slides and twenty seconds
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Announce the 20 by 20 rule
+  z2: Each speaker prepares slides
+  z3: Slides advance automatically
+  z4: Run the talks back to back
+  z5: Questions after all talks

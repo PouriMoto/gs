@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/squid.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/squid/
+    w: 300
+    h: 239
+steps:
+  - src: step1.svg
+    alt: پرسش اصلی را وسط بنویسید
+  - src: step2.svg
+    alt: پاسخ‌ها را بچسبانید
+  - src: step3.svg
+    alt: پرسش‌های جدید را اضافه کنید
+  - src: step4.svg
+    alt: نقشه را مرور کنید
+  - src: step5.svg
+    alt: بینش‌ها را جمع کنید

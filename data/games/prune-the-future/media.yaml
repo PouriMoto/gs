@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/03/Prune-The-Future.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/prune-the-future/
+    w: 300
+    h: 238
+steps:
+  - src: step1.svg
+    alt: درخت بزرگ را بکشید
+  - src: step2.svg
+    alt: برگ‌ها را آماده کنید
+  - src: step3.svg
+    alt: ایده‌ها را روی برگ بنویسید
+  - src: step4.svg
+    alt: شاخه‌ها را هرس کنید
+  - src: step5.svg
+    alt: برگ‌های ماندنی را انتخاب کنید

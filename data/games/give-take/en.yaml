@@ -1,0 +1,49 @@
+title: Give-and-Take Matrix
+subtitle: See how value flows among the actors in a system
+answer: This game maps the motivations and interactions among a system's actors, from individuals on a team to large organizations. Actors fill the rows and columns, and each cell captures one direction of value flow. It shows what each wants and what each can give.
+steps:
+  - icon: users
+    t: List the actors
+    d: Beforehand or at the start of the session.
+  - icon: table
+    t: Draw the matrix
+    d: Actors on both axes; rows are "from", columns "to".
+  - icon: target
+    t: Write primary motivations on the diagonal
+    d: What does each actor want from the system?
+  - icon: arrow-right-left
+    t: Fill the intersecting cells
+    d:
+      Start with one actor: What can I offer you?
+  - icon: search
+    t: Review the empty cells
+    d: Find unknown or conflicting links.
+faq:
+  - q: When is research needed?
+    a: To validate inputs with surveys or interviews, before and after the mapping.
+gets:
+  - A full picture of value flow
+  - Previously unseen links
+  - Each actor's motivation
+when:
+  - Several actors must collaborate
+  - You want to diagnose a system
+  - After stakeholder analysis
+prep:
+  - A list of actors
+  - A big sheet for the matrix
+  - Markers and sticky notes
+mistakes:
+  - t: Both directions in one cell
+    d: Each cell records only one direction of flow.
+  - t: Long phrases
+    d: Keep motivations short.
+wrap: Review cells that exposed unknown links and decide what to research next.
+room:
+  inperson: A big matrix sheet; the free-form sheet for drawing.
+  online: A shared table with actors on both axes.
+print:
+  title: Give-and-Take Matrix
+  hint: "Row: from · column: to. Write motivations on the diagonal."
+  z1: Actors and value flow
+  footer: Collab Games Lab · inspired by gamestorming.com

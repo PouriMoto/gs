@@ -1,0 +1,46 @@
+title: Challenge Cards
+subtitle: Find and answer likely problems through a shared story
+answer: "The group splits into two teams: the solution team writes features and strengths, and the challenge team writes possible problems on cards. They then build a story together in which each challenge arises and the solution team answers. The result clarifies weak points of the product."
+steps:
+  - icon: users
+    t: Split the group into two teams
+    d: Solution and challenge.
+  - icon: pencil
+    t: Each team writes silently
+    d: Features versus problems.
+  - icon: swords
+    t: The challenge team plays a card
+    d: A scene where the problem occurs.
+  - icon: shield
+    t: The solution team replies
+    d: With a strength card.
+  - icon: check-check
+    t: Write the lessons
+    d: Which challenge went unanswered?
+faq:
+  - q: Who wins?
+    a: Nobody; the goal is to learn the weak points.
+gets:
+  - A list of likely problems
+  - Readiness to handle failures
+when:
+  - You want to test a product or strategy
+  - You want to see risks early
+prep:
+  - Index cards
+  - Markers and a table
+mistakes:
+  - t: Getting defensive
+    d: The goal is to find weak points.
+  - t: Unrealistic challenges
+    d: Problems must be possible.
+wrap: Pick three unanswered challenges for follow-up work.
+room:
+  inperson: Cards, markers and a table.
+  online: A two-column board for two teams.
+print:
+  hint: "Product: ......"
+  z1: Features and strengths
+  z2: Challenges
+  title: Challenge Cards
+  footer: Collab Games Lab · inspired by gamestorming.com

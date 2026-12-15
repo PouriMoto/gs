@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: پروژه‌ها را تصادفی بچسبانید
+  - src: step2.svg
+    alt: فایده‌ها را بنویسید
+  - src: step3.svg
+    alt: پروژه‌های جاافتاده را اضافه کنید
+  - src: step4.svg
+    alt: دو پروژه را مقایسه کنید
+  - src: step5.svg
+    alt: به فهرست اولویت برسید

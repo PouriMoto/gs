@@ -1,0 +1,32 @@
+order: 18
+stage: ideate
+mode: diverge
+icon: pencil-line
+minutes:
+  - 30
+  - 45
+people:
+  - 5
+  - 15
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/brainwriting/
+art:
+  - question
+  - fill
+  - talk
+  - wall
+  - vote
+hero: wall
+sheet:
+  tpl: grid
+  n: 1
+status: ready

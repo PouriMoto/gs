@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (list) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: list
+n: 8
+fa:
+  title: آزمون نوف
+  hint: هر ایده را از ۱ تا ۱۰ برای تازه، مفید و شدنی امتیاز دهید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: ایده · تازه · مفید · شدنی · جمع
+en:
+  title: NUF Test
+  hint: Score each idea one to ten for New, Useful and Feasible.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Idea · New · Useful · Feasible · Total

@@ -1,0 +1,29 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_603.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/affinity-map/
+    w: 508
+    h: 418
+  - src: https://i0.wp.com/farm3.static.flickr.com/2332/2193597946_b94125cac7.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/2193597946/
+    w: 500
+    h: 375
+    alt: a four column table with post-it notes sorted by theme
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_602.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/affinity-map/
+    w: 407
+    h: 329
+steps:
+  - src: step1.svg
+    alt: یک پرسش روشن بنویسید
+  - src: step2.svg
+    alt: ده دقیقه بی‌صدا بنویسید
+  - src: step3.svg
+    alt: برگه‌ها را روی دیوار بزنید
+  - src: step4.svg
+    alt: با هم دسته‌بندی کنید
+  - src: step5.svg
+    alt: به هر دسته نام بدهید

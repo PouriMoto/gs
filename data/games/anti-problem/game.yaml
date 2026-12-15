@@ -1,0 +1,32 @@
+order: 39
+stage: ideate
+mode: diverge
+icon: undo-2
+minutes:
+  - 30
+  - 45
+people:
+  - 5
+  - 20
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - inperson
+  - online
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/the-anti-problem/
+art:
+  - question
+  - fill
+  - talk
+  - wall
+  - review
+hero: question
+sheet:
+  tpl: cols
+  n: 2
+status: ready

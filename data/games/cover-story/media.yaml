@@ -1,0 +1,29 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_620.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/cover-story/
+    w: 515
+    h: 411
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_621.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/cover-story/
+    w: 500
+    h: 400
+  - src: https://i0.wp.com/farm3.static.flickr.com/2533/3767226382_fbaa080d8f.jpg
+    by: Flickr · 24462152@N03
+    by_url: http://www.flickr.com/photos/24462152@N03/3767226382/
+    w: 500
+    h: 375
+    alt: IMG_1785
+steps:
+  - src: step1.svg
+    alt: قالب مجله را آماده کنید
+  - src: step2.svg
+    alt: چهار تا شش نفر در هر گروه
+  - src: step3.svg
+    alt: جلد را بکشید و تیتر بزنید
+  - src: step4.svg
+    alt: نقل‌قول و حاشیه بنویسید
+  - src: step5.svg
+    alt: جلدها را ارائه کنید

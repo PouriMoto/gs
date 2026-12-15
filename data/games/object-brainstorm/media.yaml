@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm5.static.flickr.com/4053/4679990292_3aff64a0a4.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/4679990292/
+    w: 375
+    h: 500
+    alt: IMG_0096
+steps:
+  - src: step1.svg
+    alt: مجموعه اشیا را بسازید
+  - src: step2.svg
+    alt: مسئله را روشن کنید
+  - src: step3.svg
+    alt: هر نفر یک شیء بردارد
+  - src: step4.svg
+    alt: ایده‌ها را بنویسند
+  - src: step5.svg
+    alt: ایده‌ها را به اشتراک بگذارند

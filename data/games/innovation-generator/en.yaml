@@ -1,0 +1,43 @@
+title: Innovation Generator
+subtitle: Pair customer needs with existing technology
+answer: Innovation comes from combining value and invention. Inspired by Scott Sehlhorst's idea, this game places a list of customer needs beside a list of existing or possible inventions and makes new pairings to find fresh solutions for customers.
+steps:
+  - icon: users
+    t: Write the customer needs
+    d: One need per note.
+  - icon: cpu
+    t: List inventions or technologies
+    d: Existing or possible.
+  - icon: shuffle
+    t: Pair needs with inventions
+    d: Each pair is an idea.
+  - icon: star
+    t: Highlight interesting pairs
+    d: For customer value.
+  - icon: check-check
+    t: Choose the top ideas
+    d: For testing.
+gets:
+  - New ideas for solving customer problems
+  - A link between value and technology
+when:
+  - You need product innovation
+  - You want to solve customer needs
+prep:
+  - Two lists on the wall
+  - Two colors of sticky notes
+mistakes:
+  - t: Vague needs
+    d: Write the need specifically.
+  - t: Unrelated technology
+    d: Test the pairings.
+wrap: Choose three pairs to test.
+room:
+  inperson: Two lists on the wall, two-color sticky notes and markers.
+  online: Two shared columns for pairing.
+print:
+  hint: "Product: ......"
+  z1: Customer need
+  z2: Invention or technology
+  title: Innovation Generator
+  footer: Collab Games Lab · inspired by gamestorming.com

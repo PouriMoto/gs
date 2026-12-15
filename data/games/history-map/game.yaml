@@ -1,0 +1,32 @@
+order: 40
+stage: understand
+mode: neutral
+icon: history
+minutes:
+  - 30
+  - 90
+people:
+  - 10
+  - 50
+inputs: []
+outputs:
+  - insights
+formats:
+  - inperson
+  - online
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/history-map/
+art:
+  - wall
+  - fill
+  - wall
+  - talk
+  - review
+hero: wall
+sheet:
+  tpl: flow
+  n: 5
+status: ready

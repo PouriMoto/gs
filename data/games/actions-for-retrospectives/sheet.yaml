@@ -1,0 +1,17 @@
+# کاربرگ این بازی: قالب (cols) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cols
+n: 3
+fa:
+  title: کنش‌ها برای بازنگری
+  hint: "پروژه: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: خوب بود
+  z2: بد بود
+  z3: تغییر می‌دهیم
+en:
+  title: Actions for Retrospectives
+  hint: "Project: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Went well
+  z2: Went badly
+  z3: We will change

@@ -1,0 +1,28 @@
+order: 113
+stage: understand
+mode: diverge
+icon: rotate-cw
+minutes:
+  - 15
+  - 60
+people:
+  - 5
+  - 50
+inputs:
+  - question
+outputs:
+  - clusters
+formats:
+  - inperson
+materials:
+  - marker
+  - poster
+source: https://gamestorming.com/caroussel/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

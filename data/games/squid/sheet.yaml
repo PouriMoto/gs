@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (pyramid) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: pyramid
+n: 5
+fa:
+  title: اسکوئید
+  hint: پرسش و بینش را مرحله‌به‌مرحله روی دیوار نقشه کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: پرسش اصلی را وسط بنویسید
+  z2: پاسخ‌ها را بچسبانید
+  z3: پرسش‌های جدید را اضافه کنید
+  z4: نقشه را مرور کنید
+  z5: بینش‌ها را جمع کنید
+en:
+  title: SQUID
+  hint: Map questions and insights step by step on the wall
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Write the main question in the middle
+  z2: Post the answers
+  z3: Add new questions
+  z4: Review the map
+  z5: Collect the insights

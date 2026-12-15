@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/01/Pie-Chart.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/pie-chart-agenda/
+    w: 300
+    h: 198
+steps:
+  - src: step1.svg
+    alt: زمان کل را اعلام کنید
+  - src: step2.svg
+    alt: موضوع‌ها را بگویید
+  - src: step3.svg
+    alt: دایره را به قطعه تقسیم کنید
+  - src: step4.svg
+    alt: ترتیب قطعه‌ها را معین کنید
+  - src: step5.svg
+    alt: دایره را تأیید کنید

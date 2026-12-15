@@ -1,0 +1,28 @@
+order: 107
+stage: open
+mode: neutral
+icon: message-circle-question
+minutes:
+  - 5
+  - 120
+people:
+  - 4
+  - 40
+inputs:
+  - question
+outputs:
+  - feedback
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/question-balloons/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

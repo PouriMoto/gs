@@ -1,0 +1,32 @@
+order: 117
+stage: plan
+mode: converge
+icon: kanban
+minutes:
+  - 10
+  - 15
+people:
+  - 1
+  - 100
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/personal-kanban/
+art:
+  - question
+  - fill
+  - rank
+  - zones
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 4
+status: ready

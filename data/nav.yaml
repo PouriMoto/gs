@@ -1,0 +1,6 @@
+# منو؛ با enabled: true صفحه‌ها را وقتی ساخته شدند روشن کنید
+- { id: games,    path: "games/",    enabled: true, fa: بازی‌ها,    en: Games,    icon: gamepad-2 }
+- { id: recipes,  path: "recipes/",  enabled: true, fa: دستور جلسه, en: Agendas, icon: list-checks }
+- { id: articles, path: "articles/", enabled: true, fa: مقالات,     en: Articles, icon: newspaper }
+- { id: shop,     path: "shop/",     enabled: true, fa: فروشگاه,    en: Shop,     icon: shopping-cart }
+- { id: pricing,  path: "pricing/",  enabled: true, fa: قیمت‌ها,    en: Pricing,  icon: tag }

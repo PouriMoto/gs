@@ -1,0 +1,30 @@
+order: 52
+stage: ideate
+mode: diverge
+icon: image
+minutes:
+  - 15
+  - 60
+people:
+  - 5
+  - 7
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/image-ination/
+art:
+  - question
+  - fill
+  - talk
+  - fill
+  - review
+hero: fill
+status: ready

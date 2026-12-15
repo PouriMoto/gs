@@ -1,0 +1,43 @@
+title: Partnership Canvas
+subtitle: Visualize current and future partnerships
+answer: The partnership canvas is a tool for seeing current or future partnerships and testing early the value-creating potential between two candidate partners. It defines your business priority for partnering and builds empathy with the partner. It works alone and gains power with the business model canvas.
+steps:
+  - icon: target
+    t: Write your partnering priority
+    d: Why do you want a partnership?
+  - icon: users
+    t: Introduce the candidate partner
+    d: Who?
+  - icon: sticky-note
+    t: Write each side's value
+    d: What do we give and get?
+  - icon: heart
+    t: Empathize with the partner
+    d: What motivates them?
+  - icon: check-check
+    t: Judge the fit
+    d: Do we continue?
+gets:
+  - A clear view of the partnership's value
+  - Empathy with a candidate partner
+when:
+  - You want to test a new partnership
+  - You are reviewing a current partnership
+prep:
+  - A partnership canvas or large sheet
+  - Sticky notes
+mistakes:
+  - t: Only your own view
+    d: Write the partner's view too.
+  - t: A vague partnership
+    d: Specify each side's value.
+wrap: Write the go or stop decision with one reason.
+room:
+  inperson: A two-column large sheet, sticky notes and markers.
+  online: A shared two-column canvas.
+print:
+  hint: "Partnership: ......"
+  z1: Us
+  z2: Partner
+  title: Partnership Canvas
+  footer: Collab Games Lab · inspired by gamestorming.com

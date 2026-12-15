@@ -1,0 +1,29 @@
+order: 93
+stage: understand
+mode: diverge
+icon: fish
+minutes:
+  - 30
+  - 60
+people:
+  - 3
+  - 10
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/squid/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: fill
+status: ready

@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (flow) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: flow
+n: 5
+fa:
+  title: نقشهٔ اجرای تصویری
+  hint: "هدف: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: گام اول
+  z2: گام دوم
+  z3: گام سوم
+  z4: گام چهارم
+  z5: هدف
+en:
+  title: Graphic Gameplan
+  hint: "Goal: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Step one
+  z2: Step two
+  z3: Step three
+  z4: Step four
+  z5: Goal

@@ -1,0 +1,16 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm6.static.flickr.com/5130/5361101997_0e75825e80.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/5361101997/
+steps:
+  - src: step1.svg
+    alt: کاغذ را دو ستون کنید
+  - src: step2.svg
+    alt: دلیل‌ها را کوتاه بنویسید
+  - src: step3.svg
+    alt: همه را یک‌جا ببینید
+  - src: step4.svg
+    alt: وزنشان را بسنجید
+  - src: step5.svg
+    alt: دلیل‌های هم‌وزن را خط بزنید

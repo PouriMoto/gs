@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: به هر نفر ژتون بدهید
+  - src: step2.svg
+    alt: پرسش یا موضوع را اعلام کنید
+  - src: step3.svg
+    alt: برای حرف زدن ژتون بگذارید
+  - src: step4.svg
+    alt: وقتی همه ژتون گذاشتند، دوباره بردارید
+  - src: step5.svg
+    alt: پایان را اعلام کنید

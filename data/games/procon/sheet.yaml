@@ -1,0 +1,16 @@
+# کاربرگ این بازی: قالب (tchart) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: tchart
+fa:
+  title: فهرست موافق و مخالف
+  hint: دلیل‌های دو سو را کنار هم ببینید و وزن بدهید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: موافق‌ها
+  z2: مخالف‌ها
+  z3: جمع‌بندی
+en:
+  title: Pro/Con List
+  hint: See both sides' reasons together and weigh them
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Pros
+  z2: Cons
+  z3: Summary

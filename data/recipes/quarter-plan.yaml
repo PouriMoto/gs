@@ -1,0 +1,10 @@
+icon: map
+goal: plan
+order: 1
+people: [4, 12]
+fa: { title: "برنامهٔ سه‌ماهه", summary: "در ۹۰ دقیقه خطرها را پیش‌بینی کنید و مسئول و زمان هر کار را بنویسید." }
+en: { title: "Quarter plan", summary: "Anticipate risks and assign owners and dates in 90 minutes." }
+steps:
+  - { game: pre-mortem, min: 45 }
+  - { game: who-what-when, min: 30 }
+  - { game: personal-kanban, min: 15 }

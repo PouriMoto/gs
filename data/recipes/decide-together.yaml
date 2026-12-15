@@ -1,0 +1,10 @@
+icon: circle-check
+goal: decide
+order: 2
+people: [4, 15]
+fa: { title: "تصمیم‌گیری گروهی", summary: "در ۵۵ دقیقه گزینه‌ها را بسنجید، رأی بگیرید و رضایت گروه را محک بزنید." }
+en: { title: "Decide together", summary: "Weigh options, vote and check group consent in 55 minutes." }
+steps:
+  - { game: how-now-wow, min: 30 }
+  - { game: dot-voting, min: 20 }
+  - { game: five-fingered-consensus, min: 5, note: { fa: "پیش از پایان، یک‌بار محک رضایت بگیرید.", en: "Take a final consent check." } }

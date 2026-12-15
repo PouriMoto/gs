@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm1.static.flickr.com/194/526738756_9d1a1753aa.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/526738756/
+    w: 500
+    h: 375
+    alt: Jacob presents Shirley
+steps:
+  - src: step1.svg
+    alt: قاعدهٔ ۲۰ در ۲۰ را اعلام کنید
+  - src: step2.svg
+    alt: هر سخنران اسلایدها را آماده کند
+  - src: step3.svg
+    alt: اسلایدها خودکار جلو بروند
+  - src: step4.svg
+    alt: سخنرانی‌ها را پشت‌سرهم اجرا کنید
+  - src: step5.svg
+    alt: پرسش و گفت‌وگو بعد از همه

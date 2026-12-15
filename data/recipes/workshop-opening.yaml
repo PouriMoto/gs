@@ -1,0 +1,9 @@
+icon: door-open
+goal: open
+order: 4
+people: [5, 30]
+fa: { title: "شروع کارگاه", summary: "در ۴۵ دقیقه جو را گرم کنید و دستور کار روز را با همه هم‌نظر کنید." }
+en: { title: "Open a workshop", summary: "Warm up and align everyone on the day’s agenda in 45 minutes." }
+steps:
+  - { game: draw-toast, min: 15 }
+  - { game: visual-agenda, min: 30, note: { fa: "دستور کار را تصویری روی دیوار بکشید.", en: "Draw the agenda visually on the wall." } }

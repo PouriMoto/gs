@@ -1,0 +1,33 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/04/opportunity-attractiveness-png.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/navigate-your-market-opportunities/
+    w: 980
+    h: 702
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/04/opportunity-set-png.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/navigate-your-market-opportunities/
+    w: 980
+    h: 685
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/04/navigator.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/navigate-your-market-opportunities/
+    w: 980
+    h: 680
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2018/04/agile-focus-png.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/navigate-your-market-opportunities/
+    w: 980
+    h: 679
+steps:
+  - src: step1.svg
+    alt: نوآوری یا فناوری را بنویسید
+  - src: step2.svg
+    alt: مشتریان ممکن را فهرست کنید
+  - src: step3.svg
+    alt: کاربردها را کنار هم بگذارید
+  - src: step4.svg
+    alt: هر فرصت را بسنجید
+  - src: step5.svg
+    alt: بازار تمرکز را انتخاب کنید

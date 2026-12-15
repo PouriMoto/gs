@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2013/02/meaningful-pleasant.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/code-of-conduct/
+    w: 430
+    h: 242
+    alt: code of conduct
+steps:
+  - src: step1.svg
+    alt: دو کلمه را وسط تخته بنویسید
+  - src: step2.svg
+    alt: همه نظر بدهند
+  - src: step3.svg
+    alt: نظرها را ذهن‌نقشه کنید
+  - src: step4.svg
+    alt: نکته‌ها را دسته‌بندی کنید
+  - src: step5.svg
+    alt: گروه تعهد کند

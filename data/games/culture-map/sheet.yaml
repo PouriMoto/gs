@@ -1,0 +1,14 @@
+# کاربرگ این بازی: قالب (iceberg) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: iceberg
+fa:
+  title: نقشهٔ فرهنگ سازمانی
+  hint: فرهنگ مبهم را ملموس و قابل‌بحث کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: آنچه دیده می‌شود
+  z2: آنچه پنهان است
+en:
+  title: Mapping Organizational Culture
+  hint: Make fuzzy culture tangible and discussable
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: What is visible
+  z2: What is hidden

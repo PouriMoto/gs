@@ -1,0 +1,23 @@
+# کاربرگ این بازی: قالب (spokes) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: spokes
+n: 5
+fa:
+  title: همدرکی حواس
+  hint: یک موضوع را با حواس پنج‌گانه بررسی کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: همدرکی حواس
+  z2: موضوع را انتخاب کنید
+  z3: یک حس به هر نفر بدهید
+  z4: موضوع را از زاویهٔ آن حس توصیف کنید
+  z5: ایده‌های حسی را بنویسید
+  z6: بهترین ایده‌ها را انتخاب کنید
+en:
+  title: Synesthesia
+  hint: Examine a topic through the five senses
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Synesthesia
+  z2: Choose the topic
+  z3: Give each person a sense
+  z4: Describe the topic through that sense
+  z5: Write sensory ideas
+  z6: Choose the best ideas

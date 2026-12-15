@@ -1,0 +1,28 @@
+order: 69
+stage: open
+mode: diverge
+icon: brush
+minutes:
+  - 20
+  - 60
+people:
+  - 4
+  - 20
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/graphic-jam/
+art:
+  - question
+  - fill
+  - talk
+  - review
+  - review
+hero: fill
+status: ready

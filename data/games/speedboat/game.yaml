@@ -1,0 +1,31 @@
+order: 13
+stage: understand
+mode: diverge
+icon: ship
+minutes:
+  - 30
+  - 30
+people:
+  - 5
+  - 10
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/speedboat/
+art:
+  - wall
+  - question
+  - fill
+  - wall
+  - talk
+hero: zones
+sheet:
+  tpl: boat
+status: ready

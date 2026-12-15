@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/02/5-ways-1.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/the-5-whys/
+    w: 300
+    h: 242
+steps:
+  - src: step1.svg
+    alt: مسئله را همه‌جا قابل‌دیدن بنویسید
+  - src: step2.svg
+    alt: برگه‌ها را از ۱ تا ۵ شماره بزنید
+  - src: step3.svg
+    alt: پنج بار «چرا» بپرسید
+  - src: step4.svg
+    alt: ستون‌ها را بچسبانید
+  - src: step5.svg
+    alt: شباهت‌ها و تفاوت‌ها را بررسی کنید

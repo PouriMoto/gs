@@ -1,0 +1,10 @@
+icon: layout-grid
+goal: organize
+order: 3
+people: [3, 12]
+fa: { title: "مرتب‌کردن و اولویت‌دهی فهرست کارها", summary: "در ۱۰۰ دقیقه فهرست شلوغ را دسته‌بندی کنید و کارهای کم‌هزینه و پرثمر را جدا کنید." }
+en: { title: "Sort and prioritize a backlog", summary: "Group a messy list and pick the low-effort, high-impact items in 100 minutes." }
+steps:
+  - { game: affinity, min: 30 }
+  - { game: cardsort, min: 30 }
+  - { game: impact-effort, min: 40 }

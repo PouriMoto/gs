@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2011/01/howwownow1.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/how-now-wow-matrix/
+    w: 624
+    h: 333
+steps:
+  - src: step1.svg
+    alt: ماتریس دو در دو بکشید
+  - src: step2.svg
+    alt: ناحیه‌ها را نام‌گذاری کنید
+  - src: step3.svg
+    alt: ایده‌ها را روی ماتریس بچینید
+  - src: step4.svg
+    alt: با نقطه‌های رنگی رأی بدهید
+  - src: step5.svg
+    alt: ایده‌های وای را برای ادامه انتخاب کنید

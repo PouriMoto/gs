@@ -1,0 +1,24 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm4.static.flickr.com/3212/2380465549_aa23696e32.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/2380465549/
+    w: 428
+    h: 362
+    alt: WHODO exercise
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/10/Playbook_607.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/whodo/
+    w: 482
+    h: 275
+steps:
+  - src: step1.svg
+    alt: هدف بزرگ را بنویسید
+  - src: step2.svg
+    alt: جدول دو ستونی بکشید
+  - src: step3.svg
+    alt: «چه‌کسی»ها را فهرست کنید
+  - src: step4.svg
+    alt: برای هر نفر کار مشخص بنویسید
+  - src: step5.svg
+    alt: اولویت بدهید

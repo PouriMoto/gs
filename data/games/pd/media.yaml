@@ -1,0 +1,18 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2010/12/PlusDelta.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/plusdelta/
+    w: 508
+    h: 412
+steps:
+  - src: step1.svg
+    alt: دو ستون بکشید
+  - src: step2.svg
+    alt: از نکته‌های مثبت بپرسید
+  - src: step3.svg
+    alt: از تغییرها بپرسید
+  - src: step4.svg
+    alt: مهم‌ترین‌ها را مشخص کنید
+  - src: step5.svg
+    alt: تغییرها را به اقدام تبدیل کنید

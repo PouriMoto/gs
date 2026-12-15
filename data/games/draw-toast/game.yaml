@@ -1,0 +1,30 @@
+order: 35
+stage: open
+mode: diverge
+icon: sandwich
+minutes:
+  - 10
+  - 15
+people:
+  - 2
+  - 50
+inputs: []
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - marker
+source: https://gamestorming.com/draw-toast/
+art:
+  - question
+  - fill
+  - talk
+  - review
+  - review
+hero: question
+sheet:
+  tpl: grid
+  n: 1
+status: ready

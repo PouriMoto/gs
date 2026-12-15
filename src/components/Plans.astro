@@ -1,0 +1,13 @@
+---
+import Icon from './Icon.astro';
+import { L, ui, plans, money, href, API } from '../lib/data.mjs';
+const { lang, full = false } = Astro.props, u = ui(lang), per = { month: u.per_month, session: u.per_session, none: '' };
+// رایگان ← آرشیو بازی‌ها؛ پلن‌های پولی ← ورود (نسخهٔ کامل) یا بخش سؤال‌ها (demo)
+const to = p => p.price === 0 ? href(`${lang}/games/`) : API !== null ? href(`${lang}/account/?plan=${p.id}`) : href(`${lang}/pricing/#faq`);
+---
+<div class="plans" id="plans">{plans().map(p => { const t = L(p, lang); return <div class={'card plan' + (p.featured ? ' ft' : '')}>
+  <div class="pic"><Icon name={p.icon} size={44} /></div><h3>{t.t}</h3><p>{t.d}</p>
+  <b class="pr">{money(p.price, lang)} <small>{per[p.period]}</small></b>
+  <ul>{t.f.map(x => <li><Icon name="check" size={16} /> {x}</li>)}</ul>
+  <a class="btn o" href={to(p)}>{p.price === 0 ? u.plan_free_cta : u.plan_cta}</a></div>; })}</div>
+<p class="note">{u.plan_note}</p>

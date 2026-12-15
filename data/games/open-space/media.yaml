@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm1.static.flickr.com/46/144579382_a1c701c72f.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/144579382/
+    w: 500
+    h: 396
+    alt: Meshforum 2006
+steps:
+  - src: step1.svg
+    alt: هدف راهنما را اعلام کنید
+  - src: step2.svg
+    alt: تابلوی برنامه را بسازید
+  - src: step3.svg
+    alt: برنامه را روی تابلو بچینید
+  - src: step4.svg
+    alt: افراد بین جلسه‌ها بروند
+  - src: step5.svg
+    alt: نتیجه‌ها را ثبت و مرور کنید

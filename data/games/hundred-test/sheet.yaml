@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (list) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: list
+n: 8
+fa:
+  title: آزمون صد دلار
+  hint: صد دلار را بین گزینه‌ها پخش و دلیل بنویسید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: گزینه · مبلغ · دلیل
+en:
+  title: 100 Test
+  hint: Spread $100 across options and write reasons.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Option · Amount · Reason

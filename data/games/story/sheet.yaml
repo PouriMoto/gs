@@ -1,0 +1,19 @@
+# کاربرگ این بازی: قالب (flow) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: flow
+n: 4
+fa:
+  title: استوری‌برد
+  hint: داستان آینده ایدئال را در چهار صحنه بکشید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: صحنه ۱
+  z2: صحنه ۲
+  z3: صحنه ۳
+  z4: صحنه ۴
+en:
+  title: Storyboard
+  hint: Draw the ideal future in four scenes.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Scene 1
+  z2: Scene 2
+  z3: Scene 3
+  z4: Scene 4

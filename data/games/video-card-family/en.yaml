@@ -1,0 +1,40 @@
+title: Video Card Family Game
+subtitle: Use field-video cards to co-create a product
+answer: In this method a design team turns field-research video into cards of key moments in people's activity. The cards are spread on a table, and joint analysis yields design insights, helping the group co-create a product or service.
+steps:
+  - icon: video
+    t: Record video in the field
+    d: Capture real activity.
+  - icon: scissors
+    t: Turn key frames into cards
+    d: Print with a short caption.
+  - icon: layout-grid
+    t: Spread cards on the table
+    d: The group clusters them.
+  - icon: sticky-note
+    t: Write the insights
+    d: What need does each cluster show?
+  - icon: lightbulb
+    t: Generate design ideas
+    d: Move from insights to solutions.
+faq:
+  - q: Is it time-consuming?
+    a: Prep is heavy; it suits an important project.
+gets:
+  - Deep insight from real user behavior
+  - A shared visual language across the team
+when:
+  - You have field research
+  - The design team must empathize with users
+prep:
+  - Video, editing tools and a printer
+  - Card stock and a large table
+mistakes:
+  - t: Too many cards
+    d: Keep only meaningful moments.
+  - t: Hasty interpretation
+    d: Look first, analyze later.
+wrap: Each person shows the key insight with one card.
+room:
+  inperson: Printed cards, a large table and sticky notes.
+  online: In-person suits better; the online version is limited.

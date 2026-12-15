@@ -1,0 +1,26 @@
+order: 59
+stage: open
+mode: neutral
+icon: circle-dot
+minutes:
+  - 30
+  - 60
+people:
+  - 4
+  - 15
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - inperson
+materials: []
+source: https://gamestorming.com/coriolis-affect/
+art:
+  - person
+  - question
+  - talk
+  - talk
+  - review
+hero: person
+status: ready

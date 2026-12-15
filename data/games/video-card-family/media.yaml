@@ -1,0 +1,22 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://gamestorming.com/wp-content/uploads/2010/07/video_card.jpg
+    by: gamestorming.com
+    by_url: https://gamestorming.com/video-card-family-game/
+  - src: https://i0.wp.com/farm6.static.flickr.com/5288/5242846420_0d23c2b5c2.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/5242846420/
+    w: 500
+    h: 313
+    alt: Video capture
+steps:
+  - src: step1.svg
+    alt: ویدیوها را در میدان ضبط کنید
+  - src: step2.svg
+    alt: فریم‌های کلیدی را کارت کنید
+  - src: step3.svg
+    alt: کارت‌ها را روی میز پخش کنید
+  - src: step4.svg
+    alt: بینش‌ها را بنویسید
+  - src: step5.svg
+    alt: ایده‌های طراحی بسازید

@@ -1,0 +1,48 @@
+title: 100 Test
+subtitle: Prioritize by spending imaginary money
+answer: The group has an imaginary $100 and must divide it among a list of options. Dollars stand for importance. Because money captures more attention, people engage more than with arbitrary points or ranks. A short reason is written beside each amount.
+steps:
+  - icon: list
+    t: Write the option list
+    d: In a table with space for amount and reason.
+  - icon: help-circle
+    t: Explain the challenge
+    d: The group has $100 together; a dollar means importance.
+  - icon: coins
+    t: Spread amounts across options
+    d: The group decides together.
+  - icon: file-text
+    t: Write a short reason
+    d: Why this amount?
+  - icon: messages-square
+    t: Review the result
+    d: Discuss differences and surprises.
+faq:
+  - q: What if the group talks about actual cost?
+    a: It may confuse prioritization; remind them dollars only mean importance.
+gets:
+  - Priorities based on importance
+  - More engaged people
+  - A reason behind each priority
+when:
+  - The option list is long
+  - Forced ranking is difficult
+  - You want to know the reasons
+prep:
+  - A table of options
+  - Imaginary $100
+  - Markers
+mistakes:
+  - t: Linking dollars to real cost
+    d: Dollars only show importance.
+  - t: Writing no reason
+    d: Write a reason beside each amount.
+wrap: Total the amounts, discuss the highest ones and decide actions.
+room:
+  inperson: A table on a board or sheet; the list sheet.
+  online: A shared table with an automatic total of one hundred.
+print:
+  title: 100 Test
+  hint: Spread $100 across options and write reasons.
+  z1: Option · Amount · Reason
+  footer: Collab Games Lab · inspired by gamestorming.com

@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: روی کاغذ یا کارت بکشید
+  - src: step2.svg
+    alt: چند دقیقه وقت بدهید
+  - src: step3.svg
+    alt: نقاشی‌ها را به هم نشان دهید
+  - src: step4.svg
+    alt: برداشت‌ها را بگویند
+  - src: step5.svg
+    alt: نتیجه را جمع‌بندی کنید

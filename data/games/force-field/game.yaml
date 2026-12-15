@@ -1,0 +1,33 @@
+order: 22
+stage: decide
+mode: converge
+icon: scale
+minutes:
+  - 30
+  - 90
+people:
+  - 5
+  - 30
+inputs:
+  - question
+outputs:
+  - insights
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/force-field-analysis/
+art:
+  - wall
+  - fill
+  - vote
+  - zones
+  - review
+hero: zones
+sheet:
+  tpl: hub
+  n: 2
+status: ready

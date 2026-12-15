@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cards) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cards
+n: 5
+fa:
+  title: جم تصویری
+  hint: مفهوم‌های انتزاعی را به تصویر تبدیل کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: چند کلمهٔ انتزاعی انتخاب کنید
+  z2: هر نفر با ماژیک بکشد
+  z3: نتیجه‌ها را کنار هم بگذارید
+  z4: تفاوت‌ها را ببینید
+  z5: درباره معنای مشترک حرف بزنید
+en:
+  title: Graphic Jam
+  hint: Turn abstract concepts into pictures
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Pick a few abstract words
+  z2: Everyone draws with a marker
+  z3: Lay the results side by side
+  z4: Notice the differences
+  z5: Discuss shared meaning

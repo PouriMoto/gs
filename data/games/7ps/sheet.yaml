@@ -1,0 +1,13 @@
+# کاربرگ این بازی: قالب (list) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: list
+n: 7
+fa:
+  title: چارچوب هفت پ
+  hint: برای هر بُعد یک خط بنویسید.
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: هدف · خروجی · افراد · فرایند · آمادگی · آسیب‌ها · ملاحظات عملی
+en:
+  title: 7Ps Framework
+  hint: Write one line per dimension.
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Purpose · Product · People · Process · Preparation · Pitfalls · Practical concerns

@@ -1,0 +1,49 @@
+title: Bang-for-the-Buck
+subtitle: Prioritize tasks by cost and value
+answer: The product manager and development team prioritize backlog items by analyzing cost and benefit. Each task goes on a graph with cost and value axes, showing where to start and in what order.
+steps:
+  - icon: chart-scatter
+    t: Draw a cost and value graph
+    d: Value vertical, cost horizontal.
+  - icon: sticky-note
+    t: Write the tasks on notes
+    d: One task per note.
+  - icon: hand
+    t: Place each task on the graph
+    d: The group decides together.
+  - icon: star
+    t: Highlight low-cost, high-value tasks
+    d: Do those first.
+  - icon: check-check
+    t: Write the order of work
+    d: Drop the trivial tasks.
+gets:
+  - A clear order for doing tasks
+  - A shared decision between manager and team
+when:
+  - The task list is long
+  - You have to start somewhere
+prep:
+  - A graph on a board
+  - Sticky notes
+mistakes:
+  - t: Value without reasons
+    d: Explain each placement.
+  - t: Too many tasks
+    d: Shorten the list first.
+wrap: Write the first five tasks in order.
+room:
+  inperson: A graph on a board, sticky notes and markers.
+  online: A shared matrix with draggable notes.
+print:
+  hint: "Project: ......"
+  z1: Do first
+  z2: Plan
+  z3: If time allows
+  z4: Drop
+  x1: Low cost
+  x2: High cost
+  y1: Low value
+  y2: High value
+  title: Bang-for-the-Buck
+  footer: Collab Games Lab · inspired by gamestorming.com

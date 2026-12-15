@@ -1,0 +1,20 @@
+<script>
+  // فیلتر عمومی آرشیوها: input#q، دکمه‌های [data-k][data-v]، کارت‌های .card با data-q و data-<k>
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const keys = [...new Set($$('[data-k]').map(b => b.dataset.k))], st = { q: '' }, p = new URLSearchParams(location.search);
+  keys.forEach(k => st[k] = p.get(k) || '');
+  function apply() {
+    $('#rows').classList.toggle('filtered', !!(st.q || keys.some(k => st[k])));
+    let n = 0;
+    $$('#rows .card').forEach(c => {
+      const ok = (!st.q || (c.dataset.q || '').includes(st.q)) && keys.every(k => !st[k] || (c.dataset[k] || '').split(' ').includes(st[k]));
+      c.hidden = !ok; if (ok) n++;
+    });
+    $$('.row').forEach(r => r.hidden = !r.querySelector('.card:not([hidden])'));
+    $('#count').textContent = n; $('#none').hidden = n > 0;
+    $$('[data-k]').forEach(b => b.classList.toggle('on', st[b.dataset.k] === b.dataset.v));
+  }
+  $('#q')?.addEventListener('input', e => { st.q = e.target.value.trim().toLowerCase(); apply(); });
+  document.addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (!b) return; st[b.dataset.k] = st[b.dataset.k] === b.dataset.v ? '' : b.dataset.v; apply(); });
+  apply();
+</script>

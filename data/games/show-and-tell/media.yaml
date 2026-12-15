@@ -1,0 +1,25 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/gamestorming.com/wp-content/uploads/2009/10/Show-and-Tell2.png
+    by: gamestorming.com
+    by_url: https://gamestorming.com/knowledge-game-show-and-tell/
+    w: 540
+    h: 440
+    alt: Show-and-Tell
+  - src: https://i0.wp.com/farm4.static.flickr.com/3202/2367302797_16f17a8498.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/2367302797/
+    w: 500
+    h: 375
+    alt: Geneva workshop
+steps:
+  - src: step1.svg
+    alt: از پیش شیء بخواهید
+  - src: step2.svg
+    alt: موضوع را روی سطح مشترک بنویسید
+  - src: step3.svg
+    alt: هر نفر شیئش را نشان دهد
+  - src: step4.svg
+    alt: شباهت‌ها را کنار هم بچینید
+  - src: step5.svg
+    alt: دربارهٔ تصویر کلی گفت‌وگو کنید

@@ -1,0 +1,33 @@
+order: 47
+stage: plan
+mode: converge
+icon: sliders-horizontal
+minutes:
+  - 45
+  - 90
+people:
+  - 6
+  - 20
+inputs:
+  - items
+outputs:
+  - concept
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/knowledge-game-the-scenario-slider/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 3
+status: ready

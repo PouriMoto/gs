@@ -1,0 +1,12 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+steps:
+  - src: step1.svg
+    alt: گروه را به دو تیم تقسیم کنید
+  - src: step2.svg
+    alt: هر تیم بی‌صدا بنویسد
+  - src: step3.svg
+    alt: تیم چالش کارتی بازی کند
+  - src: step4.svg
+    alt: تیم راه‌حل پاسخ دهد
+  - src: step5.svg
+    alt: درس‌ها را بنویسید

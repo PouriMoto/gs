@@ -1,0 +1,33 @@
+order: 104
+stage: ideate
+mode: diverge
+icon: package-check
+minutes:
+  - 60
+  - 60
+people:
+  - 5
+  - 8
+inputs:
+  - concept
+outputs:
+  - clusters
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/whole-product-game/
+art:
+  - question
+  - zones
+  - fill
+  - talk
+  - review
+hero: zones
+sheet:
+  tpl: cols
+  n: 4
+status: ready

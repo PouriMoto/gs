@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm3.static.flickr.com/2559/4006439744_e12b3c6d58.jpg
+    by: Flickr · 24462152@N03
+    by_url: http://www.flickr.com/photos/24462152@N03/4006439744/
+    w: 500
+    h: 375
+    alt: IMG_2574
+steps:
+  - src: step1.svg
+    alt: مسئله را پیش‌ازجلسه پیدا کنید
+  - src: step2.svg
+    alt: وسایل خلاقانه بدهید
+  - src: step3.svg
+    alt: گروه‌های سه تا چهارنفره بسازید
+  - src: step4.svg
+    alt: برای ضدمسئله راه‌حل بسازید
+  - src: step5.svg
+    alt: دوباره وارونه کنید

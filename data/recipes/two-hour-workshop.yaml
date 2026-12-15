@@ -1,0 +1,12 @@
+icon: map
+goal: plan
+order: 8
+people: [5, 12]
+fa: { title: "کارگاه دوساعته از صفر تا برنامه", summary: "در ۲ ساعت از آشنایی و درک کاربر تا ایده، تصمیم و برنامه برسید." }
+en: { title: "Two-hour workshop", summary: "Go from warm-up and user insight to ideas, a decision and a plan in 2 hours." }
+steps:
+  - { game: ice-breaker, min: 10 }
+  - { game: empathy-map, min: 30 }
+  - { game: brainwriting, min: 30 }
+  - { game: dot-voting, min: 20 }
+  - { game: who-what-when, min: 30 }

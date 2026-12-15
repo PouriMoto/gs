@@ -1,0 +1,19 @@
+# تصاویر این بازی (cover/images/steps)؛ فایل‌های محلی در پوشهٔ media/ کنار همین فایل‌اند. URL بیرونی ⇒ by و by_url اجباری.
+images:
+  - src: https://i0.wp.com/farm6.static.flickr.com/5208/5242187719_be6493bd30.jpg
+    by: Flickr · davegray
+    by_url: http://www.flickr.com/photos/davegray/5242187719/
+    w: 442
+    h: 500
+    alt: The collaboratory
+steps:
+  - src: step1.svg
+    alt: پرسش را مطرح کنید
+  - src: step2.svg
+    alt: "دور اول: نوبتی پاسخ دهند"
+  - src: step3.svg
+    alt: همه فقط گوش دهند
+  - src: step4.svg
+    alt: "دور دوم: افزودن نکته"
+  - src: step5.svg
+    alt: بحث آزاد را شروع کنید

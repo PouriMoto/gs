@@ -1,0 +1,29 @@
+order: 70
+stage: ideate
+mode: diverge
+icon: grid-2x2
+minutes:
+  - 15
+  - 120
+people:
+  - 1
+  - 10
+inputs:
+  - question
+outputs:
+  - items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/heuristic-ideation-technique/
+art:
+  - question
+  - zones
+  - fill
+  - rank
+  - review
+hero: zones
+status: ready

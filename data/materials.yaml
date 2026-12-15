@@ -1,0 +1,5 @@
+# لوازم؛ در نشست فروشگاه به products.yaml گسترش می‌یابد
+- { id: sticky, icon: sticky-note, fa: استیکی‌نوت, en: Sticky notes }
+- { id: dots,   icon: circle-dot,  fa: برچسب نقطه‌ای, en: Dot stickers }
+- { id: marker, icon: pen-line,    fa: ماژیک, en: Markers }
+- { id: poster, icon: frame,       fa: پوستر بزرگ, en: Large poster }

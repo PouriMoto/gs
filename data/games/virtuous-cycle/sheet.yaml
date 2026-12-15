@@ -1,0 +1,21 @@
+# کاربرگ این بازی: قالب (cycle) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: cycle
+n: 5
+fa:
+  title: چرخهٔ سازنده
+  hint: فرایند خطی را به چرخه‌ای رو به رشد تبدیل کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: فرایند فعلی را بکشید
+  z2: از دید مشتری ببینید
+  z3: پایان را به آغاز وصل کنید
+  z4: فرصت‌های رشد را بنویسید
+  z5: چرخهٔ تازه را انتخاب کنید
+en:
+  title: Virtuous Cycle
+  hint: Turn a linear process into a growing loop
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Draw the current process
+  z2: See it from the customer's view
+  z3: Connect the end to the start
+  z4: Write growth opportunities
+  z5: Choose the new cycle

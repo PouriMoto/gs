@@ -1,0 +1,32 @@
+status: ready
+order: 9
+stage: decide
+mode: converge
+icon: list-ordered
+minutes:
+  - 15
+  - 30
+people:
+  - 3
+  - 12
+inputs:
+  - items
+outputs:
+  - ranked-items
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+source: https://gamestorming.com/350/
+art:
+  - wall
+  - question
+  - rank
+  - talk
+  - review
+hero: rank
+sheet:
+  tpl: list
+  n: 8

@@ -1,0 +1,16 @@
+# کاربرگ این بازی: قالب (kanban) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: kanban
+fa:
+  title: بازی خانوادهٔ کارت ویدیو
+  hint: از کارت‌های ویدیوی میدانی برای هم‌آفرینی محصول استفاده کنید
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: ویدیوها را در میدان ضبط کنید
+  z2: فریم‌های کلیدی را کارت کنید
+  z3: کارت‌ها را روی میز پخش کنید
+en:
+  title: Video Card Family Game
+  hint: Use field-video cards to co-create a product
+  footer: Collaboration Games Lab · inspired by gamestorming.com
+  z1: Record video in the field
+  z2: Turn key frames into cards
+  z3: Spread cards on the table

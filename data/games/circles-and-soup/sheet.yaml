@@ -1,0 +1,19 @@
+# کاربرگ این بازی: قالب (hub) + متن نواحی. هر چیزی را آزادانه ویرایش کن؛ قالب‌ها: src/lib/sheets.mjs
+tpl: hub
+n: 3
+fa:
+  title: دایره‌ها و سوپ
+  hint: "موضوع: ......"
+  footer: آزمایشگاه بازی‌های همکاری · الهام‌گرفته از gamestorming.com
+  z1: تیم
+  z2: کنترل می‌کنیم
+  z3: اثر می‌گذاریم
+  z4: سوپ
+en:
+  title: Circles and Soup
+  hint: "Topic: ......"
+  footer: Collab Games Lab · inspired by gamestorming.com
+  z1: Team
+  z2: We control
+  z3: We influence
+  z4: Soup

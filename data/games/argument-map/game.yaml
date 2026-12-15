@@ -1,0 +1,30 @@
+order: 65
+stage: decide
+mode: converge
+icon: git-branch
+minutes:
+  - 45
+  - 90
+people:
+  - 4
+  - 20
+inputs:
+  - question
+outputs:
+  - clusters
+formats:
+  - online
+  - inperson
+materials:
+  - sticky
+  - marker
+  - poster
+source: https://gamestorming.com/argument-map/
+art:
+  - question
+  - fill
+  - zones
+  - talk
+  - review
+hero: zones
+status: ready

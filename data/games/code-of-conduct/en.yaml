@@ -1,0 +1,37 @@
+title: Code of Conduct
+subtitle: Build group culture and trust from the start
+answer: You write the words "meaningful" and "pleasant" in the middle of the board and ask everyone what the meeting needs to be meaningful and pleasant. The points are recorded as a mind map, and the group commits to following them through mutual trust.
+steps:
+  - icon: pencil
+    t: Write the two words in the middle
+    d: Meaningful and pleasant.
+  - icon: mic
+    t: Everyone gives input
+    d: What is needed?
+  - icon: git-branch
+    t: Mind-map the input
+    d: Preferably with images.
+  - icon: layout-grid
+    t: Cluster the points
+    d: Identify the main rules.
+  - icon: check-check
+    t: The group commits
+    d: Each person voices agreement.
+gets:
+  - Shared rules and mutual trust
+  - A culture everyone is committed to
+when:
+  - The start of a workshop or new meeting
+  - The group is newly formed
+prep:
+  - A board or large sheet
+  - Markers
+mistakes:
+  - t: Top-down rules
+    d: Let the rules come from the group.
+  - t: Forgetting
+    d: Refer to them again in the meeting.
+wrap: Each person states agreement in one sentence.
+room:
+  inperson: A board, markers and a wall to post the result.
+  online: A shared board with a mind map.
